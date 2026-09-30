@@ -28,8 +28,8 @@ class Conditions_Control extends Base_Control {
 
 		// Normalise the controlling field name the same way a CF7 tag name is
 		// compiled, so it matches the posted-data key / input name attribute.
-		$field         = strtolower( (string) ( $value['field'] ?? '' ) );
-		$field         = preg_replace( '/[^a-z0-9_\-]/', '-', $field );
+		$field         = (string) ( $value['field'] ?? '' );
+		$field         = preg_replace( '/[^A-Za-z0-9_\-]/', '-', $field );
 		$out['field']  = trim( $field, '-' );
 
 		return $out;

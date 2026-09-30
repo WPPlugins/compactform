@@ -31,14 +31,23 @@ class Form_Compiler {
 			return '';
 		}
 
-		return self::field_wrap( $data, $field->compile( $data ) );
+		$inner = $field->compile( $data );
+
+		return $field->has_wrapper() ? self::field_wrap( $data, $inner, $field->wrapper_attrs( $data ) ) : $inner;
 	}
 
 	/** The `.fcf7b-field-wrap` div every field gets, wherever it sits. */
-	private static function field_wrap( array $data, string $inner ): string {
+	private static function field_wrap( array $data, string $inner, array $attrs = [] ): string {
 		$cond = '';
 		if ( ! empty( $data['conditions'] ) && is_array( $data['conditions'] ) && ! empty( $data['conditions']['enabled'] ) ) {
 			$cond = ' data-fcf7-cond="' . esc_attr( wp_json_encode( $data['conditions'] ) ) . '"';
+		}
+
+		foreach ( $attrs as $name => $value ) {
+			$name = (string) $name;
+			if ( 0 === strpos( $name, 'data-' ) && preg_match( '/^[a-z0-9-]+$/', $name ) ) {
+				$cond .= ' ' . $name . '="' . esc_attr( (string) $value ) . '"';
+			}
 		}
 
 		return '<div class="fcf7b-field-wrap ' . self::field_class( $data ) . "\"{$cond}>\n{$inner}\n</div>";

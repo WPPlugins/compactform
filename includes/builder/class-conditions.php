@@ -7,8 +7,8 @@ defined( 'ABSPATH' ) || die();
 class Conditions {
 
 	private static function cf7_name( $raw ): string {
-		$n = strtolower( (string) $raw );
-		$n = preg_replace( '/[^a-z0-9_\-]/', '-', $n );
+		$n = (string) $raw;
+		$n = preg_replace( '/[^A-Za-z0-9_\-]/', '-', $n );
 		$n = trim( $n, '-' );
 		return '' !== $n ? $n : 'field';
 	}

@@ -201,6 +201,13 @@ class Config {
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
+					'hidden'   => [
+						'title'  => __('Hidden', 'compactform'),
+						'docUrl' => '#',
+						'isPro'  => false,
+						'hasCss' => false,
+						'hasJs'  => false,
+					],
 					'submit'   => [
 						'title'  => __('Submit Button', 'compactform'),
 						'docUrl' => '#',

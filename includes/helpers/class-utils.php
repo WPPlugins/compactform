@@ -7,7 +7,10 @@ defined( 'ABSPATH' ) || die();
 class Utils {
 
 	public static function is_pro_active(): bool {
-		return defined( 'FCF7_PRO_VERSION' ) && class_exists( 'FlexiForms_Pro' );
+		return defined( 'COMPACTFORM_PRO_VERSION' )
+			&& class_exists( 'CompactForm_Pro' )
+			&& class_exists( '\CompactForm_Pro\Extensions\License' )
+			&& \CompactForm_Pro\Extensions\License::is_licensed();
 	}
 
 	// Single choke point for raw (pre-sanitize) $_POST reads. Only wp_unslash()'d, nothing else —

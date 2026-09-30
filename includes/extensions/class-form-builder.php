@@ -28,6 +28,8 @@ class Form_Builder
     private array $extension_style_handles = [];
     private bool $multistep_localized = false;
     private bool $multi_select_localized = false;
+    private bool $custom_action_localized = false;
+    private bool $frontend_assets_registered = false;
 
     public static function instance()
     {
@@ -134,14 +136,14 @@ class Form_Builder
 
     protected function render_optin(int $form_id): void
     {
-        $new_form_url = add_query_arg('fcf7-builder', '1');
+        $new_form_url = esc_url(add_query_arg('fcf7-builder', '1'));
         $nonce        = wp_create_nonce('fcf7_builder_enable');
         ?>
         <div class="fcf7b-optin-stage">
             <div class="fcf7b-glimpse" aria-hidden="true">
                 <div class="fcf7b-glimpse-toolbar"><span></span><span></span><span></span><span></span></div>
                 <div class="fcf7b-glimpse-body">
-                    <div class="fcf7b-glimpse-fields"><?php echo wp_kses( str_repeat('<i></i>', 8), [ 'i' => [] ] ); ?></div>
+                    <div class="fcf7b-glimpse-fields"><?php echo str_repeat('<i></i>', 8); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- hardcoded literal markup, no dynamic input; esc_html() would print the tags as visible text instead of rendering them. ?></div>
                     <div class="fcf7b-glimpse-canvas">
                         <div><b></b><u></u></div>
                         <div class="fcf7b-glimpse-row">
@@ -166,7 +168,7 @@ class Form_Builder
                     <?php esc_html_e('Edit with Builder', 'compactform'); ?>
                 </button>
             <?php else : ?>
-                <a class="button button-primary" href="<?php echo esc_url( $new_form_url ); ?>">
+                <a class="button button-primary" href="<?php echo $new_form_url; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- already esc_url()'d at assignment above. ?>">
                     <?php esc_html_e('Edit with Builder', 'compactform'); ?>
                 </a>
             <?php endif; ?>
@@ -340,6 +342,13 @@ class Form_Builder
 
     public function register_frontend_assets()
     {
+        // Idempotent: also called lazily from render paths that run outside wp_enqueue_scripts
+        // (e.g. Elementor editor renders the CF7 widget via AJAX, where that hook never fires).
+        if ($this->frontend_assets_registered) {
+            return;
+        }
+        $this->frontend_assets_registered = true;
+
         wp_register_style('fcf7b-common', FCF7_ASSETS . 'css/form-builder.min.css', [], FCF7_VERSION);
 
         wp_register_script('fcf7b-conditional', FCF7_ASSETS . 'js/conditional.min.js', [], FCF7_VERSION, true);
@@ -347,6 +356,7 @@ class Form_Builder
         wp_register_script('fcf7b-multistep', FCF7_ASSETS . 'js/multistep.min.js', [], FCF7_VERSION, true);
 
         wp_register_script('fcf7-submit-btn-handler', FCF7_ASSETS . 'js/submit.min.js', [], FCF7_VERSION, true);
+        wp_register_script('fcf7-custom-action', FCF7_ASSETS . 'js/custom-action.min.js', [], FCF7_VERSION, true);
         wp_register_style('fcf7-multi-select', FCF7_ASSETS . 'css/multi-select.min.css', [], FCF7_VERSION);
         wp_register_script('fcf7-multi-select', FCF7_ASSETS . 'js/multi-select.min.js', [], FCF7_VERSION, true);
     }
@@ -462,15 +472,21 @@ class Form_Builder
         $form    = function_exists('wpcf7_get_current_contact_form') ? wpcf7_get_current_contact_form() : null;
         $form_id = $form ? (int) $form->id() : 0;
 
+        $this->register_frontend_assets();
+
         if ($form_id && ! isset($this->enqueued_forms[ $form_id ]) && get_post_meta($form_id, self::META_SCHEMA, true)) {
             $this->enqueued_forms[ $form_id ] = true;
             wp_enqueue_style('fcf7b-common');
             $css = $this->get_form_css($form_id);
             if ('' !== $css) {
+                // wp_add_inline_style(), not a hand-rolled <style> tag — prints via the normal
+                // style queue (wp_head, or the wp_footer catch-all in CF7_Init for a form
+                // rendered too late for wp_head), same handle name enqueue_form_style() uses so
+                // wp_style_is() in get_form_css() still recognizes it as already handled.
                 $handle = 'fcf7b-form-' . $form_id;
                 wp_register_style($handle, false, [ 'fcf7b-common' ], FCF7_VERSION);
                 wp_enqueue_style($handle);
-                wp_add_inline_style($handle, wp_strip_all_tags($css));
+                wp_add_inline_style($handle, $css);
             }
         }
 
@@ -495,6 +511,18 @@ class Form_Builder
 
         if (false !== strpos($html, 'wpcf7-submit')) {
             wp_enqueue_script('fcf7-submit-btn-handler');
+        }
+
+        if (false !== strpos($html, 'data-fcf7-action')) {
+            wp_enqueue_script('fcf7-custom-action');
+            if (! $this->custom_action_localized) {
+                $this->custom_action_localized = true;
+                wp_localize_script('fcf7-custom-action', 'FCF7CustomAction', [
+                    'ajaxUrl'        => admin_url('admin-ajax.php'),
+                    'nonce'          => wp_create_nonce('fcf7_builder'),
+                    'invalidMessage' => __('One or more fields have an error. Please check and try again.', 'compactform'),
+                ]);
+            }
         }
 
         if (preg_match('/<select[^>]*\smultiple[\s=>]/i', $html)) {
@@ -890,6 +918,7 @@ class Form_Builder
         }
         $this->enqueued_forms[ $form_id ] = true;
 
+        $this->register_frontend_assets();
         wp_enqueue_style('fcf7b-common');
 
         $handle = 'fcf7b-form-' . $form_id;
@@ -914,7 +943,7 @@ class Form_Builder
         if ('' !== $inline) {
             wp_register_style($handle, false, $deps, FCF7_VERSION);
             wp_enqueue_style($handle);
-            wp_add_inline_style($handle, wp_strip_all_tags($inline));
+            wp_add_inline_style($handle, $inline);
         }
     }
 
@@ -1014,7 +1043,7 @@ class Form_Builder
                 $devices = array_merge([ 'desktop' ], array_keys($breaks));
 
                 foreach ($targets as $sel => $template) {
-                    $selector = str_replace('{{WRAPPER}}', $wrapper, (string) $sel);
+                    $selector = str_replace( '{{WRAPPER}}', $wrapper, (string) $sel );
 
                     $by_device = $control->get_css_devices($field[ $key ], (string) $template, $devices);
 
@@ -1050,7 +1079,7 @@ class Form_Builder
             'containerRowGap'    => [ '[data-wpcf7-id="' . $form_id . '"] .fcf7-container', 'row-gap', 120 ],
         ];
 
-        foreach ($globals as $key => [$selector, $prop, $max]) {
+        foreach ($globals as $key => list($selector, $prop, $max)) {
             if (! isset($schema[ $key ])) {
                 continue;
             }

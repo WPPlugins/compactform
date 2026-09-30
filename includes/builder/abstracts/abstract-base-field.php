@@ -53,6 +53,32 @@ abstract class Base_Field extends Controls_Stack
         return true;
     }
 
+    /**
+     * Does Form_Compiler wrap this field's output in a `.fcf7b-field-wrap` div?
+     *
+     * False only for a field with nothing to lay out on the front end (Hidden),
+     * where the wrapper would be an empty box holding a slot and a gap.
+     */
+    public function has_wrapper(): bool
+    {
+        return true;
+    }
+
+    /**
+     * Extra attributes for this field's `.fcf7b-field-wrap` div, as name => value.
+     *
+     * How a field hands front-end behaviour settings to its script (Submit's
+     * custom action, for one). Names must be `data-*`; values are escaped by
+     * Form_Compiler. Ignored for a field that has no wrapper.
+     *
+     * @param array $data This instance's schema.
+     * @return array<string,string>
+     */
+    public function wrapper_attrs(array $data): array
+    {
+        return [];
+    }
+
     abstract public function compile(array $data): string;
 
     public function get_config(): array

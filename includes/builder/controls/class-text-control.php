@@ -20,7 +20,7 @@ class Text_Control extends Base_Control {
 		$value = parent::sanitize( $value, $args );
 
 		if ( ! empty( $args['slug'] ) && '' !== $value ) {
-			$value = trim( preg_replace( '/[^a-z0-9_\-]/', '-', strtolower( $value ) ), '-' );
+			$value = trim( preg_replace( '/[^A-Za-z0-9_\-]/', '-', $value ), '-' );
 		}
 
 		return $value;

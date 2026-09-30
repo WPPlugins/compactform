@@ -279,6 +279,9 @@ abstract class Extension_Field extends Base_Field
             }
         }
 
+        // Options must precede every quoted value or CF7 can't parse the tag.
+        $markup .= Field_Helpers::att_options($data);
+
         foreach ($this->tag_values($data) as $value) {
             $value = trim((string) $value);
             if ('' !== $value) {
@@ -286,7 +289,7 @@ abstract class Extension_Field extends Base_Field
             }
         }
 
-        $markup .= Field_Helpers::atts($data, true);
+        $markup .= Field_Helpers::att_value($data);
         $markup .= ']';
 
         return Field_Helpers::label_wrap($data, $markup, $this->label_group());

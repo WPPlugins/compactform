@@ -37,6 +37,7 @@ class Fields_Manager {
 		$this->register_if_active( 'textarea', Fields\Textarea_Field::class );
 		$this->register_if_active( 'quiz', Fields\Quiz_Field::class );
 		$this->register_if_active( 'file', Fields\File_Field::class );
+		$this->register_if_active( 'hidden', Fields\Hidden_Field::class );
 		$this->register_if_active( 'submit', Fields\Submit_Field::class );
 
 		// Choice.

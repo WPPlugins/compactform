@@ -193,8 +193,48 @@ class Submit_Field extends Base_Field
         ]);
         $this->end_section();
 
+        $this->start_section('custom_action', [
+            'label' => __('Custom Action', 'compactform'),
+            'tab'   => Controls_Manager::TAB_ADVANCED,
+        ]);
+        $this->add_control('action_url', [
+            'type'        => Controls_Manager::TEXT,
+            'label'       => __('Action URL', 'compactform'),
+            'placeholder' => 'https://example.com/endpoint',
+            'description' => __('The form will be submitted to this URL instead of the default.', 'compactform'),
+        ]);
+        $this->add_control('validate_before_submit', [
+            'type'        => Controls_Manager::SWITCHER,
+            'label'       => __('Validate Before Submit', 'compactform'),
+            'default'     => true,
+            'description' => __('Check the form for errors before it is submitted.', 'compactform'),
+        ]);
+        $this->end_section();
+
         $this->register_conditional_controls();
         $this->register_conditional_redirect_controls();
+    }
+
+    /**
+     * Custom Action: hand the URL (and whether to validate first) to
+     * assets/js/custom-action.min.js, which submits the form there instead of
+     * through CF7. Nothing is emitted without a usable URL, so an empty control
+     * leaves the default flow untouched.
+     */
+    public function wrapper_attrs(array $data): array
+    {
+        $url = esc_url_raw(trim((string) ($data['action_url'] ?? '')), [ 'http', 'https' ]);
+        if ('' === $url) {
+            return [];
+        }
+
+        // A bracket in the URL would be read by CF7 as the start of a form tag.
+        $url = str_replace([ '[', ']' ], [ '%5B', '%5D' ], $url);
+
+        return [
+            'data-fcf7-action'   => $url,
+            'data-fcf7-validate' => ($data['validate_before_submit'] ?? true) ? '1' : '0',
+        ];
     }
 
     public function compile(array $data): string

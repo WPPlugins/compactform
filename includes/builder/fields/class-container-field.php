@@ -191,6 +191,10 @@ class Container_Field extends Base_Field {
 				'label'    => __( 'Box Shadow', 'compactform' ),
 				'selector' => '{{WRAPPER}} > .fcf7-container',
 			] );
+			$this->add_control( 'cssClass', [
+				'type'  => Controls_Manager::TEXT,
+				'label' => __( 'CSS Class', 'compactform' ),
+			] );
 		$this->end_section();
 	}
 
@@ -215,6 +219,14 @@ class Container_Field extends Base_Field {
 
 		$children = array_filter( $children );
 
-		return "[fcf7_container]\n" . implode( "\n", $children ) . "\n[/fcf7_container]";
+		$classes = '';
+		foreach ( preg_split( '/\s+/', trim( (string) ( $data['cssClass'] ?? '' ) ) ) as $c ) {
+			$c = preg_replace( '/[^A-Za-z0-9_\-]/', '', $c );
+			if ( $c ) {
+				$classes .= ' class:' . $c;
+			}
+		}
+
+		return "[fcf7_container{$classes}]\n" . implode( "\n", $children ) . "\n[/fcf7_container]";
 	}
 }

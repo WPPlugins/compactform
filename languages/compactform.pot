@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: CompactForm – Drag & Drop Form Builder for Contact Form 7 1.0.0\n"
+"Project-Id-Version: CompactForm – Drag & Drop Form Builder for Contact Form 7 1.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/compactform\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-29T12:23:41+00:00\n"
+"POT-Creation-Date: 2026-09-30T10:43:26+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: compactform\n"
@@ -50,7 +50,8 @@ msgid "here"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-advanced-control.php:16
-#: includes/builder/class-builder.php:87
+#: includes/builder/class-builder.php:89
+#: includes/builder/fields/class-hidden-field.php:69
 #: includes/builder/fields/class-submit-field.php:187
 #: assets/editor/index.js:3
 #: assets/editor/index.js:8
@@ -72,11 +73,14 @@ msgid "Margin"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-advanced-control.php:36
+#: includes/builder/fields/class-container-field.php:196
+#: includes/builder/fields/class-hidden-field.php:74
 #: includes/builder/fields/class-submit-field.php:192
 msgid "CSS Class"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-advanced-control.php:43
+#: includes/builder/fields/class-hidden-field.php:78
 msgid "CSS ID"
 msgstr ""
 
@@ -537,10 +541,10 @@ msgstr ""
 
 #: includes/builder/abstracts/traits/trait-list-style-control.php:32
 #: includes/builder/abstracts/traits/trait-list-style-control.php:153
-#: includes/builder/class-builder.php:78
+#: includes/builder/class-builder.php:80
 #: includes/builder/fields/class-container-field.php:44
-#: includes/helpers/class-config.php:248
-#: includes/helpers/class-config.php:249
+#: includes/helpers/class-config.php:255
+#: includes/helpers/class-config.php:256
 msgid "Layout"
 msgstr ""
 
@@ -774,36 +778,36 @@ msgstr ""
 msgid "*"
 msgstr ""
 
-#: includes/builder/class-builder.php:79
+#: includes/builder/class-builder.php:81
 #: includes/helpers/class-config.php:138
 #: includes/helpers/class-config.php:139
 msgid "Basic Fields"
 msgstr ""
 
-#: includes/builder/class-builder.php:80
-#: includes/helpers/class-config.php:214
-#: includes/helpers/class-config.php:215
+#: includes/builder/class-builder.php:82
+#: includes/helpers/class-config.php:221
+#: includes/helpers/class-config.php:222
 msgid "Choice Fields"
 msgstr ""
 
-#: includes/builder/class-builder.php:81
+#: includes/builder/class-builder.php:83
 #: assets/dashboard/index.js:1
 #: src/dashboard/App.jsx:52
 #: src/dashboard/pages/Extensions.jsx:68
 msgid "Extensions"
 msgstr ""
 
-#: includes/builder/class-builder.php:82
+#: includes/builder/class-builder.php:84
 msgid "Security"
 msgstr ""
 
-#: includes/builder/class-builder.php:85
+#: includes/builder/class-builder.php:87
 #: assets/editor/index.js:8
 #: src/editor/components/Props.jsx:32
 msgid "Settings"
 msgstr ""
 
-#: includes/builder/class-builder.php:86
+#: includes/builder/class-builder.php:88
 #: includes/builder/fields/class-divider-field.php:38
 #: includes/builder/fields/class-heading-field.php:72
 #: includes/builder/fields/class-html-field.php:78
@@ -815,14 +819,35 @@ msgstr ""
 msgid "Style"
 msgstr ""
 
-#: includes/builder/class-builder.php:168
+#: includes/builder/class-builder.php:170
+#: includes/builder/class-templates.php:90
 #: includes/extensions/class-default-mail.php:198
-#: includes/extensions/class-form-builder.php:211
-#: includes/extensions/class-form-builder.php:291
-#: includes/extensions/class-form-builder.php:1304
-#: includes/extensions/class-form-builder.php:1336
+#: includes/extensions/class-form-builder.php:213
+#: includes/extensions/class-form-builder.php:293
+#: includes/extensions/class-form-builder.php:1333
+#: includes/extensions/class-form-builder.php:1365
 #: includes/extensions/class-spam-protection.php:100
 msgid "Permission denied."
+msgstr ""
+
+#: includes/builder/class-templates.php:40
+#: assets/editor/index.js:6
+#: src/editor/components/TemplatesModal.jsx:86
+msgid "Could not reach the template library."
+msgstr ""
+
+#: includes/builder/class-templates.php:69
+msgid "That template no longer exists."
+msgstr ""
+
+#: includes/builder/class-templates.php:74
+msgid "This template requires CompactForm Pro."
+msgstr ""
+
+#: includes/builder/class-templates.php:80
+#: assets/editor/index.js:6
+#: src/editor/components/TemplatesModal.jsx:121
+msgid "Could not download that template."
 msgstr ""
 
 #: includes/builder/controls/class-border-control.php:25
@@ -869,7 +894,7 @@ msgstr[1] ""
 
 #: includes/builder/fields/class-acceptance-field.php:30
 #: includes/builder/fields/class-acceptance-field.php:39
-#: includes/helpers/class-config.php:239
+#: includes/helpers/class-config.php:246
 msgid "Acceptance"
 msgstr ""
 
@@ -882,7 +907,9 @@ msgid "Box"
 msgstr ""
 
 #: includes/builder/fields/class-checkbox-field.php:40
-#: includes/helpers/class-config.php:232
+#: includes/helpers/class-config.php:239
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:78
 msgid "Checkbox"
 msgstr ""
 
@@ -894,6 +921,7 @@ msgstr ""
 #: includes/builder/fields/class-email-field.php:49
 #: includes/builder/fields/class-file-field.php:59
 #: includes/builder/fields/class-google-recaptcha-field.php:146
+#: includes/builder/fields/class-hidden-field.php:55
 #: includes/builder/fields/class-number-field.php:49
 #: includes/builder/fields/class-quiz-field.php:57
 #: includes/builder/fields/class-radio-field.php:46
@@ -1101,7 +1129,7 @@ msgstr ""
 
 #: includes/builder/fields/class-divider-field.php:23
 #: includes/builder/fields/class-divider-field.php:30
-#: includes/helpers/class-config.php:259
+#: includes/helpers/class-config.php:266
 msgid "Divider"
 msgstr ""
 
@@ -1189,11 +1217,15 @@ msgstr ""
 
 #: includes/builder/fields/class-email-field.php:44
 #: includes/helpers/class-config.php:149
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:76
 msgid "Email"
 msgstr ""
 
 #: includes/builder/fields/class-file-field.php:42
 #: includes/helpers/class-config.php:198
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:80
 msgid "File Upload"
 msgstr ""
 
@@ -1254,7 +1286,7 @@ msgstr ""
 
 #: includes/builder/fields/class-heading-field.php:25
 #: includes/builder/fields/class-heading-field.php:42
-#: includes/helpers/class-config.php:252
+#: includes/helpers/class-config.php:259
 msgid "Heading"
 msgstr ""
 
@@ -1262,9 +1294,26 @@ msgstr ""
 msgid "Tag"
 msgstr ""
 
+#: includes/builder/fields/class-hidden-field.php:36
+#: includes/helpers/class-config.php:205
+msgid "Hidden"
+msgstr ""
+
+#: includes/builder/fields/class-hidden-field.php:61
+#: assets/editor/index.js:5
+#: assets/editor/index.js:12
+#: src/editor/components/ConditionsControl.jsx:76
+#: src/editor/components/WebhookTab.jsx:351
+msgid "Value"
+msgstr ""
+
+#: includes/builder/fields/class-hidden-field.php:62
+msgid "Sent with the form but never shown to the visitor."
+msgstr ""
+
 #: includes/builder/fields/class-html-field.php:47
 #: includes/builder/fields/class-html-field.php:64
-#: includes/helpers/class-config.php:266
+#: includes/helpers/class-config.php:273
 msgid "Raw HTML"
 msgstr ""
 
@@ -1305,7 +1354,9 @@ msgid "Question"
 msgstr ""
 
 #: includes/builder/fields/class-radio-field.php:40
-#: includes/helpers/class-config.php:225
+#: includes/helpers/class-config.php:232
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:79
 msgid "Radio"
 msgstr ""
 
@@ -1537,7 +1588,7 @@ msgid "The submitted range is reversed."
 msgstr ""
 
 #: includes/builder/fields/class-select-field.php:44
-#: includes/helpers/class-config.php:218
+#: includes/helpers/class-config.php:225
 msgid "Dropdown"
 msgstr ""
 
@@ -1779,6 +1830,8 @@ msgid "Star Size"
 msgstr ""
 
 #: includes/builder/fields/class-submit-field.php:28
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:94
 msgid "Submit"
 msgstr ""
 
@@ -1788,6 +1841,26 @@ msgstr ""
 
 #: includes/builder/fields/class-submit-field.php:51
 msgid "Button Text"
+msgstr ""
+
+#: includes/builder/fields/class-submit-field.php:197
+msgid "Custom Action"
+msgstr ""
+
+#: includes/builder/fields/class-submit-field.php:202
+msgid "Action URL"
+msgstr ""
+
+#: includes/builder/fields/class-submit-field.php:204
+msgid "The form will be submitted to this URL instead of the default."
+msgstr ""
+
+#: includes/builder/fields/class-submit-field.php:208
+msgid "Validate Before Submit"
+msgstr ""
+
+#: includes/builder/fields/class-submit-field.php:210
+msgid "Check the form for errors before it is submitted."
 msgstr ""
 
 #: includes/builder/fields/class-tel-field.php:44
@@ -1822,33 +1895,37 @@ msgstr ""
 msgid "URL"
 msgstr ""
 
+#: includes/classes/class-admin-dashboard.php:26
 #: includes/classes/class-admin-dashboard.php:27
-#: includes/classes/class-admin-dashboard.php:28
 #: assets/dashboard/index.js:1
 #: src/dashboard/App.jsx:30
 #: src/dashboard/App.jsx:33
 msgid "CompactForm"
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:123
+#: includes/classes/class-admin-dashboard.php:122
 msgid "The CompactForm dashboard has not been built yet. Run \"npm install && npm run build:dashboard\" in the plugin folder."
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:136
-#: includes/classes/class-admin-dashboard.php:155
+#: includes/classes/class-admin-dashboard.php:135
+#: includes/classes/class-admin-dashboard.php:154
 msgid "Unauthorized."
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:143
+#: includes/classes/class-admin-dashboard.php:142
 msgid "Invalid data."
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:148
+#: includes/classes/class-admin-dashboard.php:147
 msgid "Settings saved."
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:171
+#: includes/classes/class-admin-dashboard.php:170
 msgid "Google reCAPTCHA settings saved."
+msgstr ""
+
+#: includes/classes/class-cf7-init.php:91
+msgid "Edit with CompactForm"
 msgstr ""
 
 #. translators: %d: contact form ID.
@@ -1867,17 +1944,19 @@ msgstr ""
 
 #: includes/extensions/class-default-mail.php:153
 #: assets/editor/index.js:7
-#: src/editor/components/Toolbar.jsx:138
+#: src/editor/components/Toolbar.jsx:142
 msgid "Fullscreen"
 msgstr ""
 
 #: includes/extensions/class-default-mail.php:154
 #: assets/editor/index.js:7
-#: src/editor/components/Toolbar.jsx:138
+#: src/editor/components/Toolbar.jsx:142
 msgid "Exit fullscreen"
 msgstr ""
 
 #: includes/extensions/class-default-mail.php:155
+#: assets/editor/index.js:6
+#: src/editor/components/TemplatesModal.jsx:276
 msgid "Preview"
 msgstr ""
 
@@ -1907,44 +1986,48 @@ msgstr ""
 msgid "%1$s - New Submission from %2$s"
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:83
+#: includes/extensions/class-form-builder.php:85
 msgid "Visual Editor"
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:122
+#: includes/extensions/class-form-builder.php:124
 msgid "Loading builder…"
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:160
+#: includes/extensions/class-form-builder.php:162
 msgid "Build this form visually"
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:161
+#: includes/extensions/class-form-builder.php:163
 msgid "Design fields, layout and styling by dragging — no tags to write."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:166
-#: includes/extensions/class-form-builder.php:170
+#: includes/extensions/class-form-builder.php:168
+#: includes/extensions/class-form-builder.php:172
 msgid "Edit with Builder"
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:174
+#: includes/extensions/class-form-builder.php:176
 msgid "Existing tags are imported as closely as possible; custom HTML, layout markup and other plugins’ tags may not carry over. Copy anything you need from the Form tab first — the builder regenerates this form’s markup on every save."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:176
+#: includes/extensions/class-form-builder.php:178
 msgid "Asked once per form."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:199
+#: includes/extensions/class-form-builder.php:201
 msgid "Could not switch this form to the builder."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:507
+#: includes/extensions/class-form-builder.php:523
+msgid "One or more fields have an error. Please check and try again."
+msgstr ""
+
+#: includes/extensions/class-form-builder.php:535
 msgid "Select options…"
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:508
+#: includes/extensions/class-form-builder.php:536
 #: assets/editor/index.js:3
 #: assets/editor/index.js:11
 #: src/editor/components/Select.jsx:97
@@ -1952,31 +2035,31 @@ msgstr ""
 msgid "Remove"
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:613
+#: includes/extensions/class-form-builder.php:641
 msgid "Invalid form."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1309
+#: includes/extensions/class-form-builder.php:1338
 #: assets/editor/index.js:8
 #: src/editor/hooks/useCf7Persistence.js:40
 msgid "Please give this form a title first."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1316
+#: includes/extensions/class-form-builder.php:1345
 #: assets/editor/index.js:8
 #: src/editor/hooks/useCf7Persistence.js:55
 msgid "Could not create the form."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1341
+#: includes/extensions/class-form-builder.php:1370
 msgid "Nothing to save."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1348
+#: includes/extensions/class-form-builder.php:1377
 msgid "Form not found."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1358
+#: includes/extensions/class-form-builder.php:1387
 msgid "Saved."
 msgstr ""
 
@@ -2017,28 +2100,28 @@ msgstr ""
 msgid "Date & Time Picker"
 msgstr ""
 
-#: includes/helpers/class-config.php:205
+#: includes/helpers/class-config.php:212
 msgid "Submit Button"
 msgstr ""
 
-#: includes/helpers/class-config.php:275
-#: includes/helpers/class-config.php:276
+#: includes/helpers/class-config.php:282
+#: includes/helpers/class-config.php:283
 msgid "Utilities"
 msgstr ""
 
-#: includes/helpers/class-config.php:279
+#: includes/helpers/class-config.php:286
 msgid "Layout Container"
 msgstr ""
 
-#: includes/helpers/class-config.php:286
+#: includes/helpers/class-config.php:293
 msgid "Webhook (Pabbly/Zapier)"
 msgstr ""
 
-#: includes/helpers/class-config.php:293
+#: includes/helpers/class-config.php:300
 msgid "Default Mail"
 msgstr ""
 
-#: includes/helpers/class-config.php:300
+#: includes/helpers/class-config.php:307
 msgid "Admin Bar Edit Link"
 msgstr ""
 
@@ -2062,63 +2145,165 @@ msgid "Plain Text"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:10
+#: src/dashboard/pages/Welcome.jsx:31
 msgid "Welcome to CompactForm"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:12
+#: src/dashboard/pages/Welcome.jsx:33
 msgid "Advanced fields and stylings for Contact Form 7, built by RSTheme. Enable what you need — each extension loads its assets only when a form actually uses it."
 msgstr ""
 
 #: assets/dashboard/index.js:1
 #: src/dashboard/pages/Extensions.jsx:69
-#: src/dashboard/pages/Welcome.jsx:23
+#: src/dashboard/pages/Welcome.jsx:44
 msgid "Active"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:30
+#: src/dashboard/pages/Welcome.jsx:54
+msgid "Go Pro"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:57
+msgid "Unlock the Full Power of"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:58
+msgid "CompactForm Pro"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:61
+msgid "Get advanced form features, premium templates, integrations and more. Take your Contact Form 7 experience to the next level with CompactForm Pro."
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:68
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:75
+msgid "Text Field"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:77
+msgid "Select"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:86
+msgid "PRO"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:88
+msgid "Your Name"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:90
+msgid "Email Address"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:92
+msgid "Message"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:101
+msgid "More Fields & Extensions"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:105
+#: src/dashboard/pages/Welcome.jsx:139
+msgid "Third Party Integrations"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:109
+#: src/dashboard/pages/Welcome.jsx:135
+msgid "Premium Templates"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:113
+msgid "Advanced Features"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:120
+msgid "What you get with Pro?"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:121
+msgid "More flexibility. More control. More possibilities."
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:127
+msgid "Advanced Form Fields"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:131
+msgid "Powerful Extensions"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:143
+msgid "Priority Support"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:153
 msgid "Need any help?"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:31
+#: src/dashboard/pages/Welcome.jsx:154
 msgid "Run into an issue or need a hand? Our team is here to help on the support portal."
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:35
+#: src/dashboard/pages/Welcome.jsx:158
 msgid "Create a ticket"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:40
+#: src/dashboard/pages/Welcome.jsx:163
 msgid "Enjoying the plugin?"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:41
+#: src/dashboard/pages/Welcome.jsx:164
 msgid "A quick review really helps and keeps development going."
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:45
+#: src/dashboard/pages/Welcome.jsx:168
 msgid "Leave a review"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:50
+#: src/dashboard/pages/Welcome.jsx:173
 msgid "Knowledge base"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:51
+#: src/dashboard/pages/Welcome.jsx:174
 msgid "Read the docs to learn how to set up each extension step by step."
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:55
+#: src/dashboard/pages/Welcome.jsx:178
 msgid "Read documentation"
 msgstr ""
 
@@ -2139,20 +2324,29 @@ msgid "Free + Pro"
 msgstr ""
 
 #: assets/dashboard/index.js:1
+#: assets/editor/index.js:6
 #: src/dashboard/components/elements/Header.jsx:33
+#: src/editor/components/TemplatesModal.jsx:174
 msgid "Free"
 msgstr ""
 
 #: assets/dashboard/index.js:1
+#: assets/editor/index.js:6
 #: assets/editor/index.js:7
 #: src/dashboard/components/elements/Header.jsx:34
 #: src/editor/components/Palette.jsx:24
+#: src/editor/components/TemplatesModal.jsx:173
+#: src/editor/components/TemplatesModal.jsx:258
 msgid "Pro"
 msgstr ""
 
 #: assets/dashboard/index.js:1
 #: assets/editor/index.js:3
+#: assets/editor/index.js:6
 #: src/dashboard/components/elements/ElementsActions.jsx:6
+#: src/editor/components/TemplatesModal.jsx:162
+#: src/editor/components/TemplatesModal.jsx:185
+#: src/editor/components/TemplatesModal.jsx:206
 #: src/editor/components/WebhookTab.jsx:217
 msgid "All"
 msgstr ""
@@ -2161,7 +2355,7 @@ msgstr ""
 #: assets/editor/index.js:6
 #: src/dashboard/components/elements/ElementsActions.jsx:27
 #: src/dashboard/pages/Configuration.jsx:14
-#: src/editor/components/Toolbar.jsx:51
+#: src/editor/components/Toolbar.jsx:53
 msgid "Saving…"
 msgstr ""
 
@@ -2318,7 +2512,7 @@ msgstr ""
 #: assets/editor/index.js:7
 #: src/editor/components/DeviceSettings.jsx:8
 #: src/editor/components/DeviceSettings.jsx:14
-#: src/editor/components/Toolbar.jsx:85
+#: src/editor/components/Toolbar.jsx:87
 msgid "Tablet"
 msgstr ""
 
@@ -2326,14 +2520,14 @@ msgstr ""
 #: assets/editor/index.js:7
 #: src/editor/components/DeviceSettings.jsx:9
 #: src/editor/components/DeviceSettings.jsx:15
-#: src/editor/components/Toolbar.jsx:86
+#: src/editor/components/Toolbar.jsx:88
 msgid "Mobile"
 msgstr ""
 
 #: assets/editor/index.js:1
 #: assets/editor/index.js:7
 #: src/editor/components/DeviceSettings.jsx:13
-#: src/editor/components/Toolbar.jsx:84
+#: src/editor/components/Toolbar.jsx:86
 msgid "Desktop"
 msgstr ""
 
@@ -2525,7 +2719,9 @@ msgid "Fetched once, now. The address is not saved — the words are."
 msgstr ""
 
 #: assets/editor/index.js:3
+#: assets/editor/index.js:6
 #: src/editor/components/SpamProtectionTab.jsx:264
+#: src/editor/components/TemplatesModal.jsx:281
 msgid "Importing…"
 msgstr ""
 
@@ -2737,13 +2933,6 @@ msgid "Value is"
 msgstr ""
 
 #: assets/editor/index.js:5
-#: assets/editor/index.js:12
-#: src/editor/components/ConditionsControl.jsx:76
-#: src/editor/components/WebhookTab.jsx:351
-msgid "Value"
-msgstr ""
-
-#: assets/editor/index.js:5
 #: src/editor/components/WebhookTab.jsx:385
 msgid "Your API key"
 msgstr ""
@@ -2821,33 +3010,102 @@ msgid "Global settings"
 msgstr ""
 
 #: assets/editor/index.js:6
-#: src/editor/components/Toolbar.jsx:53
-msgid "Saved ✓"
+#: src/editor/components/TemplatesModal.jsx:37
+msgid "Previous"
+msgstr ""
+
+#: assets/editor/index.js:6
+#: src/editor/components/TemplatesModal.jsx:44
+msgid "Next"
+msgstr ""
+
+#: assets/editor/index.js:6
+#: assets/editor/index.js:8
+#: src/editor/components/Navigator.jsx:303
+#: src/editor/components/TemplatesModal.jsx:52
+#: src/editor/components/TemplatesModal.jsx:143
+msgid "Close"
+msgstr ""
+
+#: assets/editor/index.js:6
+#: src/editor/components/TemplatesModal.jsx:133
+#: src/editor/components/TemplatesModal.jsx:310
+msgid "Templates"
+msgstr ""
+
+#: assets/editor/index.js:6
+#: src/editor/components/TemplatesModal.jsx:137
+msgid "Refresh"
+msgstr ""
+
+#: assets/editor/index.js:6
+#: src/editor/components/TemplatesModal.jsx:153
+msgid "Search templates…"
+msgstr ""
+
+#: assets/editor/index.js:6
+#: src/editor/components/TemplatesModal.jsx:160
+msgid "Plan"
+msgstr ""
+
+#: assets/editor/index.js:6
+#: src/editor/components/TemplatesModal.jsx:183
+msgid "Badges"
+msgstr ""
+
+#: assets/editor/index.js:6
+#: src/editor/components/TemplatesModal.jsx:204
+msgid "Categories"
+msgstr ""
+
+#: assets/editor/index.js:6
+#: src/editor/components/TemplatesModal.jsx:226
+msgid "Loading templates…"
+msgstr ""
+
+#: assets/editor/index.js:6
+#: src/editor/components/TemplatesModal.jsx:239
+msgid "No templates match."
+msgstr ""
+
+#: assets/editor/index.js:6
+#: src/editor/components/TemplatesModal.jsx:253
+msgid "View screenshot"
+msgstr ""
+
+#: assets/editor/index.js:6
+#: src/editor/components/TemplatesModal.jsx:282
+msgid "Import"
 msgstr ""
 
 #: assets/editor/index.js:6
 #: src/editor/components/Toolbar.jsx:55
+msgid "Saved ✓"
+msgstr ""
+
+#: assets/editor/index.js:6
+#: src/editor/components/Toolbar.jsx:57
 msgid "Retry"
 msgstr ""
 
 #: assets/editor/index.js:6
-#: src/editor/components/Toolbar.jsx:56
+#: src/editor/components/Toolbar.jsx:58
 msgid "Save"
 msgstr ""
 
 #: assets/editor/index.js:6
-#: src/editor/components/Toolbar.jsx:69
+#: src/editor/components/Toolbar.jsx:71
 msgid "Builder"
 msgstr ""
 
 #: assets/editor/index.js:6
-#: src/editor/components/Toolbar.jsx:70
+#: src/editor/components/Toolbar.jsx:72
 msgid "Generated CF7"
 msgstr ""
 
 #. translators: %d: number of fields on the canvas.
 #: assets/editor/index.js:7
-#: src/editor/components/Toolbar.jsx:76
+#: src/editor/components/Toolbar.jsx:78
 #, js-format
 msgid "%d field"
 msgid_plural "%d fields"
@@ -2855,52 +3113,52 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: assets/editor/index.js:7
-#: src/editor/components/Toolbar.jsx:79
+#: src/editor/components/Toolbar.jsx:81
 msgid "rendering…"
 msgstr ""
 
 #: assets/editor/index.js:7
-#: src/editor/components/Toolbar.jsx:102
+#: src/editor/components/Toolbar.jsx:106
 msgid "Navigator (form structure)"
 msgstr ""
 
 #: assets/editor/index.js:7
-#: src/editor/components/Toolbar.jsx:129
+#: src/editor/components/Toolbar.jsx:133
 msgid "Undo (Ctrl+Z)"
 msgstr ""
 
 #: assets/editor/index.js:7
-#: src/editor/components/Toolbar.jsx:130
+#: src/editor/components/Toolbar.jsx:134
 msgid "Redo (Ctrl+Y)"
 msgstr ""
 
 #: assets/editor/index.js:7
-#: src/editor/components/Toolbar.jsx:132
+#: src/editor/components/Toolbar.jsx:136
 msgid "Export form (JSON)"
 msgstr ""
 
 #: assets/editor/index.js:7
-#: src/editor/components/Toolbar.jsx:133
+#: src/editor/components/Toolbar.jsx:137
 msgid "Import form (JSON)"
 msgstr ""
 
 #: assets/editor/index.js:7
-#: src/editor/components/Toolbar.jsx:137
+#: src/editor/components/Toolbar.jsx:141
 msgid "Dark theme"
 msgstr ""
 
 #: assets/editor/index.js:7
-#: src/editor/components/Toolbar.jsx:137
+#: src/editor/components/Toolbar.jsx:141
 msgid "Light theme"
 msgstr ""
 
 #: assets/editor/index.js:7
-#: src/editor/components/Toolbar.jsx:142
+#: src/editor/components/Toolbar.jsx:146
 msgid "Save form layout"
 msgstr ""
 
 #: assets/editor/index.js:7
-#: src/editor/components/Toolbar.jsx:142
+#: src/editor/components/Toolbar.jsx:146
 msgid "No unsaved changes"
 msgstr ""
 
@@ -2981,18 +3239,13 @@ msgid "Navigator"
 msgstr ""
 
 #: assets/editor/index.js:8
-#: src/editor/components/Navigator.jsx:303
-msgid "Close"
-msgstr ""
-
-#: assets/editor/index.js:8
-#: src/editor/hooks/useImportExport.js:46
+#: src/editor/hooks/useImportExport.js:48
 msgid "Could not import: not a CompactForm export."
 msgstr ""
 
 #. translators: %d: number of fields in the imported file.
 #: assets/editor/index.js:9
-#: src/editor/hooks/useImportExport.js:54
+#: src/editor/hooks/useImportExport.js:56
 #, js-format
 msgid "Import %d field and mail settings? This replaces the current form and saves it immediately."
 msgid_plural "Import %d fields and mail settings? This replaces the current form and saves it immediately."
@@ -3001,7 +3254,7 @@ msgstr[1] ""
 
 #. translators: %d: number of fields in the imported file.
 #: assets/editor/index.js:10
-#: src/editor/hooks/useImportExport.js:59
+#: src/editor/hooks/useImportExport.js:61
 #, js-format
 msgid "Import %d field? This replaces the current form and saves it immediately."
 msgid_plural "Import %d fields? This replaces the current form and saves it immediately."
@@ -3009,17 +3262,17 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: assets/editor/index.js:10
-#: src/editor/hooks/useImportExport.js:107
+#: src/editor/hooks/useImportExport.js:109
 msgid "Could not import: that file is not valid JSON."
 msgstr ""
 
 #: assets/editor/index.js:10
-#: src/editor/components/App.jsx:206
+#: src/editor/components/App.jsx:207
 msgid "Generated from the builder on the server. Save the form with CF7’s Save button."
 msgstr ""
 
 #: assets/editor/index.js:10
-#: src/editor/components/App.jsx:214
+#: src/editor/components/App.jsx:215
 msgid "(empty form)"
 msgstr ""
 
@@ -3096,6 +3349,16 @@ msgstr ""
 #: src/editor/fields/ContainerPreview.jsx:205
 #, js-format
 msgid "%d columns"
+msgstr ""
+
+#: assets/editor/index.js:12
+#: src/editor/fields/HiddenPreview.jsx:5
+msgid "field"
+msgstr ""
+
+#: assets/editor/index.js:12
+#: src/editor/fields/HiddenPreview.jsx:13
+msgid "(empty)"
 msgstr ""
 
 #: assets/editor/index.js:12

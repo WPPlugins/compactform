@@ -373,9 +373,7 @@ class Default_Mail
 
     private function normalize_field_name(string $name): string
     {
-        $name = strtolower($name);
-
-        return trim(preg_replace('/[^a-z0-9_\-]/', '-', $name), '-');
+        return trim(preg_replace('/[^A-Za-z0-9_\-]/', '-', $name), '-');
     }
 
     private function repeater_groups(array $schema): array

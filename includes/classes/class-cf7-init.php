@@ -24,6 +24,7 @@ final class CF7_Init {
 		add_action( 'wp_enqueue_scripts', [ $this, 'enqueue_theme_css' ] );
 		add_action( 'admin_enqueue_scripts', [ $this, 'enqueue_admin_theme_css' ] );
 		add_action( 'init', [ $this, 'load_extensions' ], 0 );
+		add_action( 'admin_enqueue_scripts', [ $this, 'enqueue_list_row_action' ] );
 		// Catch-all for styles enqueued too late for wp_head (a page builder rendering a form
 		// at wp_footer priority). WP_Styles::do_items() skips anything already printed, so this
 		// is a no-op on every normal page and only flushes what a late renderer queued.
@@ -61,6 +62,45 @@ final class CF7_Init {
 
 	private function slug_to_class_name( string $slug ): string {
 		return str_replace( ' ', '_', ucwords( str_replace( [ '-', '_' ], ' ', $slug ) ) );
+	}
+
+	/**
+	 * Adds an "Edit with CompactForm" row action to the CF7 forms list table.
+	 *
+	 * CF7's WPCF7_Contact_Form_List_Table::handle_row_actions() hardcodes its actions and
+	 * WP_List_Table::row_actions() has no filter, so the link is added client-side. It points at
+	 * the same edit URL as the core Edit action.
+	 */
+	public function enqueue_list_row_action( string $hook ): void {
+		if ( 'toplevel_page_wpcf7' !== $hook ) {
+			return;
+		}
+
+		// Read-only page-context flags (list screen, or a single form's screen?), not
+		// submitted/processed data — nothing is mutated here, so there's no CSRF surface a
+		// nonce would protect.
+		if ( isset( $_GET['post'] ) || isset( $_GET['action'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+			return;
+		}
+
+		wp_register_script( 'fcf7-list-row-action', false, [], FCF7_VERSION, true );
+		wp_enqueue_script( 'fcf7-list-row-action' );
+		wp_add_inline_script(
+			'fcf7-list-row-action',
+			'(function(){'
+			. 'var label=' . wp_json_encode( __( 'Edit with CompactForm', 'compactform' ) ) . ';'
+			. 'var rows=document.querySelectorAll("#the-list .row-actions");'
+			. 'Array.prototype.forEach.call(rows,function(row){'
+			. 'var edit=row.querySelector(".edit a");'
+			. 'if(!edit||row.querySelector(".fcf7-builder-edit")){return;}'
+			// row_actions() puts its " | " separator inside every span but the last one.
+			. 'var last=row.lastElementChild;'
+			. 'if(last){last.appendChild(document.createTextNode(" | "));}'
+			. 'var span=document.createElement("span");span.className="fcf7-builder-edit";'
+			. 'var link=document.createElement("a");link.href=edit.href;link.textContent=label;'
+			. 'span.appendChild(link);row.appendChild(span);'
+			. '});})();'
+		);
 	}
 
 	public function register_vendor_assets(): void {
