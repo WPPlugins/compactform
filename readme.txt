@@ -9,7 +9,7 @@ Requires at least: 6.4
 Tested up to: 7.1.2
 Requires PHP: 7.4
 Requires Plugins: contact-form-7
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -260,6 +260,17 @@ Designed and Developed with ♥ by [**RSTheme**](https://rstheme.com/)
 3. Make sure **Contact Form 7** is installed and activated.
 4. Open a Contact Form 7 form's edit screen, switch to the **Visual Editor** tab, and click **Edit with Builder** to start building — or create a new form with the builder enabled from the start.
 
+
+== Our Plugins ==
+
+* [Ultimate Data Table Addon For Elementor](https://wordpress.org/plugins/ultimate-data-table-addon-for-elementor/)
+* [Ultimate Coming Soon Page, Maintenance Mode & Under Construction – Gutenberg Block Builder & Landing Page](https://wordpress.org/plugins/ultimate-coming-soon/)
+* [RS Template Builder For Elementor - Complete Control Over Headers, Footers & More](https://wordpress.org/plugins/rs-template-builder/)
+* [Fancy Post Grid – Ultimate Post Grid Builder](https://wordpress.org/plugins/fancy-post-grid/)
+* [Shortcodes for Elementor](https://wordpress.org/plugins/shortcode-elementor/)
+* [Elentix Addons for Elementor — Widgets, Extensions & Effects](https://wordpress.org/plugins/elentix-addons-for-elementor/)
+
+
 == Frequently Asked Questions ==
 
 = What does this plugin do? =
@@ -328,6 +339,15 @@ Support is available through the plugin's support forum on WordPress.org. Setup 
 5. CompactForm dashboard — enable or disable individual field types.
 
 == Changelog ==
+
+= 1.1.1 =
+* Fix: Missing docs link.
+
+= 1.1.0 =
+* Added: Template library.
+* Optimize: Optimize form visual builder.
+* Security: Improved secirity & stability.
+* Fix: Minor css issue.
 
 = 1.0.0 =
 * Initial release with the drag-and-drop visual builder, 30 free field types, per-field styling, conditional logic, form import, webhook integration, and admin bar quick access.

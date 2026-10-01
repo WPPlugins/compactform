@@ -5,8 +5,8 @@ namespace CompactForm\Helpers;
 defined('ABSPATH') || die();
 
 class Config {
-	
 	public static string $inactive_extensions_key = 'fcf7_inactive_addons';
+	public const ROOT_URL = "https://compactform.rstheme.com/docs";
 
 	public static function get_vendor_assets(): array {
 		return [
@@ -61,7 +61,7 @@ class Config {
 			],
 		];
 	}
-	
+
 	public static function get_extensions_map(): array {
 		$map = [
 			'form-fields' => [
@@ -70,147 +70,147 @@ class Config {
 				'elements' => [
 					'star-rating'      => [
 						'title'  => __('Star Rating', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/star-rating/',
 						'isPro'  => false,
 						'hasCss' => true,
 						'hasJs'  => true,
 					],
 					'country-dropdown' => [
 						'title'  => __('Country Dropdown', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/country/',
 						'isPro'  => false,
 						'hasCss' => true,
 						'hasJs'  => true,
 					],
 					'date-picker'      => [
 						'title'  => __('Date Picker', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/date-picker/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => true,
 					],
 					'time-picker'      => [
 						'title'  => __('Time Picker', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/time-picker/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => true,
 					],
 					'datetime-picker'  => [
 						'title'  => __('Date & Time Picker', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/date-and-time-2/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => true,
 					],
 					'signature'        => [
 						'title'  => __('Digital Signature', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/digital-signature/',
 						'isPro'  => false,
 						'hasCss' => true,
 						'hasJs'  => true,
 					],
 					'range-slider' => [
 						'title'  => __('Range Slider', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/range-slider/',
 						'isPro'  => false,
 						'hasCss' => true,
 						'hasJs'  => true,
 					],
 					'spam-protection' => [
 						'title'  => __('Spam Protection', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/spam-protection/',
 						'isPro'  => false,
 						'hasCss' => true,
 						'hasJs'  => true,
 					],
 					'google-recaptcha' => [
 						'title'  => __('Google reCAPTCHA', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/google-recaptcha/',
 						'isPro'  => false,
 						'hasCss' => true,
 						'hasJs'  => true,
 					],
 				],
 			],
-			
+
 			'basic-fields' => [
 				'title'    => __('Basic Fields', 'compactform'),
 				'tabTitle' => __('Basic Fields', 'compactform'),
 				'elements' => [
 					'text'     => [
 						'title'  => __('Text', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/text-2/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'email'    => [
 						'title'  => __('Email', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/email/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'tel'      => [
 						'title'  => __('Phone', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/phone/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'url'      => [
 						'title'  => __('URL', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/url/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'number'   => [
 						'title'  => __('Number', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/number/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'date'     => [
 						'title'  => __('Date', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/date/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'textarea' => [
 						'title'  => __('Textarea', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/textarea/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'quiz'     => [
 						'title'  => __('Quiz', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/quiz/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'file'     => [
 						'title'  => __('File Upload', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/file-upload/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'hidden'   => [
 						'title'  => __('Hidden', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/hidden/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'submit'   => [
 						'title'  => __('Submit Button', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/submit/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
@@ -223,28 +223,28 @@ class Config {
 				'elements' => [
 					'select'     => [
 						'title'  => __('Dropdown', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/dropdown/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'radio'      => [
 						'title'  => __('Radio', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/radio/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'checkbox'   => [
 						'title'  => __('Checkbox', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/checkbox/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'acceptance' => [
 						'title'  => __('Acceptance', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/acceptance/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
@@ -257,21 +257,21 @@ class Config {
 				'elements' => [
 					'heading' => [
 						'title'  => __('Heading', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/heading/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'divider' => [
 						'title'  => __('Divider', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/divider/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'html' => [
 						'title'  => __('Raw HTML', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/raw-html/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
@@ -284,28 +284,28 @@ class Config {
 				'elements' => [
 					'container'    => [
 						'title'  => __('Layout Container', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/container/',
 						'isPro'  => false,
 						'hasCss' => true,
 						'hasJs'  => false,
 					],
 					'webhook'      => [
 						'title'  => __('Webhook (Pabbly/Zapier)', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/form-settings/webhook/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'default-mail' => [
 						'title'  => __('Default Mail', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/create-form/mail-settings-email-template/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
 					'admin-bar'    => [
 						'title'  => __('Admin Bar Edit Link', 'compactform'),
-						'docUrl' => '#',
+						'docUrl' => Config::ROOT_URL . '/compactform/create-form/create-first-form/',
 						'isPro'  => false,
 						'hasCss' => false,
 						'hasJs'  => false,
