@@ -9,7 +9,7 @@ Requires at least: 6.4
 Tested up to: 7.1.2
 Requires PHP: 7.4
 Requires Plugins: contact-form-7
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -340,13 +340,16 @@ Support is available through the plugin's support forum on WordPress.org. Setup 
 
 == Changelog ==
 
+= 1.1.2 =
+* Minor: Bug fix.
+
 = 1.1.1 =
 * Fix: Missing docs link.
 
 = 1.1.0 =
 * Added: Template library.
 * Optimize: Optimize form visual builder.
-* Security: Improved secirity & stability.
+* Security: Improved security & stability.
 * Fix: Minor css issue.
 
 = 1.0.0 =
