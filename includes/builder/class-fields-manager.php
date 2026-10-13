@@ -47,6 +47,7 @@ class Fields_Manager {
 		$this->register_if_active( 'acceptance', Fields\Acceptance_Field::class );
 
 		$this->register_if_active( 'heading', Fields\Heading_Field::class );
+		$this->register_if_active( 'icon', Fields\Icon_Field::class );
 		$this->register_if_active( 'divider', Fields\Divider_Field::class );
 		$this->register_if_active( 'html', Fields\Html_Field::class );
 

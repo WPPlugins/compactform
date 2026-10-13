@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: CompactForm – Drag & Drop Form Builder for Contact Form 7 1.1.2\n"
+"Project-Id-Version: CompactForm – Drag & Drop Form Builder for Contact Form 7 1.1.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/compactform\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-06T10:41:35+00:00\n"
+"POT-Creation-Date: 2026-10-13T11:42:34+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: compactform\n"
@@ -52,7 +52,7 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-advanced-control.php:16
 #: includes/builder/class-builder.php:89
 #: includes/builder/fields/class-hidden-field.php:69
-#: includes/builder/fields/class-submit-field.php:187
+#: includes/builder/fields/class-submit-field.php:412
 #: assets/editor/index.js:3
 #: assets/editor/index.js:8
 #: src/editor/components/Props.jsx:34
@@ -68,14 +68,14 @@ msgstr ""
 #: includes/builder/fields/class-quiz-field.php:109
 #: includes/builder/fields/class-range-slider-field.php:308
 #: includes/builder/fields/class-signature-field.php:306
-#: includes/builder/fields/class-submit-field.php:116
+#: includes/builder/fields/class-submit-field.php:146
 msgid "Margin"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-advanced-control.php:36
 #: includes/builder/fields/class-container-field.php:196
 #: includes/builder/fields/class-hidden-field.php:74
-#: includes/builder/fields/class-submit-field.php:192
+#: includes/builder/fields/class-submit-field.php:417
 msgid "CSS Class"
 msgstr ""
 
@@ -182,6 +182,8 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-list-style-control.php:248
 #: includes/builder/controls/class-border-control.php:23
 #: includes/builder/controls/class-typography-control.php:34
+#: includes/builder/fields/class-submit-field.php:160
+#: includes/builder/fields/class-submit-field.php:359
 #: assets/editor/index.js:12
 #: src/editor/components/TypographyControl.jsx:9
 #: src/editor/components/TypographyControl.jsx:16
@@ -213,7 +215,7 @@ msgstr ""
 #: includes/builder/fields/class-signature-field.php:245
 #: includes/builder/fields/class-spam-protection-field.php:606
 #: includes/builder/fields/class-spam-protection-field.php:677
-#: includes/builder/fields/class-submit-field.php:65
+#: includes/builder/fields/class-submit-field.php:81
 #: assets/editor/index.js:12
 #: src/editor/components/TypographyControl.jsx:72
 msgid "Typography"
@@ -229,7 +231,11 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-list-style-control.php:474
 #: includes/builder/fields/class-acceptance-field.php:248
 #: includes/builder/fields/class-acceptance-field.php:263
+#: includes/builder/fields/class-icon-field.php:149
+#: includes/builder/fields/class-icon-field.php:169
 #: includes/builder/fields/class-quiz-field.php:104
+#: includes/builder/fields/class-submit-field.php:333
+#: includes/builder/fields/class-submit-field.php:344
 #: assets/editor/index.js:12
 #: src/editor/components/BoxShadowControl.jsx:51
 msgid "Color"
@@ -240,6 +246,12 @@ msgid "Field Icon"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-field-icon-control.php:24
+#: includes/builder/fields/class-icon-field.php:30
+#: includes/builder/fields/class-icon-field.php:50
+#: includes/builder/fields/class-icon-field.php:55
+#: includes/builder/fields/class-submit-field.php:55
+#: includes/builder/fields/class-submit-field.php:292
+#: includes/helpers/class-config.php:266
 #: assets/editor/index.js:11
 #: src/editor/components/IconPicker.jsx:63
 msgid "Icon"
@@ -248,7 +260,9 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-field-icon-control.php:45
 #: includes/builder/abstracts/traits/trait-list-style-control.php:397
 #: includes/builder/fields/class-acceptance-field.php:192
+#: includes/builder/fields/class-icon-field.php:67
 #: includes/builder/fields/class-range-slider-field.php:343
+#: includes/builder/fields/class-submit-field.php:303
 #: assets/editor/index.js:12
 #: src/editor/components/TypographyControl.jsx:81
 msgid "Size"
@@ -256,20 +270,29 @@ msgstr ""
 
 #: includes/builder/abstracts/traits/trait-field-icon-control.php:62
 #: includes/builder/abstracts/traits/trait-field-icon-control.php:72
+#: includes/builder/fields/class-submit-field.php:153
+#: includes/builder/fields/class-submit-field.php:157
+#: includes/builder/fields/class-submit-field.php:352
+#: includes/builder/fields/class-submit-field.php:356
 #: assets/editor/index.js:12
 #: src/editor/components/BoxShadowControl.jsx:66
 msgid "Position"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-field-icon-control.php:76
+#: includes/builder/fields/class-submit-field.php:161
+#: includes/builder/fields/class-submit-field.php:360
 msgid "Relative"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-field-icon-control.php:77
+#: includes/builder/fields/class-submit-field.php:162
+#: includes/builder/fields/class-submit-field.php:361
 msgid "Absolute"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-field-icon-control.php:78
+#: includes/builder/fields/class-submit-field.php:362
 msgid "Unset"
 msgstr ""
 
@@ -278,15 +301,20 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-label-style-control.php:54
 #: includes/builder/fields/class-heading-field.php:94
 #: includes/builder/fields/class-html-field.php:114
+#: includes/builder/fields/class-icon-field.php:81
 #: includes/builder/fields/class-range-slider-field.php:522
 #: includes/builder/fields/class-signature-field.php:259
-#: includes/builder/fields/class-submit-field.php:76
+#: includes/builder/fields/class-submit-field.php:92
+#: includes/builder/fields/class-submit-field.php:173
+#: includes/builder/fields/class-submit-field.php:370
 #: assets/editor/index.js:1
 #: src/editor/components/DimensionsControl.jsx:7
 msgid "Left"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-field-icon-control.php:108
+#: includes/builder/fields/class-submit-field.php:193
+#: includes/builder/fields/class-submit-field.php:380
 #: assets/editor/index.js:1
 #: src/editor/components/DimensionsControl.jsx:4
 msgid "Top"
@@ -297,15 +325,20 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-label-style-control.php:62
 #: includes/builder/fields/class-heading-field.php:102
 #: includes/builder/fields/class-html-field.php:122
+#: includes/builder/fields/class-icon-field.php:89
 #: includes/builder/fields/class-range-slider-field.php:530
 #: includes/builder/fields/class-signature-field.php:267
-#: includes/builder/fields/class-submit-field.php:84
+#: includes/builder/fields/class-submit-field.php:100
+#: includes/builder/fields/class-submit-field.php:183
+#: includes/builder/fields/class-submit-field.php:390
 #: assets/editor/index.js:1
 #: src/editor/components/DimensionsControl.jsx:5
 msgid "Right"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-field-icon-control.php:142
+#: includes/builder/fields/class-submit-field.php:203
+#: includes/builder/fields/class-submit-field.php:400
 #: assets/editor/index.js:1
 #: src/editor/components/DimensionsControl.jsx:6
 msgid "Bottom"
@@ -321,9 +354,10 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-label-style-control.php:49
 #: includes/builder/fields/class-heading-field.php:89
 #: includes/builder/fields/class-html-field.php:109
+#: includes/builder/fields/class-icon-field.php:76
 #: includes/builder/fields/class-range-slider-field.php:517
 #: includes/builder/fields/class-signature-field.php:254
-#: includes/builder/fields/class-submit-field.php:71
+#: includes/builder/fields/class-submit-field.php:87
 msgid "Alignment"
 msgstr ""
 
@@ -338,9 +372,10 @@ msgstr ""
 #: includes/builder/fields/class-container-field.php:132
 #: includes/builder/fields/class-heading-field.php:98
 #: includes/builder/fields/class-html-field.php:118
+#: includes/builder/fields/class-icon-field.php:85
 #: includes/builder/fields/class-range-slider-field.php:526
 #: includes/builder/fields/class-signature-field.php:263
-#: includes/builder/fields/class-submit-field.php:80
+#: includes/builder/fields/class-submit-field.php:96
 msgid "Center"
 msgstr ""
 
@@ -349,13 +384,14 @@ msgstr ""
 #: includes/builder/fields/class-acceptance-field.php:95
 #: includes/builder/fields/class-container-field.php:168
 #: includes/builder/fields/class-html-field.php:136
+#: includes/builder/fields/class-icon-field.php:121
 #: includes/builder/fields/class-range-slider-field.php:487
 #: includes/builder/fields/class-signature-field.php:110
 #: includes/builder/fields/class-signature-field.php:295
 #: includes/builder/fields/class-spam-protection-field.php:595
 #: includes/builder/fields/class-spam-protection-field.php:686
 #: includes/builder/fields/class-spam-protection-field.php:755
-#: includes/builder/fields/class-submit-field.php:110
+#: includes/builder/fields/class-submit-field.php:140
 msgid "Padding"
 msgstr ""
 
@@ -364,6 +400,7 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-multi-select-style-control.php:108
 #: includes/builder/fields/class-acceptance-field.php:106
 #: includes/builder/fields/class-container-field.php:185
+#: includes/builder/fields/class-icon-field.php:127
 #: includes/builder/fields/class-range-slider-field.php:279
 #: includes/builder/fields/class-range-slider-field.php:356
 #: includes/builder/fields/class-range-slider-field.php:498
@@ -373,13 +410,14 @@ msgstr ""
 #: includes/builder/fields/class-spam-protection-field.php:639
 #: includes/builder/fields/class-spam-protection-field.php:721
 #: includes/builder/fields/class-spam-protection-field.php:766
-#: includes/builder/fields/class-submit-field.php:104
+#: includes/builder/fields/class-submit-field.php:134
 msgid "Border Radius"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-field-style-control.php:102
 #: includes/builder/fields/class-range-slider-field.php:267
 #: includes/builder/fields/class-signature-field.php:188
+#: includes/builder/fields/class-submit-field.php:123
 msgid "Height"
 msgstr ""
 
@@ -389,10 +427,12 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-multi-select-style-control.php:145
 #: includes/builder/fields/class-acceptance-field.php:118
 #: includes/builder/fields/class-acceptance-field.php:241
+#: includes/builder/fields/class-icon-field.php:145
 #: includes/builder/fields/class-range-slider-field.php:370
 #: includes/builder/fields/class-signature-field.php:342
 #: includes/builder/fields/class-spam-protection-field.php:774
-#: includes/builder/fields/class-submit-field.php:133
+#: includes/builder/fields/class-submit-field.php:235
+#: includes/builder/fields/class-submit-field.php:329
 #: assets/editor/index.js:12
 #: src/editor/components/TypographyControl.jsx:17
 msgid "Normal"
@@ -405,6 +445,8 @@ msgstr ""
 #: includes/builder/fields/class-acceptance-field.php:125
 #: includes/builder/fields/class-acceptance-field.php:156
 #: includes/builder/fields/class-container-field.php:163
+#: includes/builder/fields/class-icon-field.php:154
+#: includes/builder/fields/class-icon-field.php:174
 #: includes/builder/fields/class-range-slider-field.php:377
 #: includes/builder/fields/class-range-slider-field.php:421
 #: includes/builder/fields/class-range-slider-field.php:479
@@ -415,8 +457,8 @@ msgstr ""
 #: includes/builder/fields/class-spam-protection-field.php:705
 #: includes/builder/fields/class-spam-protection-field.php:787
 #: includes/builder/fields/class-spam-protection-field.php:814
-#: includes/builder/fields/class-submit-field.php:142
-#: includes/builder/fields/class-submit-field.php:167
+#: includes/builder/fields/class-submit-field.php:244
+#: includes/builder/fields/class-submit-field.php:269
 msgid "Background Color"
 msgstr ""
 
@@ -426,6 +468,7 @@ msgstr ""
 #: includes/builder/fields/class-acceptance-field.php:133
 #: includes/builder/fields/class-container-field.php:180
 #: includes/builder/fields/class-html-field.php:131
+#: includes/builder/fields/class-icon-field.php:159
 #: includes/builder/fields/class-range-slider-field.php:509
 #: includes/builder/fields/class-signature-field.php:142
 #: includes/builder/fields/class-signature-field.php:200
@@ -433,7 +476,7 @@ msgstr ""
 #: includes/builder/fields/class-spam-protection-field.php:631
 #: includes/builder/fields/class-spam-protection-field.php:713
 #: includes/builder/fields/class-spam-protection-field.php:795
-#: includes/builder/fields/class-submit-field.php:147
+#: includes/builder/fields/class-submit-field.php:249
 msgid "Border"
 msgstr ""
 
@@ -448,8 +491,8 @@ msgstr ""
 #: includes/builder/fields/class-signature-field.php:150
 #: includes/builder/fields/class-signature-field.php:373
 #: includes/builder/fields/class-signature-field.php:414
-#: includes/builder/fields/class-submit-field.php:152
-#: includes/builder/fields/class-submit-field.php:178
+#: includes/builder/fields/class-submit-field.php:254
+#: includes/builder/fields/class-submit-field.php:280
 #: assets/editor/index.js:12
 #: src/editor/components/BoxShadowControl.jsx:42
 msgid "Box Shadow"
@@ -462,11 +505,12 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-field-style-control.php:203
 #: includes/builder/abstracts/traits/trait-list-style-control.php:365
 #: includes/builder/fields/class-acceptance-field.php:164
+#: includes/builder/fields/class-icon-field.php:179
 #: includes/builder/fields/class-range-slider-field.php:385
 #: includes/builder/fields/class-range-slider-field.php:429
 #: includes/builder/fields/class-signature-field.php:405
 #: includes/builder/fields/class-spam-protection-field.php:822
-#: includes/builder/fields/class-submit-field.php:172
+#: includes/builder/fields/class-submit-field.php:274
 msgid "Border Color"
 msgstr ""
 
@@ -639,7 +683,7 @@ msgstr ""
 #: includes/builder/fields/class-signature-field.php:172
 #: includes/builder/fields/class-signature-field.php:279
 #: includes/builder/fields/class-spam-protection-field.php:661
-#: includes/builder/fields/class-submit-field.php:93
+#: includes/builder/fields/class-submit-field.php:109
 #: assets/editor/index.js:12
 #: src/editor/components/BorderControl.jsx:31
 msgid "Width"
@@ -743,16 +787,18 @@ msgstr ""
 #: includes/builder/fields/class-signature-field.php:389
 #: includes/builder/fields/class-spam-protection-field.php:615
 #: includes/builder/fields/class-spam-protection-field.php:697
-#: includes/builder/fields/class-submit-field.php:137
-#: includes/builder/fields/class-submit-field.php:162
+#: includes/builder/fields/class-submit-field.php:239
+#: includes/builder/fields/class-submit-field.php:264
 msgid "Text Color"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-multi-select-style-control.php:160
+#: includes/builder/fields/class-icon-field.php:165
 #: includes/builder/fields/class-range-slider-field.php:414
 #: includes/builder/fields/class-signature-field.php:382
 #: includes/builder/fields/class-spam-protection-field.php:801
-#: includes/builder/fields/class-submit-field.php:158
+#: includes/builder/fields/class-submit-field.php:260
+#: includes/builder/fields/class-submit-field.php:339
 msgid "Hover"
 msgstr ""
 
@@ -811,7 +857,8 @@ msgstr ""
 #: includes/builder/fields/class-divider-field.php:38
 #: includes/builder/fields/class-heading-field.php:72
 #: includes/builder/fields/class-html-field.php:78
-#: includes/builder/fields/class-submit-field.php:60
+#: includes/builder/fields/class-icon-field.php:62
+#: includes/builder/fields/class-submit-field.php:76
 #: assets/editor/index.js:8
 #: assets/editor/index.js:12
 #: src/editor/components/Props.jsx:33
@@ -824,8 +871,8 @@ msgstr ""
 #: includes/extensions/class-default-mail.php:198
 #: includes/extensions/class-form-builder.php:213
 #: includes/extensions/class-form-builder.php:293
-#: includes/extensions/class-form-builder.php:1333
-#: includes/extensions/class-form-builder.php:1365
+#: includes/extensions/class-form-builder.php:1341
+#: includes/extensions/class-form-builder.php:1373
 #: includes/extensions/class-spam-protection.php:100
 msgid "Permission denied."
 msgstr ""
@@ -1129,7 +1176,7 @@ msgstr ""
 
 #: includes/builder/fields/class-divider-field.php:23
 #: includes/builder/fields/class-divider-field.php:30
-#: includes/helpers/class-config.php:266
+#: includes/helpers/class-config.php:273
 msgid "Divider"
 msgstr ""
 
@@ -1313,7 +1360,7 @@ msgstr ""
 
 #: includes/builder/fields/class-html-field.php:47
 #: includes/builder/fields/class-html-field.php:64
-#: includes/helpers/class-config.php:273
+#: includes/helpers/class-config.php:280
 msgid "Raw HTML"
 msgstr ""
 
@@ -1327,6 +1374,18 @@ msgstr ""
 
 #: includes/builder/fields/class-html-field.php:99
 msgid "Link Color (Hover)"
+msgstr ""
+
+#: includes/builder/fields/class-icon-field.php:100
+msgid "Box Width"
+msgstr ""
+
+#: includes/builder/fields/class-icon-field.php:111
+msgid "Box Height"
+msgstr ""
+
+#: includes/builder/fields/class-icon-field.php:133
+msgid "Rotate"
 msgstr ""
 
 #: includes/builder/fields/class-number-field.php:44
@@ -1569,6 +1628,7 @@ msgstr ""
 
 #: includes/builder/fields/class-range-slider-field.php:626
 #: includes/builder/fields/class-spam-protection-field.php:583
+#: includes/builder/fields/class-submit-field.php:317
 #: assets/editor/index.js:1
 #: src/editor/components/DeviceSettings.jsx:126
 msgid "Spacing"
@@ -1635,7 +1695,7 @@ msgid "Clear Button"
 msgstr ""
 
 #: includes/builder/fields/class-signature-field.php:328
-#: includes/builder/fields/class-submit-field.php:122
+#: includes/builder/fields/class-submit-field.php:224
 msgid "Transition Duration"
 msgstr ""
 
@@ -1843,23 +1903,51 @@ msgstr ""
 msgid "Button Text"
 msgstr ""
 
-#: includes/builder/fields/class-submit-field.php:197
+#: includes/builder/fields/class-submit-field.php:59
+msgid "Icon Position"
+msgstr ""
+
+#: includes/builder/fields/class-submit-field.php:62
+msgid "Before Text"
+msgstr ""
+
+#: includes/builder/fields/class-submit-field.php:63
+msgid "After Text"
+msgstr ""
+
+#: includes/builder/fields/class-submit-field.php:163
+msgid "Fixed"
+msgstr ""
+
+#: includes/builder/fields/class-submit-field.php:164
+msgid "Sticky"
+msgstr ""
+
+#: includes/builder/fields/class-submit-field.php:165
+msgid "Static"
+msgstr ""
+
+#: includes/builder/fields/class-submit-field.php:213
+msgid "Z-Index"
+msgstr ""
+
+#: includes/builder/fields/class-submit-field.php:422
 msgid "Custom Action"
 msgstr ""
 
-#: includes/builder/fields/class-submit-field.php:202
+#: includes/builder/fields/class-submit-field.php:427
 msgid "Action URL"
 msgstr ""
 
-#: includes/builder/fields/class-submit-field.php:204
+#: includes/builder/fields/class-submit-field.php:429
 msgid "The form will be submitted to this URL instead of the default."
 msgstr ""
 
-#: includes/builder/fields/class-submit-field.php:208
+#: includes/builder/fields/class-submit-field.php:433
 msgid "Validate Before Submit"
 msgstr ""
 
-#: includes/builder/fields/class-submit-field.php:210
+#: includes/builder/fields/class-submit-field.php:435
 msgid "Check the form for errors before it is submitted."
 msgstr ""
 
@@ -2019,15 +2107,15 @@ msgstr ""
 msgid "Could not switch this form to the builder."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:523
+#: includes/extensions/class-form-builder.php:531
 msgid "One or more fields have an error. Please check and try again."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:535
+#: includes/extensions/class-form-builder.php:543
 msgid "Select options…"
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:536
+#: includes/extensions/class-form-builder.php:544
 #: assets/editor/index.js:3
 #: assets/editor/index.js:11
 #: src/editor/components/Select.jsx:97
@@ -2035,31 +2123,31 @@ msgstr ""
 msgid "Remove"
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:641
+#: includes/extensions/class-form-builder.php:649
 msgid "Invalid form."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1338
+#: includes/extensions/class-form-builder.php:1346
 #: assets/editor/index.js:8
 #: src/editor/hooks/useCf7Persistence.js:40
 msgid "Please give this form a title first."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1345
+#: includes/extensions/class-form-builder.php:1353
 #: assets/editor/index.js:8
 #: src/editor/hooks/useCf7Persistence.js:55
 msgid "Could not create the form."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1370
+#: includes/extensions/class-form-builder.php:1378
 msgid "Nothing to save."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1377
+#: includes/extensions/class-form-builder.php:1385
 msgid "Form not found."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1387
+#: includes/extensions/class-form-builder.php:1395
 msgid "Saved."
 msgstr ""
 
@@ -2104,24 +2192,24 @@ msgstr ""
 msgid "Submit Button"
 msgstr ""
 
-#: includes/helpers/class-config.php:282
-#: includes/helpers/class-config.php:283
+#: includes/helpers/class-config.php:289
+#: includes/helpers/class-config.php:290
 msgid "Utilities"
 msgstr ""
 
-#: includes/helpers/class-config.php:286
+#: includes/helpers/class-config.php:293
 msgid "Layout Container"
 msgstr ""
 
-#: includes/helpers/class-config.php:293
+#: includes/helpers/class-config.php:300
 msgid "Webhook (Pabbly/Zapier)"
 msgstr ""
 
-#: includes/helpers/class-config.php:300
+#: includes/helpers/class-config.php:307
 msgid "Default Mail"
 msgstr ""
 
-#: includes/helpers/class-config.php:307
+#: includes/helpers/class-config.php:314
 msgid "Admin Bar Edit Link"
 msgstr ""
 
@@ -3320,7 +3408,7 @@ msgid "No icon selected"
 msgstr ""
 
 #: assets/editor/index.js:11
-#: src/editor/fields/SubmitPreview.jsx:9
+#: src/editor/fields/SubmitPreview.jsx:4
 msgid "Send"
 msgstr ""
 

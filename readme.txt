@@ -9,7 +9,7 @@ Requires at least: 6.4
 Tested up to: 7.1.2
 Requires PHP: 7.4
 Requires Plugins: contact-form-7
-Stable tag: 1.1.2
+Stable tag: 1.1.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -95,13 +95,14 @@ The result is still a normal Contact Form 7 form. You just don't have to write i
 **Drag & Drop Builder**
 Drag fields onto the canvas, move them around, and group them into columns. You see the result as you work. The builder is turned on per form, so any form you wrote by hand stays exactly as it is until you decide to switch it over.
 
-**30 Free Field Types**
+**31 Free Field Types**
 All of these come free with the plugin:
 
 *Layout*
 
 * **Container:** Put fields side by side in rows and columns.
 * **Heading:** Add a title or break the form into sections.
+* **Icon:** Add an icon anywhere you want to make form look beautiful.
 * **Divider:** Add a line or shape between sections.
 * **Raw HTML:** Drop in your own HTML wherever you need it.
 
@@ -339,6 +340,12 @@ Support is available through the plugin's support forum on WordPress.org. Setup 
 5. CompactForm dashboard — enable or disable individual field types.
 
 == Changelog ==
+
+= 1.1.3 =
+* Minor: Bug fix.
+* Addee: Icon Field.
+* Addee: Icon option with submit button.
+* Addee: Position control with submit button.
 
 = 1.1.2 =
 * Minor: Bug fix.

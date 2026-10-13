@@ -262,6 +262,13 @@ class Config {
 						'hasCss' => false,
 						'hasJs'  => false,
 					],
+					'icon' => [
+						'title'  => __('Icon', 'compactform'),
+						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/icon/',
+						'isPro'  => false,
+						'hasCss' => false,
+						'hasJs'  => false,
+					],
 					'divider' => [
 						'title'  => __('Divider', 'compactform'),
 						'docUrl' => Config::ROOT_URL . '/compactform/form-fields/divider/',

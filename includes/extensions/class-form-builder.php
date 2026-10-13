@@ -416,7 +416,7 @@ class Form_Builder
             }
         }
 
-        if (false !== strpos((string) $contact_form->prop('form'), 'fcf7-field-icon')) {
+        if (self::has_icon_markup((string) $contact_form->prop('form'))) {
             wp_enqueue_style('fcf7-remixicon');
             $handles[] = 'fcf7-remixicon';
         }
@@ -425,6 +425,14 @@ class Form_Builder
         $this->extension_style_handles[ $form_id ] = $handles;
 
         return $handles;
+    }
+
+    /** Does this markup carry a Remix Icon — a field's own icon, or a Submit button's? */
+    protected static function has_icon_markup(string $markup): bool
+    {
+        return false !== strpos($markup, 'fcf7-field-icon')
+            || false !== strpos($markup, 'fcf7-btn-icon')
+            || false !== strpos($markup, 'fcf7-icon');
     }
 
     protected function resolve_form_id(string $id, string $title = ''): int
@@ -490,7 +498,7 @@ class Form_Builder
             }
         }
 
-        if (false !== strpos($html, 'fcf7-field-icon')) {
+        if (self::has_icon_markup($html)) {
             wp_enqueue_style('fcf7-remixicon');
         }
 

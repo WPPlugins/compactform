@@ -50,11 +50,27 @@ class Submit_Field extends Base_Field
             'type' => Controls_Manager::TEXT,
             'label' => __('Button Text', 'compactform'),
         ]);
+        $this->add_control('button_icon', [
+            'type'  => Controls_Manager::ICON,
+            'label' => __('Icon', 'compactform'),
+        ]);
+        $this->add_control('button_icon_position', [
+            'type'        => Controls_Manager::SELECT,
+            'label'       => __('Icon Position', 'compactform'),
+            'label_block' => false,
+            'options'     => [
+                'before' => __('Before Text', 'compactform'),
+                'after'  => __('After Text', 'compactform'),
+            ],
+            'default'     => 'before',
+            'condition'   => [ 'button_icon!' => '' ],
+        ]);
         $this->add_control('width', self::width_control_args());
         $this->register_flex_item_controls();
         $this->end_section();
 
         $button = '{{WRAPPER}} .wpcf7-form-control';
+        $icon   = $button . ' .fcf7-btn-icon';
 
         $this->start_section('style', [
             'label' => __('Style', 'compactform'),
@@ -97,7 +113,21 @@ class Submit_Field extends Base_Field
                 '%'  => [ 'min' => 0, 'max' => 100, 'step' => 1 ],
             ],
             'responsive' => true,
-            'selectors'  => [ $button => 'width: {{SIZE}}{{UNIT}}; display: inline-block;' ],
+            'selectors'  => [
+                $button => 'width: {{SIZE}}{{UNIT}}; display: inline-block;',
+                $button.'.fcf7-btn-with-icon' => 'display: inline-flex;'
+            ],
+        ]);
+        $this->add_control('button_height', [
+            'type' => Controls_Manager::SLIDER,
+            'label'      => __('Height', 'compactform'),
+            'units'      => [ 'px', '%', 'em', 'rem', 'custom' ],
+            'ranges'     => [
+                'px' => [ 'min' => 0, 'max' => 300, 'step' => 1 ],
+                '%'  => [ 'min' => 0, 'max' => 100, 'step' => 1 ],
+            ],
+            'responsive' => true,
+            'selectors'  => [ $button => 'height: {{SIZE}}{{UNIT}};' ],
         ]);
         $this->add_control('border_radius', [
             'type' => Controls_Manager::DIMENSIONS,
@@ -117,6 +147,78 @@ class Submit_Field extends Base_Field
             'selectors'  => [ '{{WRAPPER}}' => 'margin: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};' ],
             'responsive' => true,
         ]);
+        // Positioning lands on the field wrapper, not the button: an absolute/fixed button
+        // alone would leave its wrapper behind as an empty box in the form's flow.
+        $this->start_popover('button_position_popover', [
+            'label' => __('Position', 'compactform'),
+        ]);
+        $this->add_control('button_position', [
+            'type'        => Controls_Manager::SELECT,
+            'label'       => __('Position', 'compactform'),
+            'label_block' => false,
+            'options'     => [
+                ''         => __('Default', 'compactform'),
+                'relative' => __('Relative', 'compactform'),
+                'absolute' => __('Absolute', 'compactform'),
+                'fixed'    => __('Fixed', 'compactform'),
+                'sticky'   => __('Sticky', 'compactform'),
+                'static'   => __('Static', 'compactform'),
+            ],
+            'default'     => 'relative',
+            'responsive'  => true,
+            'selectors'   => [ '{{WRAPPER}}' => 'position: {{VALUE}};' ],
+        ]);
+        $this->add_control('button_offset_left', [
+            'type'       => Controls_Manager::SLIDER,
+            'label'      => __('Left', 'compactform'),
+            'units'      => [ 'px', '%', 'em', 'rem', 'vw', 'custom' ],
+            'min'        => -1000,
+            'max'        => 1000,
+            'responsive' => true,
+            'condition'  => [ 'button_position' => [ 'relative', 'absolute', 'fixed', 'sticky' ] ],
+            'selectors'  => [ '{{WRAPPER}}' => 'inset-inline-start: {{SIZE}}{{UNIT}};' ],
+        ]);
+        $this->add_control('button_offset_right', [
+            'type'       => Controls_Manager::SLIDER,
+            'label'      => __('Right', 'compactform'),
+            'units'      => [ 'px', '%', 'em', 'rem', 'vw', 'custom' ],
+            'min'        => -1000,
+            'max'        => 1000,
+            'responsive' => true,
+            'condition'  => [ 'button_position' => [ 'relative', 'absolute', 'fixed', 'sticky' ] ],
+            'selectors'  => [ '{{WRAPPER}}' => 'inset-inline-end: {{SIZE}}{{UNIT}};' ],
+        ]);
+        $this->add_control('button_offset_top', [
+            'type'       => Controls_Manager::SLIDER,
+            'label'      => __('Top', 'compactform'),
+            'units'      => [ 'px', '%', 'em', 'rem', 'vh', 'custom' ],
+            'min'        => -1000,
+            'max'        => 1000,
+            'responsive' => true,
+            'condition'  => [ 'button_position' => [ 'relative', 'absolute', 'fixed', 'sticky' ] ],
+            'selectors'  => [ '{{WRAPPER}}' => 'inset-block-start: {{SIZE}}{{UNIT}};' ],
+        ]);
+        $this->add_control('button_offset_bottom', [
+            'type'       => Controls_Manager::SLIDER,
+            'label'      => __('Bottom', 'compactform'),
+            'units'      => [ 'px', '%', 'em', 'rem', 'vh', 'custom' ],
+            'min'        => -1000,
+            'max'        => 1000,
+            'responsive' => true,
+            'condition'  => [ 'button_position' => [ 'relative', 'absolute', 'fixed', 'sticky' ] ],
+            'selectors'  => [ '{{WRAPPER}}' => 'inset-block-end: {{SIZE}}{{UNIT}};' ],
+        ]);
+        $this->add_control('button_z_index', [
+            'type'       => Controls_Manager::NUMBER,
+            'label'      => __('Z-Index', 'compactform'),
+            'min'        => -999,
+            'max'        => 9999,
+            'responsive' => true,
+            'condition'  => [ 'button_position!' => '' ],
+            'selectors'  => [ '{{WRAPPER}}' => 'z-index: {{VALUE}};' ],
+        ]);
+        $this->end_popover();
+
         $this->add_control('transition_duration', [
             'type' => Controls_Manager::SLIDER,
             'label'     => __('Transition Duration', 'compactform'),
@@ -183,6 +285,129 @@ class Submit_Field extends Base_Field
         $this->end_controls_tabs();
         $this->end_section();
 
+ 
+        $this->start_section(
+            'button_icon_style',
+            [
+                'label'     => __('Icon', 'compactform'),
+                'tab'       => Controls_Manager::TAB_STYLE,
+                'condition' => [
+                    'button_icon!' => ''
+                ],
+            ]
+        );
+        $this->add_control(
+            'button_icon_size',
+            [
+                'type'       => Controls_Manager::SLIDER,
+                'label'      => __('Size', 'compactform'),
+                'units'      => [ 'px', 'em', 'rem', 'custom' ],
+                'min'        => 0,
+                'max'        => 100,
+                'responsive' => true,
+                'selectors'  => [
+                    $icon => 'font-size: {{SIZE}}{{UNIT}};'
+                ],
+            ]
+        );
+        $this->add_control(
+            'button_icon_gap',
+            [
+                'type'       => Controls_Manager::SLIDER,
+                'label'      => __('Spacing', 'compactform'),
+                'units'      => [ 'px', 'em', 'rem', 'custom' ],
+                'min'        => 0,
+                'max'        => 60,
+                'responsive' => true,
+                'selectors'  => [ $icon => 'gap: {{SIZE}}{{UNIT}};' ],
+            ]
+        );
+
+        $this->start_controls_tabs('button_icon_color_tabs', [ 'separator' => 'before' ]);
+
+            $this->start_controls_tab('button_icon_tab_normal', [
+                'label' => __('Normal', 'compactform'),
+            ]);
+                $this->add_control('button_icon_color', [
+                    'type'      => Controls_Manager::COLOR,
+                    'label'     => __('Color', 'compactform'),
+                    'selectors' => [ $icon => 'color: {{VALUE}};' ],
+                ]);
+            $this->end_controls_tab();
+
+            $this->start_controls_tab('button_icon_tab_hover', [
+                'label' => __('Hover', 'compactform'),
+            ]);
+                // Hover lives on the button, not the icon — the pointer is over the button.
+                $this->add_control('button_icon_color_hover', [
+                    'type'      => Controls_Manager::COLOR,
+                    'label'     => __('Color', 'compactform'),
+                    'selectors' => [ $button . ':hover .fcf7-btn-icon' => 'color: {{VALUE}};' ],
+                ]);
+            $this->end_controls_tab();
+
+        $this->end_controls_tabs();
+
+        $this->start_popover('button_icon_position_popover', [
+            'label' => __('Position', 'compactform'),
+        ]);
+        $this->add_control('button_icon_css_position', [
+            'type'        => Controls_Manager::SELECT,
+            'label'       => __('Position', 'compactform'),
+            'label_block' => false,
+            'options'     => [
+                ''         => __('Default', 'compactform'),
+                'relative' => __('Relative', 'compactform'),
+                'absolute' => __('Absolute', 'compactform'),
+                'unset'    => __('Unset', 'compactform'),
+            ],
+            'default'     => 'relative',
+            'responsive'  => true,
+            'selectors'   => [ $icon => 'position: {{VALUE}};' ],
+        ]);
+        $this->add_control('button_icon_p_left', [
+            'type'       => Controls_Manager::SLIDER,
+            'label'      => __('Left', 'compactform'),
+            'units'      => [ 'px', 'em', 'rem', 'custom' ],
+            'min'        => -100,
+            'max'        => 100,
+            'responsive' => true,
+            'condition'  => [ 'button_icon_css_position' => [ 'relative', 'absolute' ] ],
+            'selectors'  => [ $icon => 'inset-inline-start: {{SIZE}}{{UNIT}};' ],
+        ]);
+        $this->add_control('button_icon_p_top', [
+            'type'       => Controls_Manager::SLIDER,
+            'label'      => __('Top', 'compactform'),
+            'units'      => [ 'px', 'em', 'rem', 'custom' ],
+            'min'        => -100,
+            'max'        => 100,
+            'responsive' => true,
+            'condition'  => [ 'button_icon_css_position' => [ 'relative', 'absolute' ] ],
+            'selectors'  => [ $icon => 'inset-block-start: {{SIZE}}{{UNIT}};' ],
+        ]);
+        $this->add_control('button_icon_p_right', [
+            'type'       => Controls_Manager::SLIDER,
+            'label'      => __('Right', 'compactform'),
+            'units'      => [ 'px', 'em', 'rem', 'custom' ],
+            'min'        => -100,
+            'max'        => 100,
+            'responsive' => true,
+            'condition'  => [ 'button_icon_css_position' => [ 'relative', 'absolute' ] ],
+            'selectors'  => [ $icon => 'inset-inline-end: {{SIZE}}{{UNIT}};' ],
+        ]);
+        $this->add_control('button_icon_p_bottom', [
+            'type'       => Controls_Manager::SLIDER,
+            'label'      => __('Bottom', 'compactform'),
+            'units'      => [ 'px', 'em', 'rem', 'custom' ],
+            'min'        => -100,
+            'max'        => 100,
+            'responsive' => true,
+            'condition'  => [ 'button_icon_css_position' => [ 'relative', 'absolute' ] ],
+            'selectors'  => [ $icon => 'inset-block-end: {{SIZE}}{{UNIT}};' ],
+        ]);
+        $this->end_popover();
+        $this->end_section();
+
         $this->start_section('advanced', [
             'label' => __('Advanced', 'compactform'),
             'tab'   => Controls_Manager::TAB_ADVANCED,
@@ -237,9 +462,34 @@ class Submit_Field extends Base_Field
         ];
     }
 
+    /**
+     * CF7's [submit] tag renders an <input>, which cannot hold an icon element, so a button
+     * carrying one is emitted as markup instead. CF7 needs nothing from the tag itself: the
+     * form's own submit listener drives the request, `has-spinner` still gets its spinner
+     * appended, and `wpcf7-submit` is what the acceptance check disables.
+     */
     public function compile(array $data): string
     {
         $text = ! empty($data['label']) ? $data['label'] : 'Send';
-        return '[submit "' . Field_Helpers::q($text) . '"]';
+        $icon = trim(preg_replace('/[^a-z0-9\- ]/i', '', (string) ($data['button_icon'] ?? '')));
+
+        if ('' === $icon) {
+            return '[submit "' . Field_Helpers::q($text) . '"]';
+        }
+
+        $classes = [ 'wpcf7-form-control', 'wpcf7-submit', 'has-spinner', 'fcf7-btn-with-icon' ];
+        foreach (preg_split('/\s+/', trim((string) ($data['cssClass'] ?? ''))) as $class) {
+            $class = preg_replace('/[^A-Za-z0-9_\-]/', '', $class);
+            if ('' !== $class) {
+                $classes[] = $class;
+            }
+        }
+
+        $mark  = '<i class="fcf7-btn-icon ' . esc_attr($icon) . '"></i>';
+        $label = '<span class="fcf7-btn-text">' . Field_Helpers::esc($text) . '</span>';
+
+        return '<button type="submit" class="' . esc_attr(implode(' ', $classes)) . '">'
+            . ('after' === ($data['button_icon_position'] ?? 'before') ? $label . $mark : $mark . $label)
+            . '</button>';
     }
 }
