@@ -9,7 +9,7 @@ Requires at least: 6.4
 Tested up to: 7.1.2
 Requires PHP: 7.4
 Requires Plugins: contact-form-7
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -89,6 +89,7 @@ The result is still a normal Contact Form 7 form. You just don't have to write i
 * **Checked on the server:** Validation, conditional logic, and spam checks run on your server, so turning off JavaScript won't get around them.
 * **Light on your site:** Turn off the fields you don't use. Scripts and styles only load on pages that have a form.
 * **Your old forms are safe:** Nothing changes until you open a form in the builder. You can also import existing CF7 forms.
+* **Cross form copy/paste:** Copy a field, a container, or a whole selection in one form and paste it into another. Styles and settings come along, so a layout you built once gets reused instead of rebuilt.
 
 == Key Features ==
 
@@ -341,11 +342,14 @@ Support is available through the plugin's support forum on WordPress.org. Setup 
 
 == Changelog ==
 
+= 1.1.4 =
+* Feature: Added cross form copy/paste option. 
+
 = 1.1.3 =
 * Minor: Bug fix.
-* Addee: Icon Field.
-* Addee: Icon option with submit button.
-* Addee: Position control with submit button.
+* Added: Icon Field.
+* Added: Icon option with submit button.
+* Added: Position control with submit button.
 
 = 1.1.2 =
 * Minor: Bug fix.
