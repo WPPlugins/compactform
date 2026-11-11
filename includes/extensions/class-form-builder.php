@@ -1127,7 +1127,67 @@ class Form_Builder
             }
         }
 
+        $this->add_form_style_css($buckets, $form_id, (array) ($schema['formStyle'] ?? []), $breaks);
+
         $this->write_form_css($form_id, $this->render_css($buckets, $breaks));
+    }
+
+    /**
+     * Global Settings → Style tab. Same per-control compilation as a field's
+     * style controls, but `{{FORM}}` resolves to the form itself — the
+     * response message and field error tips sit outside every field wrapper.
+     */
+    protected function add_form_style_css(array &$buckets, int $form_id, array $values, array $breaks): void
+    {
+        if (! $values) {
+            return;
+        }
+
+        $controls = \CompactForm\Builder\Controls_Manager::instance();
+        $form     = '.wpcf7[data-wpcf7-id="' . $form_id . '"]';
+        $devices  = array_merge([ 'desktop' ], array_keys($breaks));
+
+        foreach (\CompactForm\Builder\Form_Style::instance()->get_config()['controls'] as $ctrl) {
+            $key = $ctrl['key'] ?? '';
+            if ('' === $key || ! array_key_exists($key, $values)) {
+                continue;
+            }
+
+            if (! empty($ctrl['selectors']) && is_array($ctrl['selectors'])) {
+                $targets = $ctrl['selectors'];
+            } elseif (! empty($ctrl['selector'])) {
+                $targets = [ (string) $ctrl['selector'] => '' ];
+            } else {
+                continue;
+            }
+
+            $control = $controls->get((string) ($ctrl['type'] ?? ''));
+            if (! $control) {
+                continue;
+            }
+
+            foreach ($targets as $sel => $template) {
+                $selector  = str_replace('{{FORM}}', $form, (string) $sel);
+                $by_device = $control->get_css_devices($values[ $key ], (string) $template, $devices);
+
+                if (null === $by_device) {
+                    $by_device = [];
+                    foreach ($this->value_per_device($values[ $key ], $ctrl, $breaks) as $device => $value) {
+                        $by_device[ $device ] = $control->get_css($value, (string) $template);
+                    }
+                }
+
+                foreach ($by_device as $device => $decl) {
+                    if ('' === trim((string) $decl)) {
+                        continue;
+                    }
+                    $buckets[ $device ][ $selector ] = array_merge(
+                        $buckets[ $device ][ $selector ] ?? [],
+                        $this->parse_declarations((string) $decl)
+                    );
+                }
+            }
+        }
     }
 
     protected static function device_chain(string $device): array

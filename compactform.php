@@ -3,7 +3,7 @@
  * Plugin Name: CompactForm – Drag & Drop Form Builder for Contact Form 7
  * Description: Drag-and-drop visual form builder for Contact Form 7 — add fields, layouts, and conditional logic without touching shortcode syntax.
  * Plugin URI: https://rstheme.com/compactform
- * Version: 1.1.4
+ * Version: 1.2.0
  * Author: RSTheme
  * Author URI: https://rstheme.com/
  * Requires PHP: 7.4
@@ -22,7 +22,7 @@ defined('ABSPATH') || die();
 final class CompactForm {
 	private static ?self $instance = null;
 
-	public const VERSION = '1.1.4';
+	public const VERSION = '1.2.0';
 
 	public const MINIMUM_PHP_VERSION = '7.4';
 
@@ -76,6 +76,9 @@ final class CompactForm {
 	private function include_files(): void {
 		require_once FCF7_INCLUDES . '/helpers/class-config.php';
 		require_once FCF7_INCLUDES . '/helpers/class-utils.php';
+		require_once FCF7_INCLUDES . '/helpers/class-extensions-catalog.php';
+		require_once FCF7_INCLUDES . '/classes/class-extension-usage.php';
+		\CompactForm\Classes\Extension_Usage::register_hooks();
 		require_once FCF7_INCLUDES . '/classes/class-cf7-init.php';
 		require_once FCF7_INCLUDES . '/mail-templates/class-mail-templates-manager.php';
 		require_once FCF7_INCLUDES . '/mail-templates/class-autop-guard.php';

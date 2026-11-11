@@ -259,6 +259,14 @@ class Fields_Manager {
 			}
 		}
 
+		// Global Settings → Style tab (response message, field error text).
+		if ( isset( $schema['formStyle'] ) && is_array( $schema['formStyle'] ) ) {
+			$form_style = Form_Style::instance()->sanitize( $schema['formStyle'] );
+			if ( $form_style ) {
+				$out_schema['formStyle'] = $form_style;
+			}
+		}
+
 		if ( isset( $schema['integrations'] ) && is_array( $schema['integrations'] ) ) {
 			$integrations = [];
 

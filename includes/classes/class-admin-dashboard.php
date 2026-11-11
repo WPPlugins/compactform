@@ -3,6 +3,7 @@
 namespace CompactForm\Classes;
 
 use CompactForm\Helpers\Config;
+use CompactForm\Helpers\Extensions_Catalog;
 use CompactForm\Helpers\Utils;
 
 defined('ABSPATH') || die();
@@ -19,6 +20,9 @@ class Admin_Dashboard {
 		add_action('admin_enqueue_scripts', [ $this, 'enqueue_assets' ]);
 		add_action('wp_ajax_fcf7_save_elements_config', [ $this, 'ajax_save_elements_config' ]);
 		add_action('wp_ajax_fcf7_save_recaptcha_settings', [ $this, 'ajax_save_recaptcha_settings' ]);
+		add_action('wp_ajax_fcf7_extensions_usage', [ $this, 'ajax_extensions_usage' ]);
+		add_action('wp_ajax_fcf7_set_extension_state', [ $this, 'ajax_set_extension_state' ]);
+		add_action('wp_ajax_fcf7_set_field_hidden', [ $this, 'ajax_set_field_hidden' ]);
 	}
 
 	public function register_menu(): void {
@@ -87,13 +91,18 @@ class Admin_Dashboard {
 			'inactiveExtensions' => $inactive,
 			'activeCount'        => $active_count,
 			'totalCount'         => count($flat),
+			'legacyExtensionsUi' => (bool) apply_filters('fcf7_extensions_legacy_ui', false),
+			'extensionMeta'      => Extensions_Catalog::meta(),
+			'extensionGroups'    => Extensions_Catalog::groups(),
+			'hiddenFields'       => Extensions_Catalog::get_hidden_fields(),
+			'keyStatus'          => Extensions_Catalog::key_status(),
 			'recaptchaSettings'  => $this->public_recaptcha_settings(get_option(self::RECAPTCHA_SETTINGS_OPTION, [])),
 			'links'              => [
 				'forms'   => admin_url('admin.php?page=wpcf7'),
 				'support' => 'https://rstheme.com/support',
 				'docs'    => 'https://compactform.rstheme.com/docs/compactform/getting-started/',
 				'review'  => 'https://wordpress.org/support/plugin/compactform/reviews/#new-post',
-				'upgrade' => 'https://rstheme.com/compactform',
+				'upgrade' => 'https://compactform.rstheme.com/',
 			],
 		];
 	}
@@ -145,6 +154,74 @@ class Admin_Dashboard {
 		Config::set_inactive_extensions($decoded);
 
 		wp_send_json_success([ 'message' => __('Settings saved.', 'compactform') ]);
+	}
+
+	private function guard_ajax(): void {
+		check_ajax_referer('fcf7_admin_nonce', 'nonce');
+
+		if (! current_user_can('manage_options')) {
+			wp_send_json_error([ 'message' => __('Unauthorized.', 'compactform') ], 403);
+		}
+	}
+
+	/** Slugs the page may change: everything in the extensions map. */
+	private function known_slug(string $slug): bool {
+		return '' !== $slug && array_key_exists($slug, Config::get_extensions_flat_map());
+	}
+
+	public function ajax_extensions_usage(): void {
+		$this->guard_ajax();
+
+		if (! empty($_POST['refresh'])) {
+			Extension_Usage::flush();
+		}
+
+		wp_send_json_success([
+			'usage'     => Extension_Usage::get(),
+			'keyStatus' => Extensions_Catalog::key_status(),
+		]);
+	}
+
+	/** Site-wide on/off. Writes the same `fcf7_inactive_addons` option the legacy page writes. */
+	public function ajax_set_extension_state(): void {
+		$this->guard_ajax();
+
+		$slug   = isset($_POST['slug']) ? sanitize_key(wp_unslash($_POST['slug'])) : '';
+		$active = ! empty($_POST['active']) && '0' !== $_POST['active'];
+
+		if (! $this->known_slug($slug)) {
+			wp_send_json_error([ 'message' => __('Unknown extension.', 'compactform') ], 400);
+		}
+
+		$inactive = array_values(array_diff(Config::get_inactive_extensions(), [ $slug ]));
+		if (! $active) {
+			$inactive[] = $slug;
+		}
+
+		Config::set_inactive_extensions($inactive);
+
+		wp_send_json_success([ 'inactiveExtensions' => Config::get_inactive_extensions() ]);
+	}
+
+	/** Palette-only visibility. The field stays registered, so existing forms render as before. */
+	public function ajax_set_field_hidden(): void {
+		$this->guard_ajax();
+
+		$slug   = isset($_POST['slug']) ? sanitize_key(wp_unslash($_POST['slug'])) : '';
+		$hidden = ! empty($_POST['hidden']) && '0' !== $_POST['hidden'];
+
+		if (! $this->known_slug($slug)) {
+			wp_send_json_error([ 'message' => __('Unknown field.', 'compactform') ], 400);
+		}
+
+		$list = array_values(array_diff(Extensions_Catalog::get_hidden_fields(), [ $slug ]));
+		if ($hidden) {
+			$list[] = $slug;
+		}
+
+		Extensions_Catalog::set_hidden_fields($list);
+
+		wp_send_json_success([ 'hiddenFields' => Extensions_Catalog::get_hidden_fields() ]);
 	}
 
 	public function ajax_save_recaptcha_settings(): void {

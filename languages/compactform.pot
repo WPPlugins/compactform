@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: CompactForm – Drag & Drop Form Builder for Contact Form 7 1.1.4\n"
+"Project-Id-Version: CompactForm – Drag & Drop Form Builder for Contact Form 7 1.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/compactform\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-21T05:19:07+00:00\n"
+"POT-Creation-Date: 2026-11-11T07:16:10+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: compactform\n"
@@ -40,19 +40,20 @@ msgid "https://rstheme.com/"
 msgstr ""
 
 #. translators: 1: plugin name, 2: CF7 plugin name, 3: link
-#: compactform.php:98
+#: compactform.php:101
 #, php-format
 msgid "%1$s requires %2$s to be installed and active. You can install it from %3$s."
 msgstr ""
 
-#: compactform.php:101
+#: compactform.php:104
 msgid "here"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-advanced-control.php:16
-#: includes/builder/class-builder.php:89
+#: includes/builder/class-builder.php:91
 #: includes/builder/fields/class-hidden-field.php:69
 #: includes/builder/fields/class-submit-field.php:412
+#: includes/helpers/class-extensions-catalog.php:41
 #: assets/editor/index.js:3
 #: assets/editor/index.js:8
 #: src/editor/components/Props.jsx:34
@@ -63,6 +64,7 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-advanced-control.php:24
 #: includes/builder/abstracts/traits/trait-description-style-control.php:48
 #: includes/builder/abstracts/traits/trait-label-style-control.php:76
+#: includes/builder/class-form-style.php:112
 #: includes/builder/fields/class-container-field.php:174
 #: includes/builder/fields/class-heading-field.php:113
 #: includes/builder/fields/class-quiz-field.php:109
@@ -141,6 +143,7 @@ msgid "Conditions"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-conditional-redirect-control.php:16
+#: includes/helpers/class-extensions-catalog.php:231
 msgid "Conditional Redirect"
 msgstr ""
 
@@ -206,6 +209,8 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-field-style-control.php:26
 #: includes/builder/abstracts/traits/trait-label-style-control.php:29
 #: includes/builder/abstracts/traits/trait-list-style-control.php:441
+#: includes/builder/class-form-style.php:87
+#: includes/builder/class-form-style.php:175
 #: includes/builder/fields/class-acceptance-field.php:233
 #: includes/builder/fields/class-heading-field.php:77
 #: includes/builder/fields/class-html-field.php:83
@@ -229,6 +234,7 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-label-style-control.php:98
 #: includes/builder/abstracts/traits/trait-list-style-control.php:457
 #: includes/builder/abstracts/traits/trait-list-style-control.php:474
+#: includes/builder/class-form-style.php:181
 #: includes/builder/fields/class-acceptance-field.php:248
 #: includes/builder/fields/class-acceptance-field.php:263
 #: includes/builder/fields/class-icon-field.php:149
@@ -299,6 +305,7 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-field-icon-control.php:91
 #: includes/builder/abstracts/traits/trait-field-style-control.php:41
 #: includes/builder/abstracts/traits/trait-label-style-control.php:54
+#: includes/builder/class-form-style.php:97
 #: includes/builder/fields/class-heading-field.php:94
 #: includes/builder/fields/class-html-field.php:114
 #: includes/builder/fields/class-icon-field.php:81
@@ -323,6 +330,7 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-field-icon-control.php:125
 #: includes/builder/abstracts/traits/trait-field-style-control.php:49
 #: includes/builder/abstracts/traits/trait-label-style-control.php:62
+#: includes/builder/class-form-style.php:99
 #: includes/builder/fields/class-heading-field.php:102
 #: includes/builder/fields/class-html-field.php:122
 #: includes/builder/fields/class-icon-field.php:89
@@ -352,6 +360,7 @@ msgstr ""
 
 #: includes/builder/abstracts/traits/trait-field-style-control.php:36
 #: includes/builder/abstracts/traits/trait-label-style-control.php:49
+#: includes/builder/class-form-style.php:93
 #: includes/builder/fields/class-heading-field.php:89
 #: includes/builder/fields/class-html-field.php:109
 #: includes/builder/fields/class-icon-field.php:76
@@ -368,6 +377,7 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-list-style-control.php:129
 #: includes/builder/abstracts/traits/trait-list-style-control.php:231
 #: includes/builder/abstracts/traits/trait-list-style-control.php:250
+#: includes/builder/class-form-style.php:98
 #: includes/builder/fields/class-container-field.php:112
 #: includes/builder/fields/class-container-field.php:132
 #: includes/builder/fields/class-heading-field.php:98
@@ -381,6 +391,7 @@ msgstr ""
 
 #: includes/builder/abstracts/traits/trait-field-style-control.php:81
 #: includes/builder/abstracts/traits/trait-list-style-control.php:275
+#: includes/builder/class-form-style.php:106
 #: includes/builder/fields/class-acceptance-field.php:95
 #: includes/builder/fields/class-container-field.php:168
 #: includes/builder/fields/class-html-field.php:136
@@ -398,6 +409,7 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-field-style-control.php:92
 #: includes/builder/abstracts/traits/trait-list-style-control.php:286
 #: includes/builder/abstracts/traits/trait-multi-select-style-control.php:108
+#: includes/builder/class-form-style.php:125
 #: includes/builder/fields/class-acceptance-field.php:106
 #: includes/builder/fields/class-container-field.php:185
 #: includes/builder/fields/class-icon-field.php:127
@@ -504,6 +516,7 @@ msgstr ""
 
 #: includes/builder/abstracts/traits/trait-field-style-control.php:203
 #: includes/builder/abstracts/traits/trait-list-style-control.php:365
+#: includes/builder/class-form-style.php:158
 #: includes/builder/fields/class-acceptance-field.php:164
 #: includes/builder/fields/class-icon-field.php:179
 #: includes/builder/fields/class-range-slider-field.php:385
@@ -585,10 +598,11 @@ msgstr ""
 
 #: includes/builder/abstracts/traits/trait-list-style-control.php:32
 #: includes/builder/abstracts/traits/trait-list-style-control.php:153
-#: includes/builder/class-builder.php:80
+#: includes/builder/class-builder.php:82
 #: includes/builder/fields/class-container-field.php:44
 #: includes/helpers/class-config.php:255
 #: includes/helpers/class-config.php:256
+#: includes/helpers/class-extensions-catalog.php:43
 msgid "Layout"
 msgstr ""
 
@@ -761,6 +775,7 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-multi-select-style-control.php:96
 #: includes/builder/abstracts/traits/trait-multi-select-style-control.php:154
 #: includes/builder/abstracts/traits/trait-multi-select-style-control.php:169
+#: includes/builder/class-form-style.php:153
 #: includes/builder/fields/class-html-field.php:104
 msgid "Background"
 msgstr ""
@@ -779,6 +794,7 @@ msgstr ""
 
 #: includes/builder/abstracts/traits/trait-multi-select-style-control.php:149
 #: includes/builder/abstracts/traits/trait-multi-select-style-control.php:164
+#: includes/builder/class-form-style.php:148
 #: includes/builder/fields/class-heading-field.php:83
 #: includes/builder/fields/class-html-field.php:89
 #: includes/builder/fields/class-range-slider-field.php:471
@@ -824,57 +840,92 @@ msgstr ""
 msgid "*"
 msgstr ""
 
-#: includes/builder/class-builder.php:81
+#: includes/builder/class-builder.php:83
 #: includes/helpers/class-config.php:138
 #: includes/helpers/class-config.php:139
 msgid "Basic Fields"
 msgstr ""
 
-#: includes/builder/class-builder.php:82
+#: includes/builder/class-builder.php:84
 #: includes/helpers/class-config.php:221
 #: includes/helpers/class-config.php:222
 msgid "Choice Fields"
 msgstr ""
 
-#: includes/builder/class-builder.php:83
+#: includes/builder/class-builder.php:85
 #: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:8
+#: assets/dashboard/index.js:9
 #: src/dashboard/App.jsx:52
-#: src/dashboard/pages/Extensions.jsx:68
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:170
+#: src/dashboard/pages/LegacyExtensions.jsx:68
 msgid "Extensions"
 msgstr ""
 
-#: includes/builder/class-builder.php:84
+#: includes/builder/class-builder.php:86
+#: includes/helpers/class-extensions-catalog.php:48
 msgid "Security"
 msgstr ""
 
-#: includes/builder/class-builder.php:87
+#: includes/builder/class-builder.php:89
 #: assets/editor/index.js:8
 #: src/editor/components/Props.jsx:32
 msgid "Settings"
 msgstr ""
 
-#: includes/builder/class-builder.php:88
+#: includes/builder/class-builder.php:90
 #: includes/builder/fields/class-divider-field.php:38
 #: includes/builder/fields/class-heading-field.php:72
 #: includes/builder/fields/class-html-field.php:78
 #: includes/builder/fields/class-icon-field.php:62
 #: includes/builder/fields/class-submit-field.php:76
+#: assets/editor/index.js:6
 #: assets/editor/index.js:8
 #: assets/editor/index.js:12
+#: src/editor/components/GlobalSettings.jsx:13
 #: src/editor/components/Props.jsx:33
 #: src/editor/components/TypographyControl.jsx:105
 msgid "Style"
 msgstr ""
 
-#: includes/builder/class-builder.php:170
+#: includes/builder/class-builder.php:173
 #: includes/builder/class-templates.php:90
 #: includes/extensions/class-default-mail.php:198
 #: includes/extensions/class-form-builder.php:213
 #: includes/extensions/class-form-builder.php:293
-#: includes/extensions/class-form-builder.php:1341
-#: includes/extensions/class-form-builder.php:1373
+#: includes/extensions/class-form-builder.php:1401
+#: includes/extensions/class-form-builder.php:1433
 #: includes/extensions/class-spam-protection.php:100
 msgid "Permission denied."
+msgstr ""
+
+#: includes/builder/class-form-style.php:81
+msgid "Response Message"
+msgstr ""
+
+#: includes/builder/class-form-style.php:118
+#: includes/builder/fields/class-range-slider-field.php:393
+msgid "Border Width"
+msgstr ""
+
+#: includes/builder/class-form-style.php:132
+msgid "Success"
+msgstr ""
+
+#: includes/builder/class-form-style.php:133
+msgid "Error"
+msgstr ""
+
+#: includes/builder/class-form-style.php:134
+msgid "Validation"
+msgstr ""
+
+#: includes/builder/class-form-style.php:135
+msgid "Spam"
+msgstr ""
+
+#: includes/builder/class-form-style.php:170
+msgid "Field Error Text"
 msgstr ""
 
 #: includes/builder/class-templates.php:40
@@ -983,7 +1034,7 @@ msgstr ""
 #: includes/builder/fields/class-time-picker-field.php:50
 #: includes/builder/fields/class-url-field.php:49
 #: assets/editor/index.js:6
-#: src/editor/components/GlobalSettings.jsx:11
+#: src/editor/components/GlobalSettings.jsx:12
 msgid "General"
 msgstr ""
 
@@ -1264,6 +1315,7 @@ msgstr ""
 
 #: includes/builder/fields/class-email-field.php:44
 #: includes/helpers/class-config.php:149
+#: includes/helpers/class-extensions-catalog.php:47
 #: assets/dashboard/index.js:1
 #: src/dashboard/pages/Welcome.jsx:76
 msgid "Email"
@@ -1589,10 +1641,6 @@ msgstr ""
 msgid "Also sets the row height the track is centred in."
 msgstr ""
 
-#: includes/builder/fields/class-range-slider-field.php:393
-msgid "Border Width"
-msgstr ""
-
 #: includes/builder/fields/class-range-slider-field.php:404
 #: includes/builder/fields/class-range-slider-field.php:437
 msgid "Glow Color"
@@ -1630,7 +1678,7 @@ msgstr ""
 #: includes/builder/fields/class-spam-protection-field.php:583
 #: includes/builder/fields/class-submit-field.php:317
 #: assets/editor/index.js:1
-#: src/editor/components/DeviceSettings.jsx:126
+#: src/editor/components/DeviceSettings.jsx:138
 msgid "Spacing"
 msgstr ""
 
@@ -1704,7 +1752,7 @@ msgstr ""
 #: includes/helpers/class-config.php:121
 #: assets/editor/index.js:3
 #: assets/editor/index.js:6
-#: src/editor/components/GlobalSettings.jsx:13
+#: src/editor/components/GlobalSettings.jsx:15
 #: src/editor/components/SpamProtectionTab.jsx:141
 msgid "Spam Protection"
 msgstr ""
@@ -1983,32 +2031,41 @@ msgstr ""
 msgid "URL"
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:26
-#: includes/classes/class-admin-dashboard.php:27
-#: assets/dashboard/index.js:1
+#: includes/classes/class-admin-dashboard.php:30
+#: includes/classes/class-admin-dashboard.php:31
+#: assets/dashboard/index.js:9
 #: src/dashboard/App.jsx:30
 #: src/dashboard/App.jsx:33
 msgid "CompactForm"
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:122
+#: includes/classes/class-admin-dashboard.php:131
 msgid "The CompactForm dashboard has not been built yet. Run \"npm install && npm run build:dashboard\" in the plugin folder."
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:135
-#: includes/classes/class-admin-dashboard.php:154
+#: includes/classes/class-admin-dashboard.php:144
+#: includes/classes/class-admin-dashboard.php:163
+#: includes/classes/class-admin-dashboard.php:231
 msgid "Unauthorized."
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:142
+#: includes/classes/class-admin-dashboard.php:151
 msgid "Invalid data."
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:147
+#: includes/classes/class-admin-dashboard.php:156
 msgid "Settings saved."
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:170
+#: includes/classes/class-admin-dashboard.php:193
+msgid "Unknown extension."
+msgstr ""
+
+#: includes/classes/class-admin-dashboard.php:214
+msgid "Unknown field."
+msgstr ""
+
+#: includes/classes/class-admin-dashboard.php:247
 msgid "Google reCAPTCHA settings saved."
 msgstr ""
 
@@ -2016,7 +2073,9 @@ msgstr ""
 msgid "Edit with CompactForm"
 msgstr ""
 
+#. translators: %d: form ID.
 #. translators: %d: contact form ID.
+#: includes/classes/class-extension-usage.php:95
 #: includes/extensions/class-admin-bar.php:58
 #, php-format
 msgid "Form #%d"
@@ -2127,27 +2186,27 @@ msgstr ""
 msgid "Invalid form."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1346
+#: includes/extensions/class-form-builder.php:1406
 #: assets/editor/index.js:8
 #: src/editor/hooks/useCf7Persistence.js:40
 msgid "Please give this form a title first."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1353
+#: includes/extensions/class-form-builder.php:1413
 #: assets/editor/index.js:8
 #: src/editor/hooks/useCf7Persistence.js:55
 msgid "Could not create the form."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1378
+#: includes/extensions/class-form-builder.php:1438
 msgid "Nothing to save."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1385
+#: includes/extensions/class-form-builder.php:1445
 msgid "Form not found."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1395
+#: includes/extensions/class-form-builder.php:1455
 msgid "Saved."
 msgstr ""
 
@@ -2213,6 +2272,362 @@ msgstr ""
 msgid "Admin Bar Edit Link"
 msgstr ""
 
+#: includes/helpers/class-extensions-catalog.php:39
+msgid "Basic"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:40
+msgid "Choice"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:42
+msgid "Payments & pricing"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:46
+msgid "Integrations"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:49
+msgid "Payments"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:50
+msgid "Workflow"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:74
+msgid "Single-line text input"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:75
+msgid "Validated email address"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:76
+msgid "Phone number with format check"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:77
+msgid "Website or link input"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:78
+msgid "Numeric input with min and max"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:79
+msgid "Browser’s built-in date input"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:79
+msgid "Date (native)"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:80
+msgid "Multi-line message box"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:81
+msgid "Question with a required answer"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:82
+msgid "Attach files to the submission"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:83
+msgid "Pass values without showing them"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:84
+msgid "Sends the form"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:87
+msgid "Pick one from a list"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:88
+msgid "Pick one, all options visible"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:89
+msgid "Pick any number of options"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:90
+msgid "Terms or consent checkbox"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:93
+msgid "Rate from 1 to 5 stars"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:94
+msgid "Searchable list of countries"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:95
+msgid "Calendar popup with date rules"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:96
+msgid "Pick a time with intervals"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:97
+msgid "Date and time in one input"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:98
+msgid "Draw a signature with mouse or finger"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:99
+msgid "Pick a value on a slider"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:100
+msgid "Book an available time slot"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:100
+msgid "Slot Picker"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:101
+msgid "Formatted text editor"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:101
+msgid "Rich Text"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:102
+msgid "Multi-file upload with progress"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:102
+msgid "Drag & Drop Upload"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:105
+msgid "Take card payments on submit"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:105
+msgid "Stripe Payment"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:106
+msgid "Live totals from other fields"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:106
+msgid "Calculator"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:107
+msgid "Choose products from your store"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:107
+msgid "WooCommerce Product Selector"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:108
+msgid "Attach prices to dropdown options"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:108
+msgid "Dropdown Pricing"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:109
+msgid "Attach prices to radio options"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:109
+msgid "Radio Pricing"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:110
+msgid "Attach prices to checkbox options"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:110
+msgid "Checkbox Pricing"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:113
+msgid "Section title inside a form"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:114
+msgid "Decorative icon"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:115
+msgid "Horizontal separator line"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:116
+msgid "Custom markup between fields"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:117
+msgid "Place fields in columns"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:118
+msgid "Split a form into steps"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:118
+msgid "Multistep Form"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:119
+msgid "Let users add rows of fields"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:119
+msgid "Repeatable Field Group"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:124
+msgid "Google Sheet"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:125
+msgid "Add each entry as a row in a spreadsheet"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:132
+msgid "Slack"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:133
+msgid "Post new entries to a Slack channel"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:139
+msgid "Telegram"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:140
+msgid "Post new entries to a Telegram chat"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:146
+msgid "Send entry data to any URL"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:152
+msgid "Post Submission"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:153
+msgid "Create a WordPress post from an entry"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:161
+msgid "Ready-made admin and user email templates"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:167
+msgid "Rate Limit & Email Lists"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:168
+msgid "Cap submissions and block listed addresses"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:174
+msgid "Email Reply Sync (IMAP)"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:175
+msgid "Show email replies inside the entry thread"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:183
+msgid "Honeypot, minimum fill time and banned words"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:189
+msgid "Invisible v3 bot check from Google"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:196
+msgid "Prevent Duplicate Entries"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:197
+msgid "Reject repeat submissions of the same data"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:209
+msgid "Stripe Account"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:210
+msgid "API keys used by every Stripe Payment field"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:218
+msgid "Form Entries"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:219
+msgid "Store submissions in the dashboard"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:224
+msgid "Save & Continue Later"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:225
+msgid "Let users resume a half-filled form"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:232
+msgid "Send users to different pages after submit, set on the Submit button"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:237
+msgid "Global Fields"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:238
+msgid "One shared setup per field type, applied from the builder"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:244
+msgid "“Edit form” link on the front end for admins"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:293
+msgid "Keys saved"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:298
+msgid "Account connected"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:304
+msgid "Live keys saved"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:304
+msgid "Test keys saved"
+msgstr ""
+
+#: includes/helpers/class-extensions-catalog.php:309
+msgid "Mailbox connected"
+msgstr ""
+
 #: includes/mail-templates/templates/class-html-table-mail-template.php:17
 msgid "HTML — Default Template"
 msgstr ""
@@ -2243,7 +2658,7 @@ msgid "Advanced fields and stylings for Contact Form 7, built by RSTheme. Enable
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Extensions.jsx:69
+#: src/dashboard/pages/LegacyExtensions.jsx:69
 #: src/dashboard/pages/Welcome.jsx:44
 msgid "Active"
 msgstr ""
@@ -2284,6 +2699,7 @@ msgid "Select"
 msgstr ""
 
 #: assets/dashboard/index.js:1
+#: src/dashboard/components/extensions/ui.jsx:40
 #: src/dashboard/pages/Welcome.jsx:86
 msgid "PRO"
 msgstr ""
@@ -2412,26 +2828,32 @@ msgid "Free + Pro"
 msgstr ""
 
 #: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:9
 #: assets/editor/index.js:6
 #: src/dashboard/components/elements/Header.jsx:33
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:201
 #: src/editor/components/TemplatesModal.jsx:174
 msgid "Free"
 msgstr ""
 
 #: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:9
 #: assets/editor/index.js:6
 #: assets/editor/index.js:7
 #: src/dashboard/components/elements/Header.jsx:34
-#: src/editor/components/Palette.jsx:24
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:201
+#: src/editor/components/Palette.jsx:27
 #: src/editor/components/TemplatesModal.jsx:173
 #: src/editor/components/TemplatesModal.jsx:258
 msgid "Pro"
 msgstr ""
 
 #: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:9
 #: assets/editor/index.js:3
 #: assets/editor/index.js:6
 #: src/dashboard/components/elements/ElementsActions.jsx:6
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:201
 #: src/editor/components/TemplatesModal.jsx:162
 #: src/editor/components/TemplatesModal.jsx:185
 #: src/editor/components/TemplatesModal.jsx:206
@@ -2440,6 +2862,7 @@ msgid "All"
 msgstr ""
 
 #: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:9
 #: assets/editor/index.js:6
 #: src/dashboard/components/elements/ElementsActions.jsx:27
 #: src/dashboard/pages/Configuration.jsx:14
@@ -2448,25 +2871,32 @@ msgid "Saving…"
 msgstr ""
 
 #: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:9
 #: src/dashboard/components/elements/ElementsActions.jsx:28
 #: src/dashboard/pages/Configuration.jsx:15
 msgid "Saved!"
 msgstr ""
 
 #: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:9
 #: src/dashboard/components/elements/ElementsActions.jsx:29
 #: src/dashboard/pages/Configuration.jsx:16
 msgid "Error!"
 msgstr ""
 
 #: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:9
 #: src/dashboard/components/elements/ElementsActions.jsx:30
 #: src/dashboard/pages/Configuration.jsx:17
 msgid "Save Changes"
 msgstr ""
 
 #: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:5
+#: assets/dashboard/index.js:6
 #: src/dashboard/components/elements/ElementCard.jsx:17
+#: src/dashboard/components/extensions/FieldTile.jsx:52
+#: src/dashboard/components/extensions/ModuleRow.jsx:100
 msgid "Docs"
 msgstr ""
 
@@ -2476,51 +2906,415 @@ msgid "No results found."
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Extensions.jsx:69
+#: src/dashboard/pages/LegacyExtensions.jsx:69
 msgid "Total Extensions"
 msgstr ""
 
 #: assets/dashboard/index.js:1
+#: src/dashboard/components/extensions/ui.jsx:77
+msgid "Checking forms…"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/components/extensions/ui.jsx:87
+msgid "Not used yet"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/components/extensions/ui.jsx:87
+msgid "Not used in any form"
+msgstr ""
+
+#. translators: %d: number of forms.
+#: assets/dashboard/index.js:1
+#: src/dashboard/components/extensions/ui.jsx:93
+#, js-format
+msgid "Used in %d form"
+msgid_plural "Used in %d forms"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/components/extensions/ui.jsx:95
+msgid "On in all forms"
+msgstr ""
+
+#. translators: %d: number of forms.
+#: assets/dashboard/index.js:1
+#: src/dashboard/components/extensions/ui.jsx:96
+#, js-format
+msgid "On in %d form"
+msgid_plural "On in %d forms"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/components/extensions/ui.jsx:114
+msgid "Forms using this field"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/components/extensions/ui.jsx:114
+msgid "Turned on in these forms"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/components/extensions/ui.jsx:126
+msgid "Edit form →"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/components/extensions/ui.jsx:126
+msgid "Form settings →"
+msgstr ""
+
+#. translators: %s: module name.
+#: assets/dashboard/index.js:2
+#: src/dashboard/components/extensions/ui.jsx:136
+#, js-format
+msgid "Change it inside each form, under Global settings › %s."
+msgstr ""
+
+#: assets/dashboard/index.js:2
+#: src/dashboard/components/extensions/ui.jsx:139
+msgid "Change it inside each form."
+msgstr ""
+
+#. translators: 1: extension name, 2: number of forms.
+#: assets/dashboard/index.js:3
+#: src/dashboard/components/extensions/ui.jsx:156
+#, js-format
+msgid "%1$s is set up in %2$d form. It will stop working there until you turn it back on."
+msgid_plural "%1$s is set up in %2$d forms. They will stop using it until you turn it back on."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: extension name.
+#: assets/dashboard/index.js:4
+#: src/dashboard/components/extensions/ui.jsx:167
+#, js-format
+msgid "%s will not load anywhere on the site until you turn it back on."
+msgstr ""
+
+#: assets/dashboard/index.js:4
+#: src/dashboard/components/extensions/ui.jsx:172
+msgid "Cancel"
+msgstr ""
+
+#: assets/dashboard/index.js:4
+#: src/dashboard/components/extensions/ui.jsx:173
+msgid "Turn off"
+msgstr ""
+
+#: assets/dashboard/index.js:4
+#: src/dashboard/components/extensions/FieldTile.jsx:24
+msgid "Hidden in builder"
+msgstr ""
+
+#: assets/dashboard/index.js:4
+#: assets/dashboard/index.js:5
+#: src/dashboard/components/extensions/FieldTile.jsx:25
+#: src/dashboard/components/extensions/ModuleRow.jsx:79
+msgid "Off site-wide"
+msgstr ""
+
+#: assets/dashboard/index.js:4
+#: assets/dashboard/index.js:5
+#: src/dashboard/components/extensions/FieldTile.jsx:31
+#: src/dashboard/components/extensions/ModuleRow.jsx:46
+msgid "Unlock with Pro →"
+msgstr ""
+
+#: assets/dashboard/index.js:4
+#: assets/dashboard/index.js:5
+#: assets/dashboard/index.js:6
+#: src/dashboard/components/extensions/FieldTile.jsx:36
+#: src/dashboard/components/extensions/FieldTile.jsx:82
+#: src/dashboard/components/extensions/ModuleRow.jsx:59
+#: src/dashboard/components/extensions/ModuleRow.jsx:125
+msgid "Turn back on"
+msgstr ""
+
+#. translators: %d: number of forms.
+#: assets/dashboard/index.js:5
+#: src/dashboard/components/extensions/FieldTile.jsx:42
+#, js-format
+msgid "Used in %d form, which may show it broken"
+msgid_plural "Used in %d forms, which may show it broken"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: field name.
+#. translators: %s: module name.
+#: assets/dashboard/index.js:5
+#: assets/dashboard/index.js:6
+#: src/dashboard/components/extensions/FieldTile.jsx:60
+#: src/dashboard/components/extensions/ModuleRow.jsx:108
+#, js-format
+msgid "More options for %s"
+msgstr ""
+
+#: assets/dashboard/index.js:5
+#: src/dashboard/components/extensions/FieldTile.jsx:66
+msgid "Show in builder"
+msgstr ""
+
+#: assets/dashboard/index.js:5
+#: src/dashboard/components/extensions/FieldTile.jsx:66
+msgid "Hide from builder"
+msgstr ""
+
+#: assets/dashboard/index.js:5
+#: assets/dashboard/index.js:6
+#: src/dashboard/components/extensions/FieldTile.jsx:71
+#: src/dashboard/components/extensions/ModuleRow.jsx:120
+msgid "Open docs"
+msgstr ""
+
+#: assets/dashboard/index.js:5
+#: src/dashboard/components/extensions/ModuleRow.jsx:11
+msgid "Per form"
+msgstr ""
+
+#: assets/dashboard/index.js:5
+#: src/dashboard/components/extensions/ModuleRow.jsx:12
+msgid "Site keys"
+msgstr ""
+
+#: assets/dashboard/index.js:5
+#: src/dashboard/components/extensions/ModuleRow.jsx:13
+#: src/dashboard/components/extensions/ModuleRow.jsx:14
+msgid "Switch"
+msgstr ""
+
+#: assets/dashboard/index.js:5
+#: src/dashboard/components/extensions/ModuleRow.jsx:21
+msgid "Connected"
+msgstr ""
+
+#: assets/dashboard/index.js:5
+#: src/dashboard/components/extensions/ModuleRow.jsx:22
+msgid "Keys missing"
+msgstr ""
+
+#: assets/dashboard/index.js:5
+#: src/dashboard/components/extensions/ModuleRow.jsx:22
+msgid "Not set up"
+msgstr ""
+
+#: assets/dashboard/index.js:5
+#: src/dashboard/components/extensions/ModuleRow.jsx:28
+msgid "Configure"
+msgstr ""
+
+#: assets/dashboard/index.js:5
+#: src/dashboard/components/extensions/ModuleRow.jsx:52
+msgid "Whole site"
+msgstr ""
+
+#: assets/dashboard/index.js:5
+#: src/dashboard/components/extensions/ModuleRow.jsx:85
+msgid "Set inside each form"
+msgstr ""
+
+#. translators: %d: number of forms.
+#: assets/dashboard/index.js:6
+#: src/dashboard/components/extensions/ModuleRow.jsx:91
+#, js-format
+msgid "%d form has this set up, but it is ignored"
+msgid_plural "%d forms have this set up, but it is ignored"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/dashboard/index.js:6
+#: src/dashboard/components/extensions/ModuleRow.jsx:97
+msgid "Forms using it can’t work until keys are saved"
+msgstr ""
+
+#: assets/dashboard/index.js:6
+#: src/dashboard/components/extensions/ModuleRow.jsx:129
+msgid "Turn off on whole site"
+msgstr ""
+
+#. translators: %s: extension name.
+#: assets/dashboard/index.js:7
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:102
+#, js-format
+msgid "%s turned on"
+msgstr ""
+
+#: assets/dashboard/index.js:7
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:102
+#, js-format
+msgid "%s turned off"
+msgstr ""
+
+#. translators: %s: error message.
+#: assets/dashboard/index.js:7
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:107
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:123
+#, js-format
+msgid "Not saved: %s"
+msgstr ""
+
+#: assets/dashboard/index.js:7
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:120
+msgid "Hidden from builder"
+msgstr ""
+
+#: assets/dashboard/index.js:7
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:120
+msgid "Shown in builder"
+msgstr ""
+
+#: assets/dashboard/index.js:7
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:149
+msgid "Other"
+msgstr ""
+
+#. translators: %s: search text.
+#: assets/dashboard/index.js:8
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:159
+#, js-format
+msgid "Nothing matches “%s”. Try another name or set the filter to All."
+msgstr ""
+
+#. translators: %d: number of fields.
+#. translators: %d: number of fields on the canvas.
+#: assets/dashboard/index.js:8
+#: assets/editor/index.js:7
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:173
+#: src/editor/components/Toolbar.jsx:78
+#, js-format
+msgid "%d field"
+msgid_plural "%d fields"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of modules.
+#: assets/dashboard/index.js:8
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:175
+#, js-format
+msgid "%d module"
+msgid_plural "%d modules"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of modules.
+#: assets/dashboard/index.js:9
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:182
+#, js-format
+msgid "%d used but missing keys"
+msgid_plural "%d used but missing keys"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/dashboard/index.js:9
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:194
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:195
+msgid "Search fields and modules"
+msgstr ""
+
+#: assets/dashboard/index.js:9
+#: assets/editor/index.js:6
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:200
+#: src/editor/components/TemplatesModal.jsx:160
+msgid "Plan"
+msgstr ""
+
+#: assets/dashboard/index.js:9
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:209
+msgid "Fields"
+msgstr ""
+
+#: assets/dashboard/index.js:9
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:209
+msgid "Modules"
+msgstr ""
+
+#: assets/dashboard/index.js:9
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:218
+msgid "Could not check which forms use each extension."
+msgstr ""
+
+#: assets/dashboard/index.js:9
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:220
+msgid "Try again"
+msgstr ""
+
+#. translators: %d: number of forms.
+#: assets/dashboard/index.js:9
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:226
+#, js-format
+msgid "Counts cover the first %d forms only."
+msgstr ""
+
+#: assets/dashboard/index.js:9
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:233
+msgid "Every field is available in the form builder and only loads on forms that use it, so there is nothing to switch on. Use the ⋯ menu to hide a field from the builder."
+msgstr ""
+
+#: assets/dashboard/index.js:9
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:250
+msgid "This tab shows where each module is used. Per-form options live in each form’s Global settings, and API keys live on the Configuration page."
+msgstr ""
+
+#: assets/dashboard/index.js:9
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:253
+msgid "turned on inside each form"
+msgstr ""
+
+#: assets/dashboard/index.js:9
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:254
+msgid "saved once on Configuration, used by forms"
+msgstr ""
+
+#: assets/dashboard/index.js:9
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:255
+msgid "on or off for the whole site"
+msgstr ""
+
+#: assets/dashboard/index.js:9
 #: src/dashboard/pages/Configuration.jsx:62
 msgid "Google reCAPTCHA (v3)"
 msgstr ""
 
-#: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:9
 #: src/dashboard/pages/Configuration.jsx:65
 msgid "Credentials for the Google reCAPTCHA field. Generate a v3 key pair at google.com/recaptcha/admin."
 msgstr ""
 
-#: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:9
 #: src/dashboard/pages/Configuration.jsx:75
 msgid "Site Key"
 msgstr ""
 
-#: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:9
 #: src/dashboard/pages/Configuration.jsx:83
 msgid "Secret Key"
 msgstr ""
 
-#: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:9
 #: src/dashboard/pages/Configuration.jsx:89
 msgid "Not set"
 msgstr ""
 
-#: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:9
 #: src/dashboard/pages/Configuration.jsx:91
 msgid "Leave blank to keep the saved secret key."
 msgstr ""
 
-#: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:9
 #: src/dashboard/App.jsx:39
 msgid "Contact Forms"
 msgstr ""
 
-#: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:9
 #: src/dashboard/App.jsx:48
 msgid "Welcome"
 msgstr ""
 
-#: assets/dashboard/index.js:1
+#: assets/dashboard/index.js:9
 #: src/dashboard/App.jsx:56
 msgid "Configuration"
 msgstr ""
@@ -2597,60 +3391,66 @@ msgid "Link sides"
 msgstr ""
 
 #: assets/editor/index.js:1
+#: assets/editor/index.js:3
 #: assets/editor/index.js:7
 #: src/editor/components/DeviceSettings.jsx:8
 #: src/editor/components/DeviceSettings.jsx:14
+#: src/editor/components/StyleTab.jsx:10
 #: src/editor/components/Toolbar.jsx:87
 msgid "Tablet"
 msgstr ""
 
 #: assets/editor/index.js:1
+#: assets/editor/index.js:3
 #: assets/editor/index.js:7
 #: src/editor/components/DeviceSettings.jsx:9
 #: src/editor/components/DeviceSettings.jsx:15
+#: src/editor/components/StyleTab.jsx:11
 #: src/editor/components/Toolbar.jsx:88
 msgid "Mobile"
 msgstr ""
 
 #: assets/editor/index.js:1
+#: assets/editor/index.js:3
 #: assets/editor/index.js:7
 #: src/editor/components/DeviceSettings.jsx:13
+#: src/editor/components/StyleTab.jsx:9
 #: src/editor/components/Toolbar.jsx:86
 msgid "Desktop"
 msgstr ""
 
 #: assets/editor/index.js:1
-#: src/editor/components/DeviceSettings.jsx:93
+#: src/editor/components/DeviceSettings.jsx:102
 msgid "Breakpoints"
 msgstr ""
 
 #: assets/editor/index.js:1
-#: src/editor/components/DeviceSettings.jsx:118
+#: src/editor/components/DeviceSettings.jsx:127
 msgid "A device's styles apply at its width <strong>and below</strong>. Blank uses the default."
 msgstr ""
 
 #: assets/editor/index.js:1
-#: src/editor/components/DeviceSettings.jsx:140
+#: src/editor/components/DeviceSettings.jsx:152
 msgid "Field gap"
 msgstr ""
 
 #: assets/editor/index.js:1
-#: src/editor/components/DeviceSettings.jsx:142
+#: src/editor/components/DeviceSettings.jsx:154
 msgid "Container gap (horizontal)"
 msgstr ""
 
 #: assets/editor/index.js:1
-#: src/editor/components/DeviceSettings.jsx:144
+#: src/editor/components/DeviceSettings.jsx:156
 msgid "Container gap (vertical)"
 msgstr ""
 
 #: assets/editor/index.js:1
-#: src/editor/components/DeviceSettings.jsx:147
+#: src/editor/components/DeviceSettings.jsx:159
 msgid "Container padding"
 msgstr ""
 
 #: assets/editor/index.js:1
-#: src/editor/components/DeviceSettings.jsx:155
+#: src/editor/components/DeviceSettings.jsx:167
 msgid "Field gap sits below every top-level field; the Container values apply inside every Container. A field's or Container's own setting overrides these, and a blank one inherits the wider device."
 msgstr ""
 
@@ -2862,7 +3662,7 @@ msgstr ""
 
 #: assets/editor/index.js:3
 #: assets/editor/index.js:6
-#: src/editor/components/GlobalSettings.jsx:12
+#: src/editor/components/GlobalSettings.jsx:14
 #: src/editor/components/WebhookTab.jsx:156
 msgid "Webhook"
 msgstr ""
@@ -3093,7 +3893,7 @@ msgid "One submission, as this form will send it. Each <token/> is replaced with
 msgstr ""
 
 #: assets/editor/index.js:6
-#: src/editor/components/GlobalSettings.jsx:47
+#: src/editor/components/GlobalSettings.jsx:69
 msgid "Global settings"
 msgstr ""
 
@@ -3129,11 +3929,6 @@ msgstr ""
 #: assets/editor/index.js:6
 #: src/editor/components/TemplatesModal.jsx:153
 msgid "Search templates…"
-msgstr ""
-
-#: assets/editor/index.js:6
-#: src/editor/components/TemplatesModal.jsx:160
-msgid "Plan"
 msgstr ""
 
 #: assets/editor/index.js:6
@@ -3191,15 +3986,6 @@ msgstr ""
 msgid "Generated CF7"
 msgstr ""
 
-#. translators: %d: number of fields on the canvas.
-#: assets/editor/index.js:7
-#: src/editor/components/Toolbar.jsx:78
-#, js-format
-msgid "%d field"
-msgid_plural "%d fields"
-msgstr[0] ""
-msgstr[1] ""
-
 #: assets/editor/index.js:7
 #: src/editor/components/Toolbar.jsx:81
 msgid "rendering…"
@@ -3252,13 +4038,13 @@ msgstr ""
 
 #. translators: %s: name of the palette group being searched.
 #: assets/editor/index.js:8
-#: src/editor/components/Palette.jsx:47
+#: src/editor/components/Palette.jsx:50
 #, js-format
 msgid "Search %s..."
 msgstr ""
 
 #: assets/editor/index.js:8
-#: src/editor/components/Palette.jsx:50
+#: src/editor/components/Palette.jsx:53
 msgid "Search fields..."
 msgstr ""
 

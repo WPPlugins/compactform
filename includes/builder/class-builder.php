@@ -73,6 +73,8 @@ class Builder {
 			'logoLightUrl' => FCF7_URL . 'assets/branding/logo-light.png',
 			'menuIconUrl'  => FCF7_URL . 'assets/branding/menu-icon.png',
 			'fields'     => $fields_config,
+			// Palette-only: hidden types still render in existing forms and stay in the panel/schema.
+			'hiddenTypes' => class_exists('\CompactForm\Helpers\Extensions_Catalog') ? \CompactForm\Helpers\Extensions_Catalog::get_hidden_field_types() : [],
 			'instanceMarkup' => $this->instance_markup_for($form_id, $fields_config),
 			'fontFamilies' => Controls\Typography_Control::families_for_js(),
 			'borderStyles' => Controls\Border_Control::styles_for_js(),
@@ -90,6 +92,7 @@ class Builder {
 			],
 			'integrations' => $this->integrations_for(),
 			'configuration' => $this->configuration_for(),
+			'formStyle'     => Form_Style::instance()->get_config(),
 		];
 
 		return apply_filters('fcf7_builder_localized_data', $data, $form_id);
