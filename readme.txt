@@ -6,10 +6,10 @@ Author URI: https://rstheme.com/
 Plugin URI: https://compactform.rstheme.com/
 Tags: contact form 7, cf7, form builder, drag and drop, conditional logic
 Requires at least: 6.4
-Tested up to: 7.1.2
+Tested up to: 7.1.4
 Requires PHP: 7.4
 Requires Plugins: contact-form-7
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -342,9 +342,16 @@ Support is available through the plugin's support forum on WordPress.org. Setup 
 
 == Changelog ==
 
+= 1.2.1 =
+* Improvement: Redesigned dashboard layout with a new sidebar.
+* Improvement: Fields and Modules now have their own dashboard tabs; the Extensions tab is removed.
+* Improvement: Renamed the Configuration tab to Integrations.
+* Added: Tutorial video on the dashboard Welcome tab.
+
 = 1.2.0 =
 * Feature: Added Style tab in global settings.
 * Improvement: Redesigned Extensions page as a Fields catalog and Modules status list.
+
 = 1.1.4 =
 * Feature: Added cross form copy/paste option. 
 

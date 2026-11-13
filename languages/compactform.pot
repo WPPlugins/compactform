@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: CompactForm – Drag & Drop Form Builder for Contact Form 7 1.2.0\n"
+"Project-Id-Version: CompactForm – Drag & Drop Form Builder for Contact Form 7 1.2.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/compactform\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-11T07:16:10+00:00\n"
+"POT-Creation-Date: 2026-11-13T11:04:47+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: compactform\n"
@@ -853,12 +853,6 @@ msgid "Choice Fields"
 msgstr ""
 
 #: includes/builder/class-builder.php:85
-#: assets/dashboard/index.js:1
-#: assets/dashboard/index.js:8
-#: assets/dashboard/index.js:9
-#: src/dashboard/App.jsx:52
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:170
-#: src/dashboard/pages/LegacyExtensions.jsx:68
 msgid "Extensions"
 msgstr ""
 
@@ -1007,7 +1001,7 @@ msgstr ""
 #: includes/builder/fields/class-checkbox-field.php:40
 #: includes/helpers/class-config.php:239
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:78
+#: src/dashboard/pages/Welcome.jsx:82
 msgid "Checkbox"
 msgstr ""
 
@@ -1317,14 +1311,14 @@ msgstr ""
 #: includes/helpers/class-config.php:149
 #: includes/helpers/class-extensions-catalog.php:47
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:76
+#: src/dashboard/pages/Welcome.jsx:80
 msgid "Email"
 msgstr ""
 
 #: includes/builder/fields/class-file-field.php:42
 #: includes/helpers/class-config.php:198
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:80
+#: src/dashboard/pages/Welcome.jsx:84
 msgid "File Upload"
 msgstr ""
 
@@ -1467,7 +1461,7 @@ msgstr ""
 #: includes/builder/fields/class-radio-field.php:40
 #: includes/helpers/class-config.php:232
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:79
+#: src/dashboard/pages/Welcome.jsx:83
 msgid "Radio"
 msgstr ""
 
@@ -1939,7 +1933,7 @@ msgstr ""
 
 #: includes/builder/fields/class-submit-field.php:28
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:94
+#: src/dashboard/pages/Welcome.jsx:98
 msgid "Submit"
 msgstr ""
 
@@ -2034,38 +2028,39 @@ msgstr ""
 #: includes/classes/class-admin-dashboard.php:30
 #: includes/classes/class-admin-dashboard.php:31
 #: assets/dashboard/index.js:9
-#: src/dashboard/App.jsx:30
-#: src/dashboard/App.jsx:33
+#: src/dashboard/App.jsx:35
+#: src/dashboard/App.jsx:38
+#: src/dashboard/App.jsx:91
 msgid "CompactForm"
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:131
+#: includes/classes/class-admin-dashboard.php:130
 msgid "The CompactForm dashboard has not been built yet. Run \"npm install && npm run build:dashboard\" in the plugin folder."
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:144
-#: includes/classes/class-admin-dashboard.php:163
-#: includes/classes/class-admin-dashboard.php:231
+#: includes/classes/class-admin-dashboard.php:143
+#: includes/classes/class-admin-dashboard.php:162
+#: includes/classes/class-admin-dashboard.php:230
 msgid "Unauthorized."
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:151
+#: includes/classes/class-admin-dashboard.php:150
 msgid "Invalid data."
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:156
+#: includes/classes/class-admin-dashboard.php:155
 msgid "Settings saved."
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:193
+#: includes/classes/class-admin-dashboard.php:192
 msgid "Unknown extension."
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:214
+#: includes/classes/class-admin-dashboard.php:213
 msgid "Unknown field."
 msgstr ""
 
-#: includes/classes/class-admin-dashboard.php:247
+#: includes/classes/class-admin-dashboard.php:246
 msgid "Google reCAPTCHA settings saved."
 msgstr ""
 
@@ -2285,6 +2280,8 @@ msgid "Payments & pricing"
 msgstr ""
 
 #: includes/helpers/class-extensions-catalog.php:46
+#: assets/dashboard/index.js:9
+#: src/dashboard/App.jsx:68
 msgid "Integrations"
 msgstr ""
 
@@ -2648,266 +2645,243 @@ msgid "Plain Text"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:31
+#: src/dashboard/pages/Welcome.jsx:35
 msgid "Welcome to CompactForm"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:33
+#: src/dashboard/pages/Welcome.jsx:37
 msgid "Advanced fields and stylings for Contact Form 7, built by RSTheme. Enable what you need — each extension loads its assets only when a form actually uses it."
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/LegacyExtensions.jsx:69
-#: src/dashboard/pages/Welcome.jsx:44
+#: src/dashboard/pages/Welcome.jsx:48
 msgid "Active"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:54
+#: src/dashboard/pages/Welcome.jsx:58
 msgid "Go Pro"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:57
+#: src/dashboard/pages/Welcome.jsx:61
 msgid "Unlock the Full Power of"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:58
+#: src/dashboard/pages/Welcome.jsx:62
 msgid "CompactForm Pro"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:61
+#: src/dashboard/pages/Welcome.jsx:65
 msgid "Get advanced form features, premium templates, integrations and more. Take your Contact Form 7 experience to the next level with CompactForm Pro."
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:68
+#: src/dashboard/pages/Welcome.jsx:72
 msgid "Upgrade to Pro"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:75
+#: src/dashboard/pages/Welcome.jsx:79
 msgid "Text Field"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:77
+#: src/dashboard/pages/Welcome.jsx:81
 msgid "Select"
 msgstr ""
 
 #: assets/dashboard/index.js:1
 #: src/dashboard/components/extensions/ui.jsx:40
-#: src/dashboard/pages/Welcome.jsx:86
+#: src/dashboard/pages/Welcome.jsx:90
 msgid "PRO"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:88
+#: src/dashboard/pages/Welcome.jsx:92
 msgid "Your Name"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:90
+#: src/dashboard/pages/Welcome.jsx:94
 msgid "Email Address"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:92
+#: src/dashboard/pages/Welcome.jsx:96
 msgid "Message"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:101
+#: src/dashboard/pages/Welcome.jsx:105
 msgid "More Fields & Extensions"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:105
-#: src/dashboard/pages/Welcome.jsx:139
+#: src/dashboard/pages/Welcome.jsx:109
+#: src/dashboard/pages/Welcome.jsx:183
 msgid "Third Party Integrations"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:109
-#: src/dashboard/pages/Welcome.jsx:135
+#: src/dashboard/pages/Welcome.jsx:113
+#: src/dashboard/pages/Welcome.jsx:179
 msgid "Premium Templates"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:113
+#: src/dashboard/pages/Welcome.jsx:117
 msgid "Advanced Features"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:120
-msgid "What you get with Pro?"
+#: src/dashboard/pages/Welcome.jsx:128
+msgid "Video Tutorial"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:121
-msgid "More flexibility. More control. More possibilities."
+#: src/dashboard/pages/Welcome.jsx:130
+msgid "See CompactForm in action"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:127
-msgid "Advanced Form Fields"
+#: src/dashboard/pages/Welcome.jsx:132
+msgid "Watch this quick walkthrough to learn how to enable extensions, add fields to your Contact Form 7 forms and customize them from the editor."
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:131
-msgid "Powerful Extensions"
+#: src/dashboard/pages/Welcome.jsx:144
+msgid "Watch on YouTube"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:143
-msgid "Priority Support"
-msgstr ""
-
-#: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:153
-msgid "Need any help?"
-msgstr ""
-
-#: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:154
-msgid "Run into an issue or need a hand? Our team is here to help on the support portal."
-msgstr ""
-
-#: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:158
-msgid "Create a ticket"
-msgstr ""
-
-#: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:163
-msgid "Enjoying the plugin?"
+#: src/dashboard/pages/Welcome.jsx:151
+msgid "CompactForm tutorial video"
 msgstr ""
 
 #: assets/dashboard/index.js:1
 #: src/dashboard/pages/Welcome.jsx:164
+msgid "What you get with Pro?"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:165
+msgid "More flexibility. More control. More possibilities."
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:171
+msgid "Advanced Form Fields"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:175
+msgid "Powerful Extensions"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:187
+msgid "Priority Support"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:197
+msgid "Need any help?"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:198
+msgid "Run into an issue or need a hand? Our team is here to help on the support portal."
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:202
+msgid "Create a ticket"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:207
+msgid "Enjoying the plugin?"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.jsx:208
 msgid "A quick review really helps and keeps development going."
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:168
+#: src/dashboard/pages/Welcome.jsx:212
 msgid "Leave a review"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:173
+#: src/dashboard/pages/Welcome.jsx:217
 msgid "Knowledge base"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:174
+#: src/dashboard/pages/Welcome.jsx:218
 msgid "Read the docs to learn how to set up each extension step by step."
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/Welcome.jsx:178
+#: src/dashboard/pages/Welcome.jsx:222
 msgid "Read documentation"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/components/elements/ElementsTab.jsx:42
-#: src/dashboard/components/elements/Header.jsx:14
-msgid "Enable All"
-msgstr ""
-
-#: assets/dashboard/index.js:1
-#: src/dashboard/components/elements/Header.jsx:22
-msgid "Search…"
-msgstr ""
-
-#: assets/dashboard/index.js:1
-#: src/dashboard/components/elements/Header.jsx:32
-msgid "Free + Pro"
-msgstr ""
-
-#: assets/dashboard/index.js:1
-#: assets/dashboard/index.js:9
 #: assets/editor/index.js:6
-#: src/dashboard/components/elements/Header.jsx:33
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:201
-#: src/editor/components/TemplatesModal.jsx:174
-msgid "Free"
-msgstr ""
-
-#: assets/dashboard/index.js:1
-#: assets/dashboard/index.js:9
-#: assets/editor/index.js:6
-#: assets/editor/index.js:7
-#: src/dashboard/components/elements/Header.jsx:34
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:201
-#: src/editor/components/Palette.jsx:27
-#: src/editor/components/TemplatesModal.jsx:173
-#: src/editor/components/TemplatesModal.jsx:258
-msgid "Pro"
-msgstr ""
-
-#: assets/dashboard/index.js:1
-#: assets/dashboard/index.js:9
-#: assets/editor/index.js:3
-#: assets/editor/index.js:6
-#: src/dashboard/components/elements/ElementsActions.jsx:6
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:201
-#: src/editor/components/TemplatesModal.jsx:162
-#: src/editor/components/TemplatesModal.jsx:185
-#: src/editor/components/TemplatesModal.jsx:206
-#: src/editor/components/WebhookTab.jsx:217
-msgid "All"
-msgstr ""
-
-#: assets/dashboard/index.js:1
-#: assets/dashboard/index.js:9
-#: assets/editor/index.js:6
-#: src/dashboard/components/elements/ElementsActions.jsx:27
 #: src/dashboard/pages/Configuration.jsx:14
 #: src/editor/components/Toolbar.jsx:53
 msgid "Saving…"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: assets/dashboard/index.js:9
-#: src/dashboard/components/elements/ElementsActions.jsx:28
 #: src/dashboard/pages/Configuration.jsx:15
 msgid "Saved!"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: assets/dashboard/index.js:9
-#: src/dashboard/components/elements/ElementsActions.jsx:29
 #: src/dashboard/pages/Configuration.jsx:16
 msgid "Error!"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: assets/dashboard/index.js:9
-#: src/dashboard/components/elements/ElementsActions.jsx:30
 #: src/dashboard/pages/Configuration.jsx:17
 msgid "Save Changes"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: assets/dashboard/index.js:5
-#: assets/dashboard/index.js:6
-#: src/dashboard/components/elements/ElementCard.jsx:17
-#: src/dashboard/components/extensions/FieldTile.jsx:52
-#: src/dashboard/components/extensions/ModuleRow.jsx:100
-msgid "Docs"
+#: src/dashboard/pages/Configuration.jsx:62
+msgid "Google reCAPTCHA (v3)"
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/components/elements/ElementsTab.jsx:61
-msgid "No results found."
+#: src/dashboard/pages/Configuration.jsx:65
+msgid "Credentials for the Google reCAPTCHA field. Generate a v3 key pair at google.com/recaptcha/admin."
 msgstr ""
 
 #: assets/dashboard/index.js:1
-#: src/dashboard/pages/LegacyExtensions.jsx:69
-msgid "Total Extensions"
+#: src/dashboard/pages/Configuration.jsx:75
+msgid "Site Key"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Configuration.jsx:83
+msgid "Secret Key"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Configuration.jsx:89
+msgid "Not set"
+msgstr ""
+
+#: assets/dashboard/index.js:1
+#: src/dashboard/pages/Configuration.jsx:91
+msgid "Leave blank to keep the saved secret key."
 msgstr ""
 
 #: assets/dashboard/index.js:1
@@ -3044,6 +3018,13 @@ msgid_plural "Used in %d forms, which may show it broken"
 msgstr[0] ""
 msgstr[1] ""
 
+#: assets/dashboard/index.js:5
+#: assets/dashboard/index.js:6
+#: src/dashboard/components/extensions/FieldTile.jsx:52
+#: src/dashboard/components/extensions/ModuleRow.jsx:100
+msgid "Docs"
+msgstr ""
+
 #. translators: %s: field name.
 #. translators: %s: module name.
 #: assets/dashboard/index.js:5
@@ -3138,52 +3119,66 @@ msgstr ""
 
 #. translators: %s: extension name.
 #: assets/dashboard/index.js:7
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:102
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:89
 #, js-format
 msgid "%s turned on"
 msgstr ""
 
 #: assets/dashboard/index.js:7
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:102
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:89
 #, js-format
 msgid "%s turned off"
 msgstr ""
 
 #. translators: %s: error message.
 #: assets/dashboard/index.js:7
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:107
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:123
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:94
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:110
 #, js-format
 msgid "Not saved: %s"
 msgstr ""
 
 #: assets/dashboard/index.js:7
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:120
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:107
 msgid "Hidden from builder"
 msgstr ""
 
 #: assets/dashboard/index.js:7
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:120
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:107
 msgid "Shown in builder"
 msgstr ""
 
 #: assets/dashboard/index.js:7
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:149
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:137
 msgid "Other"
 msgstr ""
 
 #. translators: %s: search text.
 #: assets/dashboard/index.js:8
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:159
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:147
 #, js-format
 msgid "Nothing matches “%s”. Try another name or set the filter to All."
+msgstr ""
+
+#: assets/dashboard/index.js:8
+#: assets/dashboard/index.js:9
+#: src/dashboard/App.jsx:58
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:158
+msgid "Fields"
+msgstr ""
+
+#: assets/dashboard/index.js:8
+#: assets/dashboard/index.js:9
+#: src/dashboard/App.jsx:63
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:158
+msgid "Modules"
 msgstr ""
 
 #. translators: %d: number of fields.
 #. translators: %d: number of fields on the canvas.
 #: assets/dashboard/index.js:8
 #: assets/editor/index.js:7
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:173
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:162
 #: src/editor/components/Toolbar.jsx:78
 #, js-format
 msgid "%d field"
@@ -3193,7 +3188,7 @@ msgstr[1] ""
 
 #. translators: %d: number of modules.
 #: assets/dashboard/index.js:8
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:175
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:163
 #, js-format
 msgid "%d module"
 msgid_plural "%d modules"
@@ -3202,7 +3197,7 @@ msgstr[1] ""
 
 #. translators: %d: number of modules.
 #: assets/dashboard/index.js:9
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:182
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:173
 #, js-format
 msgid "%d used but missing keys"
 msgid_plural "%d used but missing keys"
@@ -3210,113 +3205,117 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: assets/dashboard/index.js:9
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:194
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:195
-msgid "Search fields and modules"
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:186
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:187
+msgid "Search fields"
+msgstr ""
+
+#: assets/dashboard/index.js:9
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:186
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:187
+msgid "Search modules"
 msgstr ""
 
 #: assets/dashboard/index.js:9
 #: assets/editor/index.js:6
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:200
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:192
 #: src/editor/components/TemplatesModal.jsx:160
 msgid "Plan"
 msgstr ""
 
 #: assets/dashboard/index.js:9
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:209
-msgid "Fields"
+#: assets/editor/index.js:3
+#: assets/editor/index.js:6
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:193
+#: src/editor/components/TemplatesModal.jsx:162
+#: src/editor/components/TemplatesModal.jsx:185
+#: src/editor/components/TemplatesModal.jsx:206
+#: src/editor/components/WebhookTab.jsx:217
+msgid "All"
 msgstr ""
 
 #: assets/dashboard/index.js:9
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:209
-msgid "Modules"
+#: assets/editor/index.js:6
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:193
+#: src/editor/components/TemplatesModal.jsx:174
+msgid "Free"
 msgstr ""
 
 #: assets/dashboard/index.js:9
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:218
+#: assets/editor/index.js:6
+#: assets/editor/index.js:7
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:193
+#: src/editor/components/Palette.jsx:27
+#: src/editor/components/TemplatesModal.jsx:173
+#: src/editor/components/TemplatesModal.jsx:258
+msgid "Pro"
+msgstr ""
+
+#: assets/dashboard/index.js:9
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:201
 msgid "Could not check which forms use each extension."
 msgstr ""
 
 #: assets/dashboard/index.js:9
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:220
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:203
 msgid "Try again"
 msgstr ""
 
 #. translators: %d: number of forms.
 #: assets/dashboard/index.js:9
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:226
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:209
 #, js-format
 msgid "Counts cover the first %d forms only."
 msgstr ""
 
 #: assets/dashboard/index.js:9
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:233
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:229
 msgid "Every field is available in the form builder and only loads on forms that use it, so there is nothing to switch on. Use the ⋯ menu to hide a field from the builder."
 msgstr ""
 
 #: assets/dashboard/index.js:9
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:250
-msgid "This tab shows where each module is used. Per-form options live in each form’s Global settings, and API keys live on the Configuration page."
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:236
+msgid "This page shows where each module is used. Per-form options live in each form’s Global settings, and API keys live on the Integrations page."
 msgstr ""
 
 #: assets/dashboard/index.js:9
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:253
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:239
 msgid "turned on inside each form"
 msgstr ""
 
 #: assets/dashboard/index.js:9
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:254
-msgid "saved once on Configuration, used by forms"
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:240
+msgid "saved once on Integrations, used by forms"
 msgstr ""
 
 #: assets/dashboard/index.js:9
-#: src/dashboard/components/extensions/ExtensionsPage.jsx:255
+#: src/dashboard/components/extensions/ExtensionsPage.jsx:241
 msgid "on or off for the whole site"
 msgstr ""
 
 #: assets/dashboard/index.js:9
-#: src/dashboard/pages/Configuration.jsx:62
-msgid "Google reCAPTCHA (v3)"
-msgstr ""
-
-#: assets/dashboard/index.js:9
-#: src/dashboard/pages/Configuration.jsx:65
-msgid "Credentials for the Google reCAPTCHA field. Generate a v3 key pair at google.com/recaptcha/admin."
-msgstr ""
-
-#: assets/dashboard/index.js:9
-#: src/dashboard/pages/Configuration.jsx:75
-msgid "Site Key"
-msgstr ""
-
-#: assets/dashboard/index.js:9
-#: src/dashboard/pages/Configuration.jsx:83
-msgid "Secret Key"
-msgstr ""
-
-#: assets/dashboard/index.js:9
-#: src/dashboard/pages/Configuration.jsx:89
-msgid "Not set"
-msgstr ""
-
-#: assets/dashboard/index.js:9
-#: src/dashboard/pages/Configuration.jsx:91
-msgid "Leave blank to keep the saved secret key."
-msgstr ""
-
-#: assets/dashboard/index.js:9
-#: src/dashboard/App.jsx:39
+#: src/dashboard/App.jsx:43
 msgid "Contact Forms"
 msgstr ""
 
 #: assets/dashboard/index.js:9
-#: src/dashboard/App.jsx:48
+#: src/dashboard/App.jsx:53
 msgid "Welcome"
 msgstr ""
 
 #: assets/dashboard/index.js:9
-#: src/dashboard/App.jsx:56
-msgid "Configuration"
+#: src/dashboard/App.jsx:83
+msgid "Need a hand?"
+msgstr ""
+
+#: assets/dashboard/index.js:9
+#: src/dashboard/App.jsx:84
+msgid "Explore tips and guides."
+msgstr ""
+
+#: assets/dashboard/index.js:9
+#: src/dashboard/App.jsx:86
+msgid "View documentation"
 msgstr ""
 
 #: assets/editor/index.js:1

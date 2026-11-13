@@ -91,7 +91,6 @@ class Admin_Dashboard {
 			'inactiveExtensions' => $inactive,
 			'activeCount'        => $active_count,
 			'totalCount'         => count($flat),
-			'legacyExtensionsUi' => (bool) apply_filters('fcf7_extensions_legacy_ui', false),
 			'extensionMeta'      => Extensions_Catalog::meta(),
 			'extensionGroups'    => Extensions_Catalog::groups(),
 			'hiddenFields'       => Extensions_Catalog::get_hidden_fields(),

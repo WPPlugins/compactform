@@ -25,7 +25,7 @@ defined('ABSPATH') || die();
  * kind:
  *   field   – a builder field. Shown in the Fields tab.
  *   perform – turned on inside each form's settings.
- *   keys    – credentials saved once on the Configuration page.
+ *   keys    – credentials saved once on the Integrations page.
  *   toggle  – whole-site behaviour with a real on/off switch.
  */
 class Extensions_Catalog {
