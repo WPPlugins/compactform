@@ -6,10 +6,10 @@ Author URI: https://rstheme.com/
 Plugin URI: https://compactform.rstheme.com/
 Tags: contact form 7, cf7, form builder, drag and drop, conditional logic
 Requires at least: 6.4
-Tested up to: 7.1.4
+Tested up to: 7.1.5
 Requires PHP: 7.4
 Requires Plugins: contact-form-7
-Stable tag: 1.2.1
+Stable tag: 1.2.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -23,7 +23,7 @@ We love Contact Form 7. It's reliable and it works with almost everything. But o
 
 Your forms stay real Contact Form 7 forms. They use the same shortcode, the same submission process, and they keep working with the CF7 addons you already use. CompactForm simply gives you a better way to build them.
 
-[Live Demos](https://compactform.rstheme.com/) | [Setup Guide & Video](https://compactform.rstheme.com/setup-guide/) | [Documentations](https://compactform.rstheme.com/docs/compactform/) | [Form Templates](https://compactform.rstheme.com/templates/) | [Pro Addons](https://compactform.rstheme.com/pricing/)
+[Live Demos](https://compactform.rstheme.com/) | [Setup Guide & Video](https://compactform.rstheme.com/setup-guide/) | [Documentation](https://compactform.rstheme.com/docs/compactform/) | [Form Templates](https://compactform.rstheme.com/templates/) | [Pro Addons](https://compactform.rstheme.com/pricing/)
 
 https://www.youtube.com/watch?v=FquGjIymXXQ
 
@@ -84,7 +84,7 @@ The result is still a normal Contact Form 7 form. You just don't have to write i
 == Why people use it ==
 
 * **No code needed:** Build on a live canvas and see changes as you make them.
-* **30 free field types:** Everything from simple text inputs to star ratings, signatures, sliders, and a country list.
+* **29 free field types:** Everything from simple text inputs to star ratings, signatures, sliders, and a country list.
 * **Style each field:** Change fonts, colors, spacing, borders, and width right in the builder.
 * **Checked on the server:** Validation, conditional logic, and spam checks run on your server, so turning off JavaScript won't get around them.
 * **Light on your site:** Turn off the fields you don't use. Scripts and styles only load on pages that have a form.
@@ -96,14 +96,14 @@ The result is still a normal Contact Form 7 form. You just don't have to write i
 **Drag & Drop Builder**
 Drag fields onto the canvas, move them around, and group them into columns. You see the result as you work. The builder is turned on per form, so any form you wrote by hand stays exactly as it is until you decide to switch it over.
 
-**31 Free Field Types**
+**29 Free Field Types**
 All of these come free with the plugin:
 
 *Layout*
 
 * **Container:** Put fields side by side in rows and columns.
 * **Heading:** Add a title or break the form into sections.
-* **Icon:** Add an icon anywhere you want to make form look beautiful.
+* **Icon:** Add an icon anywhere you want to make your form look beautiful.
 * **Divider:** Add a line or shape between sections.
 * **Raw HTML:** Drop in your own HTML wherever you need it.
 
@@ -181,6 +181,9 @@ Pick a template from the Template dropdown, edit the HTML in the built-in code e
 **Live Email Preview**
 The Mail tab shows how your email will look while you edit it. You don't need to send test submissions to check it.
 
+**Redirect After Submit**
+Send visitors to a page on your site or any external URL once they submit the form. Set it on the Submit button.
+
 **Webhook Integration**
 Send each submission to another app or service by adding its URL.
 
@@ -193,9 +196,10 @@ While you're browsing your site, open a form in the builder straight from the Wo
 **Works With Contact Form 7 Addons**
 Forms built with CompactForm are still Contact Form 7 forms, so the CF7 addons and setup you already have keep working.
 
+
 == Want More? Try CompactForm Pro ==
 
-[CompactForm Pro](https://compactform.rstheme.com/pricing/) adds 22 addons on top of the free builder:
+[CompactForm Pro](https://compactform.rstheme.com/pricing/) adds 18 addons plus extra form and email templates on top of the free builder:
 
 * **Multistep Forms:** Split a long form into smaller steps so it feels quicker and easier to fill out.
 * **Save & Continue:** Visitors can save a half-finished form and come back later to complete it, without losing what they already entered.
@@ -208,8 +212,7 @@ Forms built with CompactForm are still Contact Form 7 forms, so the CF7 addons a
 * **Rich Text:** Give visitors a text editor with formatting like bold, lists, and links.
 * **Global Field:** Build a field once and reuse it across all your forms. Update it in one place and every form changes.
 * **Taxonomy & Category:** Show your WordPress categories, tags, or custom taxonomies as form options.
-* **Conditional Redirect:** Send visitors to different pages after they submit, based on their answers.
-* **Custom Form Action:** Send form data to an external service or your own endpoint.
+* **Conditional Redirect:** Send visitors to different pages after they submit, based on their answers. The free version redirects every submission to one page.
 * **Database Entries:** Save every submission in your WordPress dashboard so nothing gets lost if an email fails.
 * **Post Submission Form:** Let visitors submit content that gets published as a WordPress post.
 * **Email Sync:** Read and follow up on email replies from inside your dashboard.
@@ -217,7 +220,7 @@ Forms built with CompactForm are still Contact Form 7 forms, so the CF7 addons a
 * **Telegram Integration:** Get new submissions sent to Telegram.
 * **Google Sheets Integration:** Add every submission to a Google Sheet automatically.
 * **15 Pro Form Templates:** Import one of 15 extra ready-made forms and adjust it to fit your needs.
-* **Prebuilt Email Templates:** Choose from ready-made email designs for your notifications.
+* **Prebuilt Email Templates:** Choose from extra ready-made templates for your notifications..
 
 You don't need Pro to use CompactForm. The free plugin works fully on its own.
 
@@ -341,6 +344,9 @@ Support is available through the plugin's support forum on WordPress.org. Setup 
 5. CompactForm dashboard — enable or disable individual field types.
 
 == Changelog ==
+= 1.2.2 =
+* Improvement: Email Templates.
+
 
 = 1.2.1 =
 * Improvement: Redesigned dashboard layout with a new sidebar.
@@ -374,4 +380,4 @@ Support is available through the plugin's support forum on WordPress.org. Setup 
 * Fix: Minor css issue.
 
 = 1.0.0 =
-* Initial release with the drag-and-drop visual builder, 30 free field types, per-field styling, conditional logic, form import, webhook integration, and admin bar quick access.
+* Initial release with the drag-and-drop visual builder, 29 free field types, per-field styling, conditional logic, form import, webhook integration, and admin bar quick access.
