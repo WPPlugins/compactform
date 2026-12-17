@@ -6,10 +6,10 @@ Author URI: https://rstheme.com/
 Plugin URI: https://compactform.rstheme.com/
 Tags: contact form 7, cf7, form builder, drag and drop, conditional logic
 Requires at least: 6.4
-Tested up to: 7.1.5
+Tested up to: 7.2.0
 Requires PHP: 7.4
 Requires Plugins: contact-form-7
-Stable tag: 1.2.2
+Stable tag: 1.2.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -344,6 +344,9 @@ Support is available through the plugin's support forum on WordPress.org. Setup 
 5. CompactForm dashboard — enable or disable individual field types.
 
 == Changelog ==
+= 1.2.3 =
+* Compatibility: Tested up to WordPress 7.2.0.
+
 = 1.2.2 =
 * Improvement: Email Templates.
 

@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: CompactForm – Drag & Drop Form Builder for Contact Form 7 1.2.1\n"
+"Project-Id-Version: CompactForm – Drag & Drop Form Builder for Contact Form 7 1.2.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/compactform\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-13T11:04:47+00:00\n"
+"POT-Creation-Date: 2026-12-17T11:56:06+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: compactform\n"
@@ -62,6 +62,7 @@ msgid "Advanced"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-advanced-control.php:24
+#: includes/builder/abstracts/traits/trait-check-style-control.php:60
 #: includes/builder/abstracts/traits/trait-description-style-control.php:48
 #: includes/builder/abstracts/traits/trait-label-style-control.php:76
 #: includes/builder/class-form-style.php:112
@@ -86,10 +87,187 @@ msgstr ""
 msgid "CSS ID"
 msgstr ""
 
+#: includes/builder/abstracts/traits/trait-check-style-control.php:28
+#: includes/builder/abstracts/traits/trait-list-style-control.php:388
+#: includes/builder/fields/class-acceptance-field.php:183
+msgid "Input"
+msgstr ""
+
+#: includes/builder/abstracts/traits/trait-check-style-control.php:36
+#: includes/builder/abstracts/traits/trait-field-icon-control.php:45
+#: includes/builder/fields/class-icon-field.php:67
+#: includes/builder/fields/class-range-slider-field.php:343
+#: includes/builder/fields/class-submit-field.php:303
+#: assets/editor/index.js:12
+#: src/editor/components/TypographyControl.jsx:81
+msgid "Size"
+msgstr ""
+
+#: includes/builder/abstracts/traits/trait-check-style-control.php:48
+#: includes/builder/abstracts/traits/trait-label-style-control.php:111
+#: includes/builder/abstracts/traits/trait-list-style-control.php:95
+#: includes/builder/abstracts/traits/trait-list-style-control.php:216
+msgid "Gap"
+msgstr ""
+
+#: includes/builder/abstracts/traits/trait-check-style-control.php:70
+#: includes/builder/abstracts/traits/trait-field-style-control.php:92
+#: includes/builder/abstracts/traits/trait-list-style-control.php:288
+#: includes/builder/abstracts/traits/trait-multi-select-style-control.php:108
+#: includes/builder/class-form-style.php:125
+#: includes/builder/fields/class-acceptance-field.php:108
+#: includes/builder/fields/class-container-field.php:185
+#: includes/builder/fields/class-icon-field.php:127
+#: includes/builder/fields/class-range-slider-field.php:279
+#: includes/builder/fields/class-range-slider-field.php:356
+#: includes/builder/fields/class-range-slider-field.php:498
+#: includes/builder/fields/class-signature-field.php:121
+#: includes/builder/fields/class-signature-field.php:208
+#: includes/builder/fields/class-signature-field.php:317
+#: includes/builder/fields/class-spam-protection-field.php:639
+#: includes/builder/fields/class-spam-protection-field.php:721
+#: includes/builder/fields/class-spam-protection-field.php:766
+#: includes/builder/fields/class-submit-field.php:134
+msgid "Border Radius"
+msgstr ""
+
+#: includes/builder/abstracts/traits/trait-check-style-control.php:83
+msgid "Mark Size"
+msgstr ""
+
+#: includes/builder/abstracts/traits/trait-check-style-control.php:95
+#: includes/builder/fields/class-signature-field.php:328
+#: includes/builder/fields/class-submit-field.php:224
+msgid "Transition Duration"
+msgstr ""
+
+#: includes/builder/abstracts/traits/trait-check-style-control.php:109
+#: includes/builder/abstracts/traits/trait-field-style-control.php:129
+#: includes/builder/abstracts/traits/trait-list-style-control.php:317
+#: includes/builder/abstracts/traits/trait-list-style-control.php:409
+#: includes/builder/abstracts/traits/trait-multi-select-style-control.php:145
+#: includes/builder/fields/class-acceptance-field.php:120
+#: includes/builder/fields/class-acceptance-field.php:204
+#: includes/builder/fields/class-icon-field.php:145
+#: includes/builder/fields/class-range-slider-field.php:370
+#: includes/builder/fields/class-signature-field.php:342
+#: includes/builder/fields/class-spam-protection-field.php:774
+#: includes/builder/fields/class-submit-field.php:235
+#: includes/builder/fields/class-submit-field.php:329
+#: assets/editor/index.js:12
+#: src/editor/components/TypographyControl.jsx:17
+msgid "Normal"
+msgstr ""
+
+#: includes/builder/abstracts/traits/trait-check-style-control.php:116
+#: includes/builder/abstracts/traits/trait-check-style-control.php:150
+#: includes/builder/abstracts/traits/trait-check-style-control.php:190
+#: includes/builder/abstracts/traits/trait-field-style-control.php:147
+#: includes/builder/abstracts/traits/trait-field-style-control.php:193
+#: includes/builder/abstracts/traits/trait-list-style-control.php:324
+#: includes/builder/abstracts/traits/trait-list-style-control.php:357
+#: includes/builder/fields/class-acceptance-field.php:127
+#: includes/builder/fields/class-acceptance-field.php:158
+#: includes/builder/fields/class-container-field.php:163
+#: includes/builder/fields/class-icon-field.php:154
+#: includes/builder/fields/class-icon-field.php:174
+#: includes/builder/fields/class-range-slider-field.php:377
+#: includes/builder/fields/class-range-slider-field.php:421
+#: includes/builder/fields/class-range-slider-field.php:479
+#: includes/builder/fields/class-signature-field.php:132
+#: includes/builder/fields/class-signature-field.php:357
+#: includes/builder/fields/class-signature-field.php:397
+#: includes/builder/fields/class-spam-protection-field.php:623
+#: includes/builder/fields/class-spam-protection-field.php:705
+#: includes/builder/fields/class-spam-protection-field.php:787
+#: includes/builder/fields/class-spam-protection-field.php:814
+#: includes/builder/fields/class-submit-field.php:244
+#: includes/builder/fields/class-submit-field.php:269
+msgid "Background Color"
+msgstr ""
+
+#: includes/builder/abstracts/traits/trait-check-style-control.php:124
+#: includes/builder/abstracts/traits/trait-field-style-control.php:157
+#: includes/builder/abstracts/traits/trait-list-style-control.php:334
+#: includes/builder/abstracts/traits/trait-multi-select-style-control.php:102
+#: includes/builder/fields/class-acceptance-field.php:135
+#: includes/builder/fields/class-container-field.php:180
+#: includes/builder/fields/class-html-field.php:131
+#: includes/builder/fields/class-icon-field.php:159
+#: includes/builder/fields/class-range-slider-field.php:509
+#: includes/builder/fields/class-signature-field.php:142
+#: includes/builder/fields/class-signature-field.php:200
+#: includes/builder/fields/class-signature-field.php:365
+#: includes/builder/fields/class-spam-protection-field.php:631
+#: includes/builder/fields/class-spam-protection-field.php:713
+#: includes/builder/fields/class-spam-protection-field.php:795
+#: includes/builder/fields/class-submit-field.php:249
+msgid "Border"
+msgstr ""
+
+#: includes/builder/abstracts/traits/trait-check-style-control.php:132
+#: includes/builder/abstracts/traits/trait-check-style-control.php:174
+#: includes/builder/abstracts/traits/trait-check-style-control.php:206
+#: includes/builder/abstracts/traits/trait-field-style-control.php:165
+#: includes/builder/abstracts/traits/trait-field-style-control.php:216
+#: includes/builder/abstracts/traits/trait-list-style-control.php:342
+#: includes/builder/abstracts/traits/trait-list-style-control.php:380
+#: includes/builder/abstracts/traits/trait-multi-select-style-control.php:115
+#: includes/builder/fields/class-acceptance-field.php:143
+#: includes/builder/fields/class-acceptance-field.php:175
+#: includes/builder/fields/class-container-field.php:191
+#: includes/builder/fields/class-signature-field.php:150
+#: includes/builder/fields/class-signature-field.php:373
+#: includes/builder/fields/class-signature-field.php:414
+#: includes/builder/fields/class-submit-field.php:254
+#: includes/builder/fields/class-submit-field.php:280
+#: assets/editor/index.js:12
+#: src/editor/components/BoxShadowControl.jsx:42
+msgid "Box Shadow"
+msgstr ""
+
+#: includes/builder/abstracts/traits/trait-check-style-control.php:141
+#: includes/builder/abstracts/traits/trait-list-style-control.php:350
+#: includes/builder/abstracts/traits/trait-list-style-control.php:426
+#: includes/builder/fields/class-acceptance-field.php:151
+#: includes/builder/fields/class-acceptance-field.php:219
+msgid "Checked"
+msgstr ""
+
+#: includes/builder/abstracts/traits/trait-check-style-control.php:158
+msgid "Mark Color"
+msgstr ""
+
+#: includes/builder/abstracts/traits/trait-check-style-control.php:166
+#: includes/builder/abstracts/traits/trait-check-style-control.php:198
+#: includes/builder/abstracts/traits/trait-field-style-control.php:203
+#: includes/builder/abstracts/traits/trait-list-style-control.php:367
+#: includes/builder/class-form-style.php:158
+#: includes/builder/fields/class-acceptance-field.php:166
+#: includes/builder/fields/class-icon-field.php:179
+#: includes/builder/fields/class-range-slider-field.php:385
+#: includes/builder/fields/class-range-slider-field.php:429
+#: includes/builder/fields/class-signature-field.php:405
+#: includes/builder/fields/class-spam-protection-field.php:822
+#: includes/builder/fields/class-submit-field.php:274
+msgid "Border Color"
+msgstr ""
+
+#: includes/builder/abstracts/traits/trait-check-style-control.php:183
+#: includes/builder/abstracts/traits/trait-multi-select-style-control.php:160
+#: includes/builder/fields/class-icon-field.php:165
+#: includes/builder/fields/class-range-slider-field.php:414
+#: includes/builder/fields/class-signature-field.php:382
+#: includes/builder/fields/class-spam-protection-field.php:801
+#: includes/builder/fields/class-submit-field.php:260
+#: includes/builder/fields/class-submit-field.php:339
+msgid "Hover"
+msgstr ""
+
 #: includes/builder/abstracts/traits/trait-choices-control.php:14
 #: includes/builder/abstracts/traits/trait-choices-control.php:22
-#: includes/builder/abstracts/traits/trait-list-style-control.php:18
-#: includes/builder/abstracts/traits/trait-list-style-control.php:145
+#: includes/builder/abstracts/traits/trait-list-style-control.php:20
+#: includes/builder/abstracts/traits/trait-list-style-control.php:147
 #: includes/builder/fields/class-checkbox-field.php:59
 #: includes/builder/fields/class-radio-field.php:61
 #: includes/builder/fields/class-select-field.php:68
@@ -173,16 +351,16 @@ msgstr ""
 
 #: includes/builder/abstracts/traits/trait-conditional-redirect-control.php:68
 #: includes/builder/abstracts/traits/trait-field-icon-control.php:75
-#: includes/builder/abstracts/traits/trait-list-style-control.php:42
-#: includes/builder/abstracts/traits/trait-list-style-control.php:61
-#: includes/builder/abstracts/traits/trait-list-style-control.php:79
-#: includes/builder/abstracts/traits/trait-list-style-control.php:108
-#: includes/builder/abstracts/traits/trait-list-style-control.php:127
-#: includes/builder/abstracts/traits/trait-list-style-control.php:163
-#: includes/builder/abstracts/traits/trait-list-style-control.php:182
-#: includes/builder/abstracts/traits/trait-list-style-control.php:200
-#: includes/builder/abstracts/traits/trait-list-style-control.php:229
-#: includes/builder/abstracts/traits/trait-list-style-control.php:248
+#: includes/builder/abstracts/traits/trait-list-style-control.php:44
+#: includes/builder/abstracts/traits/trait-list-style-control.php:63
+#: includes/builder/abstracts/traits/trait-list-style-control.php:81
+#: includes/builder/abstracts/traits/trait-list-style-control.php:110
+#: includes/builder/abstracts/traits/trait-list-style-control.php:129
+#: includes/builder/abstracts/traits/trait-list-style-control.php:165
+#: includes/builder/abstracts/traits/trait-list-style-control.php:184
+#: includes/builder/abstracts/traits/trait-list-style-control.php:202
+#: includes/builder/abstracts/traits/trait-list-style-control.php:231
+#: includes/builder/abstracts/traits/trait-list-style-control.php:250
 #: includes/builder/controls/class-border-control.php:23
 #: includes/builder/controls/class-typography-control.php:34
 #: includes/builder/fields/class-submit-field.php:160
@@ -208,10 +386,10 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-description-style-control.php:29
 #: includes/builder/abstracts/traits/trait-field-style-control.php:26
 #: includes/builder/abstracts/traits/trait-label-style-control.php:29
-#: includes/builder/abstracts/traits/trait-list-style-control.php:441
+#: includes/builder/abstracts/traits/trait-list-style-control.php:400
 #: includes/builder/class-form-style.php:87
 #: includes/builder/class-form-style.php:175
-#: includes/builder/fields/class-acceptance-field.php:233
+#: includes/builder/fields/class-acceptance-field.php:196
 #: includes/builder/fields/class-heading-field.php:77
 #: includes/builder/fields/class-html-field.php:83
 #: includes/builder/fields/class-quiz-field.php:97
@@ -232,11 +410,11 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-field-style-control.php:182
 #: includes/builder/abstracts/traits/trait-label-style-control.php:38
 #: includes/builder/abstracts/traits/trait-label-style-control.php:98
-#: includes/builder/abstracts/traits/trait-list-style-control.php:457
-#: includes/builder/abstracts/traits/trait-list-style-control.php:474
+#: includes/builder/abstracts/traits/trait-list-style-control.php:416
+#: includes/builder/abstracts/traits/trait-list-style-control.php:433
 #: includes/builder/class-form-style.php:181
-#: includes/builder/fields/class-acceptance-field.php:248
-#: includes/builder/fields/class-acceptance-field.php:263
+#: includes/builder/fields/class-acceptance-field.php:211
+#: includes/builder/fields/class-acceptance-field.php:226
 #: includes/builder/fields/class-icon-field.php:149
 #: includes/builder/fields/class-icon-field.php:169
 #: includes/builder/fields/class-quiz-field.php:104
@@ -261,17 +439,6 @@ msgstr ""
 #: assets/editor/index.js:11
 #: src/editor/components/IconPicker.jsx:63
 msgid "Icon"
-msgstr ""
-
-#: includes/builder/abstracts/traits/trait-field-icon-control.php:45
-#: includes/builder/abstracts/traits/trait-list-style-control.php:397
-#: includes/builder/fields/class-acceptance-field.php:192
-#: includes/builder/fields/class-icon-field.php:67
-#: includes/builder/fields/class-range-slider-field.php:343
-#: includes/builder/fields/class-submit-field.php:303
-#: assets/editor/index.js:12
-#: src/editor/components/TypographyControl.jsx:81
-msgid "Size"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-field-icon-control.php:62
@@ -373,10 +540,10 @@ msgstr ""
 #: includes/builder/abstracts/traits/trait-field-style-control.php:45
 #: includes/builder/abstracts/traits/trait-flex-item-control.php:24
 #: includes/builder/abstracts/traits/trait-label-style-control.php:58
-#: includes/builder/abstracts/traits/trait-list-style-control.php:110
-#: includes/builder/abstracts/traits/trait-list-style-control.php:129
-#: includes/builder/abstracts/traits/trait-list-style-control.php:231
-#: includes/builder/abstracts/traits/trait-list-style-control.php:250
+#: includes/builder/abstracts/traits/trait-list-style-control.php:112
+#: includes/builder/abstracts/traits/trait-list-style-control.php:131
+#: includes/builder/abstracts/traits/trait-list-style-control.php:233
+#: includes/builder/abstracts/traits/trait-list-style-control.php:252
 #: includes/builder/class-form-style.php:98
 #: includes/builder/fields/class-container-field.php:112
 #: includes/builder/fields/class-container-field.php:132
@@ -390,9 +557,9 @@ msgid "Center"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-field-style-control.php:81
-#: includes/builder/abstracts/traits/trait-list-style-control.php:275
+#: includes/builder/abstracts/traits/trait-list-style-control.php:277
 #: includes/builder/class-form-style.php:106
-#: includes/builder/fields/class-acceptance-field.php:95
+#: includes/builder/fields/class-acceptance-field.php:97
 #: includes/builder/fields/class-container-field.php:168
 #: includes/builder/fields/class-html-field.php:136
 #: includes/builder/fields/class-icon-field.php:121
@@ -406,26 +573,6 @@ msgstr ""
 msgid "Padding"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-field-style-control.php:92
-#: includes/builder/abstracts/traits/trait-list-style-control.php:286
-#: includes/builder/abstracts/traits/trait-multi-select-style-control.php:108
-#: includes/builder/class-form-style.php:125
-#: includes/builder/fields/class-acceptance-field.php:106
-#: includes/builder/fields/class-container-field.php:185
-#: includes/builder/fields/class-icon-field.php:127
-#: includes/builder/fields/class-range-slider-field.php:279
-#: includes/builder/fields/class-range-slider-field.php:356
-#: includes/builder/fields/class-range-slider-field.php:498
-#: includes/builder/fields/class-signature-field.php:121
-#: includes/builder/fields/class-signature-field.php:208
-#: includes/builder/fields/class-signature-field.php:317
-#: includes/builder/fields/class-spam-protection-field.php:639
-#: includes/builder/fields/class-spam-protection-field.php:721
-#: includes/builder/fields/class-spam-protection-field.php:766
-#: includes/builder/fields/class-submit-field.php:134
-msgid "Border Radius"
-msgstr ""
-
 #: includes/builder/abstracts/traits/trait-field-style-control.php:102
 #: includes/builder/fields/class-range-slider-field.php:267
 #: includes/builder/fields/class-signature-field.php:188
@@ -433,98 +580,8 @@ msgstr ""
 msgid "Height"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-field-style-control.php:129
-#: includes/builder/abstracts/traits/trait-list-style-control.php:315
-#: includes/builder/abstracts/traits/trait-list-style-control.php:450
-#: includes/builder/abstracts/traits/trait-multi-select-style-control.php:145
-#: includes/builder/fields/class-acceptance-field.php:118
-#: includes/builder/fields/class-acceptance-field.php:241
-#: includes/builder/fields/class-icon-field.php:145
-#: includes/builder/fields/class-range-slider-field.php:370
-#: includes/builder/fields/class-signature-field.php:342
-#: includes/builder/fields/class-spam-protection-field.php:774
-#: includes/builder/fields/class-submit-field.php:235
-#: includes/builder/fields/class-submit-field.php:329
-#: assets/editor/index.js:12
-#: src/editor/components/TypographyControl.jsx:17
-msgid "Normal"
-msgstr ""
-
-#: includes/builder/abstracts/traits/trait-field-style-control.php:147
-#: includes/builder/abstracts/traits/trait-field-style-control.php:193
-#: includes/builder/abstracts/traits/trait-list-style-control.php:322
-#: includes/builder/abstracts/traits/trait-list-style-control.php:355
-#: includes/builder/fields/class-acceptance-field.php:125
-#: includes/builder/fields/class-acceptance-field.php:156
-#: includes/builder/fields/class-container-field.php:163
-#: includes/builder/fields/class-icon-field.php:154
-#: includes/builder/fields/class-icon-field.php:174
-#: includes/builder/fields/class-range-slider-field.php:377
-#: includes/builder/fields/class-range-slider-field.php:421
-#: includes/builder/fields/class-range-slider-field.php:479
-#: includes/builder/fields/class-signature-field.php:132
-#: includes/builder/fields/class-signature-field.php:357
-#: includes/builder/fields/class-signature-field.php:397
-#: includes/builder/fields/class-spam-protection-field.php:623
-#: includes/builder/fields/class-spam-protection-field.php:705
-#: includes/builder/fields/class-spam-protection-field.php:787
-#: includes/builder/fields/class-spam-protection-field.php:814
-#: includes/builder/fields/class-submit-field.php:244
-#: includes/builder/fields/class-submit-field.php:269
-msgid "Background Color"
-msgstr ""
-
-#: includes/builder/abstracts/traits/trait-field-style-control.php:157
-#: includes/builder/abstracts/traits/trait-list-style-control.php:332
-#: includes/builder/abstracts/traits/trait-multi-select-style-control.php:102
-#: includes/builder/fields/class-acceptance-field.php:133
-#: includes/builder/fields/class-container-field.php:180
-#: includes/builder/fields/class-html-field.php:131
-#: includes/builder/fields/class-icon-field.php:159
-#: includes/builder/fields/class-range-slider-field.php:509
-#: includes/builder/fields/class-signature-field.php:142
-#: includes/builder/fields/class-signature-field.php:200
-#: includes/builder/fields/class-signature-field.php:365
-#: includes/builder/fields/class-spam-protection-field.php:631
-#: includes/builder/fields/class-spam-protection-field.php:713
-#: includes/builder/fields/class-spam-protection-field.php:795
-#: includes/builder/fields/class-submit-field.php:249
-msgid "Border"
-msgstr ""
-
-#: includes/builder/abstracts/traits/trait-field-style-control.php:165
-#: includes/builder/abstracts/traits/trait-field-style-control.php:216
-#: includes/builder/abstracts/traits/trait-list-style-control.php:340
-#: includes/builder/abstracts/traits/trait-list-style-control.php:378
-#: includes/builder/abstracts/traits/trait-multi-select-style-control.php:115
-#: includes/builder/fields/class-acceptance-field.php:141
-#: includes/builder/fields/class-acceptance-field.php:173
-#: includes/builder/fields/class-container-field.php:191
-#: includes/builder/fields/class-signature-field.php:150
-#: includes/builder/fields/class-signature-field.php:373
-#: includes/builder/fields/class-signature-field.php:414
-#: includes/builder/fields/class-submit-field.php:254
-#: includes/builder/fields/class-submit-field.php:280
-#: assets/editor/index.js:12
-#: src/editor/components/BoxShadowControl.jsx:42
-msgid "Box Shadow"
-msgstr ""
-
 #: includes/builder/abstracts/traits/trait-field-style-control.php:175
 msgid "Focus"
-msgstr ""
-
-#: includes/builder/abstracts/traits/trait-field-style-control.php:203
-#: includes/builder/abstracts/traits/trait-list-style-control.php:365
-#: includes/builder/class-form-style.php:158
-#: includes/builder/fields/class-acceptance-field.php:164
-#: includes/builder/fields/class-icon-field.php:179
-#: includes/builder/fields/class-range-slider-field.php:385
-#: includes/builder/fields/class-range-slider-field.php:429
-#: includes/builder/fields/class-signature-field.php:405
-#: includes/builder/fields/class-spam-protection-field.php:822
-#: includes/builder/fields/class-submit-field.php:274
-msgid "Border Color"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-flex-item-control.php:14
@@ -536,28 +593,28 @@ msgid "Align Self"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-flex-item-control.php:23
-#: includes/builder/abstracts/traits/trait-list-style-control.php:109
-#: includes/builder/abstracts/traits/trait-list-style-control.php:128
-#: includes/builder/abstracts/traits/trait-list-style-control.php:230
-#: includes/builder/abstracts/traits/trait-list-style-control.php:249
+#: includes/builder/abstracts/traits/trait-list-style-control.php:111
+#: includes/builder/abstracts/traits/trait-list-style-control.php:130
+#: includes/builder/abstracts/traits/trait-list-style-control.php:232
+#: includes/builder/abstracts/traits/trait-list-style-control.php:251
 #: includes/builder/fields/class-container-field.php:111
 #: includes/builder/fields/class-container-field.php:131
 msgid "Start"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-flex-item-control.php:25
-#: includes/builder/abstracts/traits/trait-list-style-control.php:111
-#: includes/builder/abstracts/traits/trait-list-style-control.php:130
-#: includes/builder/abstracts/traits/trait-list-style-control.php:232
-#: includes/builder/abstracts/traits/trait-list-style-control.php:251
+#: includes/builder/abstracts/traits/trait-list-style-control.php:113
+#: includes/builder/abstracts/traits/trait-list-style-control.php:132
+#: includes/builder/abstracts/traits/trait-list-style-control.php:234
+#: includes/builder/abstracts/traits/trait-list-style-control.php:253
 #: includes/builder/fields/class-container-field.php:113
 #: includes/builder/fields/class-container-field.php:133
 msgid "End"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-flex-item-control.php:26
-#: includes/builder/abstracts/traits/trait-list-style-control.php:112
-#: includes/builder/abstracts/traits/trait-list-style-control.php:233
+#: includes/builder/abstracts/traits/trait-list-style-control.php:114
+#: includes/builder/abstracts/traits/trait-list-style-control.php:235
 #: includes/builder/fields/class-container-field.php:134
 msgid "Stretch"
 msgstr ""
@@ -583,21 +640,13 @@ msgstr ""
 msgid "Marker (Required)"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-label-style-control.php:111
-#: includes/builder/abstracts/traits/trait-list-style-control.php:93
-#: includes/builder/abstracts/traits/trait-list-style-control.php:214
-#: includes/builder/abstracts/traits/trait-list-style-control.php:411
-#: includes/builder/fields/class-acceptance-field.php:204
-msgid "Gap"
-msgstr ""
-
-#: includes/builder/abstracts/traits/trait-list-style-control.php:25
+#: includes/builder/abstracts/traits/trait-list-style-control.php:27
 #: includes/builder/fields/class-signature-field.php:102
 msgid "Wrapper"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:32
-#: includes/builder/abstracts/traits/trait-list-style-control.php:153
+#: includes/builder/abstracts/traits/trait-list-style-control.php:34
+#: includes/builder/abstracts/traits/trait-list-style-control.php:155
 #: includes/builder/class-builder.php:82
 #: includes/builder/fields/class-container-field.php:44
 #: includes/helpers/class-config.php:255
@@ -606,93 +655,93 @@ msgstr ""
 msgid "Layout"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:39
-#: includes/builder/abstracts/traits/trait-list-style-control.php:160
+#: includes/builder/abstracts/traits/trait-list-style-control.php:41
+#: includes/builder/abstracts/traits/trait-list-style-control.php:162
 msgid "Display"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:58
-#: includes/builder/abstracts/traits/trait-list-style-control.php:179
+#: includes/builder/abstracts/traits/trait-list-style-control.php:60
+#: includes/builder/abstracts/traits/trait-list-style-control.php:181
 #: includes/builder/fields/class-container-field.php:49
 msgid "Direction"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:62
-#: includes/builder/abstracts/traits/trait-list-style-control.php:183
-msgid "Row"
-msgstr ""
-
-#: includes/builder/abstracts/traits/trait-list-style-control.php:63
-#: includes/builder/abstracts/traits/trait-list-style-control.php:184
-msgid "Row reversed"
-msgstr ""
-
 #: includes/builder/abstracts/traits/trait-list-style-control.php:64
 #: includes/builder/abstracts/traits/trait-list-style-control.php:185
-msgid "Column"
+msgid "Row"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-list-style-control.php:65
 #: includes/builder/abstracts/traits/trait-list-style-control.php:186
+msgid "Row reversed"
+msgstr ""
+
+#: includes/builder/abstracts/traits/trait-list-style-control.php:66
+#: includes/builder/abstracts/traits/trait-list-style-control.php:187
+msgid "Column"
+msgstr ""
+
+#: includes/builder/abstracts/traits/trait-list-style-control.php:67
+#: includes/builder/abstracts/traits/trait-list-style-control.php:188
 msgid "Column reversed"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:76
-#: includes/builder/abstracts/traits/trait-list-style-control.php:81
-#: includes/builder/abstracts/traits/trait-list-style-control.php:197
-#: includes/builder/abstracts/traits/trait-list-style-control.php:202
+#: includes/builder/abstracts/traits/trait-list-style-control.php:78
+#: includes/builder/abstracts/traits/trait-list-style-control.php:83
+#: includes/builder/abstracts/traits/trait-list-style-control.php:199
+#: includes/builder/abstracts/traits/trait-list-style-control.php:204
 #: includes/builder/fields/class-container-field.php:67
 #: includes/builder/fields/class-container-field.php:72
 msgid "Wrap"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:80
-#: includes/builder/abstracts/traits/trait-list-style-control.php:201
+#: includes/builder/abstracts/traits/trait-list-style-control.php:82
+#: includes/builder/abstracts/traits/trait-list-style-control.php:203
 msgid "No wrap"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:82
-#: includes/builder/abstracts/traits/trait-list-style-control.php:203
+#: includes/builder/abstracts/traits/trait-list-style-control.php:84
+#: includes/builder/abstracts/traits/trait-list-style-control.php:205
 msgid "Wrap reversed"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:105
-#: includes/builder/abstracts/traits/trait-list-style-control.php:226
+#: includes/builder/abstracts/traits/trait-list-style-control.php:107
+#: includes/builder/abstracts/traits/trait-list-style-control.php:228
 #: includes/builder/fields/class-container-field.php:126
 msgid "Align Items"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:113
-#: includes/builder/abstracts/traits/trait-list-style-control.php:234
+#: includes/builder/abstracts/traits/trait-list-style-control.php:115
+#: includes/builder/abstracts/traits/trait-list-style-control.php:236
 msgid "Baseline"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:124
-#: includes/builder/abstracts/traits/trait-list-style-control.php:245
+#: includes/builder/abstracts/traits/trait-list-style-control.php:126
+#: includes/builder/abstracts/traits/trait-list-style-control.php:247
 #: includes/builder/fields/class-container-field.php:106
 msgid "Justify Content"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:131
-#: includes/builder/abstracts/traits/trait-list-style-control.php:252
+#: includes/builder/abstracts/traits/trait-list-style-control.php:133
+#: includes/builder/abstracts/traits/trait-list-style-control.php:254
 msgid "Space between"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:132
-#: includes/builder/abstracts/traits/trait-list-style-control.php:253
+#: includes/builder/abstracts/traits/trait-list-style-control.php:134
+#: includes/builder/abstracts/traits/trait-list-style-control.php:255
 msgid "Space around"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:133
-#: includes/builder/abstracts/traits/trait-list-style-control.php:254
+#: includes/builder/abstracts/traits/trait-list-style-control.php:135
+#: includes/builder/abstracts/traits/trait-list-style-control.php:256
 msgid "Space evenly"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:266
+#: includes/builder/abstracts/traits/trait-list-style-control.php:268
 msgid "Item Box"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:297
+#: includes/builder/abstracts/traits/trait-list-style-control.php:299
 #: includes/builder/abstracts/traits/trait-width-control.php:19
 #: includes/builder/fields/class-signature-field.php:172
 #: includes/builder/fields/class-signature-field.php:279
@@ -703,25 +752,8 @@ msgstr ""
 msgid "Width"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-list-style-control.php:348
-#: includes/builder/abstracts/traits/trait-list-style-control.php:467
-#: includes/builder/fields/class-acceptance-field.php:149
-#: includes/builder/fields/class-acceptance-field.php:256
-msgid "Checked"
-msgstr ""
-
-#: includes/builder/abstracts/traits/trait-list-style-control.php:389
-#: includes/builder/fields/class-acceptance-field.php:184
-msgid "Input"
-msgstr ""
-
-#: includes/builder/abstracts/traits/trait-list-style-control.php:425
-#: includes/builder/fields/class-acceptance-field.php:216
-msgid "Accent Color"
-msgstr ""
-
-#: includes/builder/abstracts/traits/trait-list-style-control.php:434
-#: includes/builder/fields/class-acceptance-field.php:225
+#: includes/builder/abstracts/traits/trait-list-style-control.php:393
+#: includes/builder/fields/class-acceptance-field.php:188
 #: includes/builder/fields/class-heading-field.php:48
 #: includes/builder/fields/class-text-field.php:44
 #: includes/helpers/class-config.php:142
@@ -808,16 +840,6 @@ msgstr ""
 msgid "Text Color"
 msgstr ""
 
-#: includes/builder/abstracts/traits/trait-multi-select-style-control.php:160
-#: includes/builder/fields/class-icon-field.php:165
-#: includes/builder/fields/class-range-slider-field.php:414
-#: includes/builder/fields/class-signature-field.php:382
-#: includes/builder/fields/class-spam-protection-field.php:801
-#: includes/builder/fields/class-submit-field.php:260
-#: includes/builder/fields/class-submit-field.php:339
-msgid "Hover"
-msgstr ""
-
 #: includes/builder/abstracts/traits/trait-name-control.php:17
 msgid "Field Name"
 msgstr ""
@@ -827,7 +849,7 @@ msgid "Used in emails as [name]"
 msgstr ""
 
 #: includes/builder/abstracts/traits/trait-required-control.php:21
-#: includes/builder/fields/class-acceptance-field.php:59
+#: includes/builder/fields/class-acceptance-field.php:61
 msgid "Required field"
 msgstr ""
 
@@ -887,8 +909,8 @@ msgstr ""
 #: includes/extensions/class-default-mail.php:198
 #: includes/extensions/class-form-builder.php:213
 #: includes/extensions/class-form-builder.php:293
-#: includes/extensions/class-form-builder.php:1401
-#: includes/extensions/class-form-builder.php:1433
+#: includes/extensions/class-form-builder.php:1399
+#: includes/extensions/class-form-builder.php:1431
 #: includes/extensions/class-spam-protection.php:100
 msgid "Permission denied."
 msgstr ""
@@ -984,17 +1006,17 @@ msgid_plural "%d steps"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/builder/fields/class-acceptance-field.php:30
-#: includes/builder/fields/class-acceptance-field.php:39
+#: includes/builder/fields/class-acceptance-field.php:32
+#: includes/builder/fields/class-acceptance-field.php:41
 #: includes/helpers/class-config.php:246
 msgid "Acceptance"
 msgstr ""
 
-#: includes/builder/fields/class-acceptance-field.php:49
+#: includes/builder/fields/class-acceptance-field.php:51
 msgid "Consent Text"
 msgstr ""
 
-#: includes/builder/fields/class-acceptance-field.php:87
+#: includes/builder/fields/class-acceptance-field.php:89
 msgid "Box"
 msgstr ""
 
@@ -1736,11 +1758,6 @@ msgstr ""
 msgid "Clear Button"
 msgstr ""
 
-#: includes/builder/fields/class-signature-field.php:328
-#: includes/builder/fields/class-submit-field.php:224
-msgid "Transition Duration"
-msgstr ""
-
 #: includes/builder/fields/class-spam-protection-field.php:52
 #: includes/builder/fields/class-spam-protection-field.php:429
 #: includes/helpers/class-config.php:121
@@ -2161,15 +2178,15 @@ msgstr ""
 msgid "Could not switch this form to the builder."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:531
+#: includes/extensions/class-form-builder.php:529
 msgid "One or more fields have an error. Please check and try again."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:543
+#: includes/extensions/class-form-builder.php:541
 msgid "Select options…"
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:544
+#: includes/extensions/class-form-builder.php:542
 #: assets/editor/index.js:3
 #: assets/editor/index.js:11
 #: src/editor/components/Select.jsx:97
@@ -2177,31 +2194,31 @@ msgstr ""
 msgid "Remove"
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:649
+#: includes/extensions/class-form-builder.php:647
 msgid "Invalid form."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1406
+#: includes/extensions/class-form-builder.php:1404
 #: assets/editor/index.js:8
 #: src/editor/hooks/useCf7Persistence.js:40
 msgid "Please give this form a title first."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1413
+#: includes/extensions/class-form-builder.php:1411
 #: assets/editor/index.js:8
 #: src/editor/hooks/useCf7Persistence.js:55
 msgid "Could not create the form."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1438
+#: includes/extensions/class-form-builder.php:1436
 msgid "Nothing to save."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1445
+#: includes/extensions/class-form-builder.php:1443
 msgid "Form not found."
 msgstr ""
 
-#: includes/extensions/class-form-builder.php:1455
+#: includes/extensions/class-form-builder.php:1453
 msgid "Saved."
 msgstr ""
 

@@ -7,6 +7,8 @@ defined( 'ABSPATH' ) || die();
 
 trait List_Style_Control {
 
+	use Check_Style_Control;
+
 	protected function register_list_style_controls(): void {
 		$group = '{{WRAPPER}} .wpcf7-form-control';
 		$item  = '{{WRAPPER}} .wpcf7-list-item';
@@ -383,50 +385,7 @@ trait List_Style_Control {
 			$this->end_controls_tabs();
 		$this->end_section();
 
-		$this->start_section(
-			'choice_input',
-			[
-				'label' => __( 'Input', 'compactform' ),
-				'tab'   => Controls_Manager::TAB_STYLE,
-			]
-		);
-			$this->add_control(
-				'input_size',
-				[
-					'type'       => Controls_Manager::SLIDER,
-					'label'      => __( 'Size', 'compactform' ),
-					'units'      => [ 'px', 'em', 'rem', 'custom' ],
-					'min'        => 0,
-					'max'        => 60,
-					'responsive' => true,
-					'selectors'  => [
-						$input => 'width: {{SIZE}}{{UNIT}}; height: {{SIZE}}{{UNIT}};',
-					],
-				]
-			);
-			$this->add_control(
-				'input_gap',
-				[
-					'type'       => Controls_Manager::SLIDER,
-					'label'      => __( 'Gap', 'compactform' ),
-					'units'      => [ 'px', 'em', 'rem', 'custom' ],
-					'min'        => 0,
-					'max'        => 50,
-					'responsive' => true,
-					'selectors'  => [
-						$item . ' .wpcf7-list-item-label' => 'margin-inline-start: {{SIZE}}{{UNIT}};',
-					],
-				]
-			);
-			$this->add_control(
-				'input_accent',
-				[
-					'type'      => Controls_Manager::COLOR,
-					'label'     => __( 'Accent Color', 'compactform' ),
-					'selectors' => [ $input => 'accent-color: {{VALUE}};' ],
-				]
-			);
-		$this->end_section();
+		$this->register_check_style_controls( 'choice_input', __( 'Input', 'compactform' ) );
 
 		$this->start_section(
 			'choice_text',

@@ -477,6 +477,8 @@ class Form_Builder
 
     public function on_form_render($html)
     {
+        $html = \CompactForm\Builder\Choice_Markup::inject($html);
+
         $form    = function_exists('wpcf7_get_current_contact_form') ? wpcf7_get_current_contact_form() : null;
         $form_id = $form ? (int) $form->id() : 0;
 
@@ -487,10 +489,6 @@ class Form_Builder
             wp_enqueue_style('fcf7b-common');
             $css = $this->get_form_css($form_id);
             if ('' !== $css) {
-                // wp_add_inline_style(), not a hand-rolled <style> tag — prints via the normal
-                // style queue (wp_head, or the wp_footer catch-all in CF7_Init for a form
-                // rendered too late for wp_head), same handle name enqueue_form_style() uses so
-                // wp_style_is() in get_form_css() still recognizes it as already handled.
                 $handle = 'fcf7b-form-' . $form_id;
                 wp_register_style($handle, false, [ 'fcf7b-common' ], FCF7_VERSION);
                 wp_enqueue_style($handle);

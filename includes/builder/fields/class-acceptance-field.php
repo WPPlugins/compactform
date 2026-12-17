@@ -10,6 +10,7 @@ use CompactForm\Builder\Abstracts\Traits\Name_Control;
 use CompactForm\Builder\Abstracts\Traits\Width_Control;
 use CompactForm\Builder\Abstracts\Traits\Flex_Item_Control;
 use CompactForm\Builder\Abstracts\Traits\Label_Style_Control;
+use CompactForm\Builder\Abstracts\Traits\Check_Style_Control;
 use CompactForm\Builder\Abstracts\Traits\Advanced_Control;
 use CompactForm\Builder\Abstracts\Traits\Conditional_Control;
 use CompactForm\Builder\Field_Helpers;
@@ -23,6 +24,7 @@ class Acceptance_Field extends Base_Field {
 	use Width_Control;
 	use Flex_Item_Control;
 	use Label_Style_Control;
+	use Check_Style_Control;
 	use Advanced_Control;
 	use Conditional_Control;
 
@@ -178,46 +180,7 @@ class Acceptance_Field extends Base_Field {
 			$this->end_controls_tabs();
 		$this->end_section();
 
-		$this->start_section(
-			'acceptance_input',
-			[
-				'label' => __( 'Input', 'compactform' ),
-				'tab'   => Controls_Manager::TAB_STYLE,
-			]
-		);
-			$this->add_control(
-				'input_size',
-				[
-					'type'       => Controls_Manager::SLIDER,
-					'label'      => __( 'Size', 'compactform' ),
-					'units'      => [ 'px', 'em', 'rem', 'custom' ],
-					'min'        => 0,
-					'max'        => 60,
-					'responsive' => true,
-					'selectors'  => [ $input => 'width: {{SIZE}}{{UNIT}}; height: {{SIZE}}{{UNIT}};' ],
-				]
-			);
-			$this->add_control(
-				'input_gap',
-				[
-					'type'       => Controls_Manager::SLIDER,
-					'label'      => __( 'Gap', 'compactform' ),
-					'units'      => [ 'px', 'em', 'rem', 'custom' ],
-					'min'        => 0,
-					'max'        => 50,
-					'responsive' => true,
-					'selectors'  => [ $label => 'margin-inline-start: {{SIZE}}{{UNIT}};' ],
-				]
-			);
-			$this->add_control(
-				'input_accent',
-				[
-					'type'      => Controls_Manager::COLOR,
-					'label'     => __( 'Accent Color', 'compactform' ),
-					'selectors' => [ $input => 'accent-color: {{VALUE}};' ],
-				]
-			);
-		$this->end_section();
+		$this->register_check_style_controls( 'acceptance_input', __( 'Input', 'compactform' ) );
 
 		$this->start_section(
 			'acceptance_text',
